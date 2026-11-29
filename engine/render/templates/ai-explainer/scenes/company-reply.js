@@ -6,7 +6,8 @@
 // params: company ("OpenAI"), by ("OpenAI spokesperson"), quote ("industry-leading age-specific protections"),
 //         feats [{text, cue}] (max 2), featX ([255, 720]: the pills' centre x; [310, 680] keeps them clear of a zoomed
 //         camera's edges), banner1 ("These are allegations"), banner2 ("Not proven in court"),
-//         quoteCue ("industry"), shieldCue ("protections"), cautionCue ("allegations"), provenCue ("proven")
+//         quoteCue ("industry"), shieldCue ("protections"), cautionCue ("allegations"), provenCue ("proven"),
+//         shield (true; false = no shield, for a plain company statement), cps (30: quote typing speed, chars/s)
 export default function draw(ctx, t, info) {
   const H = info.helpers, K = H.kit, P = info.params || {}, D = info.duration, ACC = info.accent;
   const { clamp, lerp, smooth, roundRect, rgba } = H;
@@ -30,7 +31,7 @@ export default function draw(ctx, t, info) {
   const dim = smooth((t - tC) / 0.45);
   ctx.save(); ctx.globalAlpha = 1 - 0.7 * dim;
   // shield rises in front of the tower
-  const sk = K.popIn(t, tSh, 0.5);
+  const sk = P.shield === false ? 0 : K.popIn(t, tSh, 0.5);
   if (sk > 0) {
     const rise = (1 - smooth((t - tSh) / 0.5)) * 80;
     K.glow(ctx, 487, 900, 170, ACC, 0.35 * sk);
@@ -46,7 +47,7 @@ export default function draw(ctx, t, info) {
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.font = H.font('ui', 26); ctx.fillStyle = ACC; ctx.fillText(String(P.by || 'OpenAI spokesperson').toUpperCase(), 0, -Hh / 2 + 36);
     const full = '“' + (P.quote || 'industry-leading age-specific protections') + '”';
-    const shown = K.typewriter(full, t, 30, tQ + 0.3);
+    const shown = K.typewriter(full, t, P.cps || 30, tQ + 0.3);
     let size = 42, lines; for (; size >= 28; size -= 2) { lines = H.wrap(ctx, full, 'bold', size, W - 70); if (lines.length <= 2) break; }
     ctx.font = H.font('bold', size); ctx.fillStyle = '#ffffff';
     // reveal line by line with the typed character count
