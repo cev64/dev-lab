@@ -45,7 +45,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   for commits mid-run, so WIP data commits went to main. Reuters and SCMP not directly reachable (used republications).
   Known blemishes: SAP quote panel briefly empty before typing, small dept labels; GTA lawyer near right safe edge;
   DeepSeek compare card holds ~8.6 s with only bar/background motion.
-  Improve: not done tonight; library candidates: pc-port.js, restructure-hq.js, shutdown-rewrite.js, paid-report.js.
+  Improve: PR #64 merged (engine engineer, opus): shutdown-rewrite.js, paid-report.js, pc-port.js, restructure-hq.js
+  promoted to the shared library with generic defaults (new stamp/label params); company-reply.js gained `shield` and `cps`
+  options (default output byte-identical to before). Verified with 70 stills (tonight's params + defaults), README index updated.
 - 2026-11-28 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "44% of euro area workers now use AI weekly" (ECB Blog Nov 27 "AI, jobs and prices: what euro area consumers
      expect" + Mobile World Live, Bloomberg headline: Consumer Expectations Survey, August 2026; 44% of employed euro-area
