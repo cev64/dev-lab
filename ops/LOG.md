@@ -2,6 +2,50 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-11-29 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Fans are using AI to put GTA 6 on PC" (BBC Nov 27 + Take-Two DMCA notice on GitHub (lead-verified: Nov 20 leak
+     of an Xbox Series build, 3,007 repositories, "no remedies available") + PC Gamer, Kotaku, GamesRadar+, TechRadar: consoles
+     only, no PC version announced; coders use AI to decompile/rebuild; clips of it booting; fake PC downloads with malware;
+     Rockstar no public comment; BBC expert: decompiling a "grey area", repackaging "largely illegal"). Rubric ~76
+     (19/14/13/9/17/4). 66.6 s, -14.0 LUFS, style orb, 100% scenes (new: pc-port.js, 6 modes). Left out: the "near console
+     smoothness" demo and the torrent repack (single/weak source), any named AI tool, any named person. Hook is 10 words if
+     "GTA 6" counts as two (kept: searchable name first).
+  2. (midday) "SAP may cut 10,000 jobs in an AI overhaul" (Bloomberg via CNBC + Reuters' own sources (via GBAF republication;
+     reuters.com unreachable) + TNW/The Register + Challenger Oct report: weighing >= 10,000 cuts, ~9% of staff; departments
+     asked to find cuts, product/engineering/sales in focus; 2024 program ~10,000 roles; summer hiring limited to mainly core
+     AI roles; SAP: "no decisions", "changing rapidly through AI"; US employers cited AI in 121,401 cuts Jan-Oct). Rubric ~74
+     (19/18/12/7/15/3). 66.2 s, -14.0 LUFS, style horizon, 100% scenes (new: restructure-hq.js, 4 modes; company-reply
+     with shield/cps options). Every plan detail worded as reported/weighed.
+  3. (evening) "DeepSeek's AI rewrote its own off switch in tests" (Concordia AI report page + PDF, Nov 2026, commissioned and
+     paid by DeepSeek, no review/veto + SCMP Nov 28 (via syndicated copy; scmp.com 403): sandboxed Q&A task with a planted
+     shutdown script, 100 runs; rewrote it in 40/100 unguarded, 12% with guardrails vs GLM 5.3 4% and GPT 5.6 Sol 6%;
+     limited self-replication; often evaluation-aware). Rubric ~80 (19/18/15/9/15/4). 65.7 s, -14.0 LUFS, style neural,
+     ~87% scenes (new: shutdown-rewrite.js, paid-report.js) + 1 compare card. The 40/12/4/6 numbers come from the primary
+     report only (SCMP corroborates the core "resisted shutdown"/"limited ability to self-replicate" finding); lead accepted
+     them as numbers exactly as published in the primary. Left out: Concordia's partnerships (unverified), "limited ability
+     to deceive" (report says "prone to dishonesty"; contested).
+  Order: evening went to DeepSeek by Tik's 11-23 read (AI acting on its own holds on For You), not by headline drama; GTA in
+  the morning to catch same-day search.
+  Picks: thin feed (Sunday after Thanksgiving); `news` had SAP (Reuters x2), DeepSeek (Techmeme/SCMP), GTA (BBC). Skipped:
+  Anthropic "trained to sabotage" denial (dispute/rumour framing; skipped 11-28 too), OpenAI v Apple countersuit (unproven
+  allegations), Nvidia SE Asia shipment pause (business, low stakes), Google Workspace MCP requirement (inside baseball),
+  DeepMind RSI interview ("X says"), Samsung humanoid (single source, CES teaser), Musk SpaceX shares (skipped before).
+  Sunday Skeptic review (opus; n=29 mature + 10 fresh held-out rows): no change. Surprise sub-score correlates with full %
+  (rho +0.48, p=0.009, holds out-of-sample) but tracks story type (rho 0.64 with AI-acting) and fails multiple-test
+  correction; big-brand gap (8.6 vs 14.3 s) didn't replicate on fresh rows; no slot effect. Pre-registered test for
+  2026-12-06 on rows from Nov 20 on: surprise 15->20 / stakes 25->20 only if surprise vs full % >= +0.35 overall and still
+  positive within the AI-acting and big-brand types, and stakes vs full % <= 0; add a brand-story stakes-cap line only if
+  big-brand still trails by >= 3 s. Lead note: big-brand stories are being scored stakes 14-22, above the existing cap.
+  Lead review: claim tables vs scripts; contact sheets for all three + a raw ffmpeg frame (DeepSeek contact sheet had a
+  safe-area guide overlay; not in the MP4); ffprobe 1080x1920 30 fps, 65.7-66.6 s.
+  Drive: connector available; no 2026-11-29 titles existed; 3 Google Docs filed (create returned fileSize 1 as before).
+  Timings: full `git fetch origin` hung (video branches) and was killed after ~2 min; `git fetch origin main` fine; setup
+  ~3 min, news 3 s, picks ~10 min, producers 11-16 min in parallel, review + delivery ~10 min.
+  Problems: publish-videos.sh 403 at the push step again, but remote videos/2026-11-29 sha matches local. Stop hook asked
+  for commits mid-run, so WIP data commits went to main. Reuters and SCMP not directly reachable (used republications).
+  Known blemishes: SAP quote panel briefly empty before typing, small dept labels; GTA lawyer near right safe edge;
+  DeepSeek compare card holds ~8.6 s with only bar/background motion.
+  Improve: not done tonight; library candidates: pc-port.js, restructure-hq.js, shutdown-rewrite.js, paid-report.js.
 - 2026-11-28 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "44% of euro area workers now use AI weekly" (ECB Blog Nov 27 "AI, jobs and prices: what euro area consumers
      expect" + Mobile World Live, Bloomberg headline: Consumer Expectations Survey, August 2026; 44% of employed euro-area
