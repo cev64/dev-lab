@@ -2586,6 +2586,24 @@
         "https://www.retailtouchpoints.com/?p=621887"
       ],
       "video": "out/2026-11-28/2026-11-28-explainer-ai-shoppers.mp4"
+    },
+    {
+      "id": "2026-11-29-explainer-sap-ai-cuts",
+      "date": "2026-11-29",
+      "hook": "SAP may cut 10,000 jobs in an AI overhaul",
+      "topic": "AI JOBS",
+      "title": "SAP weighs at least 10,000 job cuts in AI restructuring, reports say",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+        "https://www.globalbankingandfinance.com/sap-seeks-cut-sizeable-number-jobs-sources-say/",
+        "https://www.globalbankingandfinance.com/sap-considers-least-10-000-job-cuts-ai-restructuring/",
+        "https://thenextweb.com/news/sap-hiring-travel-freeze-ai-push",
+        "https://theregister.com/ai-and-ml/2026/07/02/sap-snaps-wallet-shut-for-travel-and-hiring-so-it-can-keep-shoveling-cash-into-ai/5265875",
+        "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf"
+      ],
+      "video": "out/2026-11-29/2026-11-29-explainer-sap-ai-cuts.mp4"
     }
   ]
 }
