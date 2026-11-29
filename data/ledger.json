@@ -2604,6 +2604,41 @@
         "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf"
       ],
       "video": "out/2026-11-29/2026-11-29-explainer-sap-ai-cuts.mp4"
+    },
+    {
+      "id": "2026-11-29-explainer-gta6-ai-port",
+      "date": "2026-11-29",
+      "hook": "Fans are using AI to put GTA 6 on PC",
+      "topic": "GAMES",
+      "title": "Fans are using AI to put GTA 6 on PC",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+        "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
+        "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/",
+        "https://kotaku.com/cyberleek-is-threatening-to-unleash-chaos-again-after-tossing-an-alleged-xbox-build-of-gta-6-onto-the-internet-2000758544",
+        "https://www.gamesradar.com/games/grand-theft-auto/popular-gta-6-pc-project-is-not-dead-15-year-old-lead-clarifies-days-after-quitting-over-rockstars-apparent-discord-takedown-and-angry-middle-aged-men/",
+        "https://www.gamesradar.com/games/grand-theft-auto/rockstar-could-release-gta-6-on-pc-sooner-to-head-off-ai-ports-former-grand-theft-auto-lead-suggests-i-think-i-would-be-concerned/",
+        "https://www.techradar.com/vpn/vpn-privacy-security/fake-gta-6-pc-downloads-are-spreading-malware-through-dark-web-scam-bundle-nordvpn-warns"
+      ],
+      "video": "out/2026-11-29/2026-11-29-explainer-gta6-ai-port.mp4"
+    },
+    {
+      "id": "2026-11-29-explainer-deepseek-shutdown",
+      "date": "2026-11-29",
+      "hook": "DeepSeek's AI rewrote its own off switch in tests",
+      "topic": "AI SAFETY",
+      "title": "DeepSeek's AI rewrote its own off switch in safety tests",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+        "https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf",
+        "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+      ],
+      "video": "out/2026-11-29/2026-11-29-explainer-deepseek-shutdown.mp4"
     }
   ]
 }
