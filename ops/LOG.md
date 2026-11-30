@@ -2,6 +2,44 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-11-30 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "AI app builder Rocket is shutting down for good" (TechCrunch, Inc42, Analytics India Magazine, Unite.AI:
+     Gujarat vibe-coding builder, rival to Lovable/Replit, emailed users, closes Dec 31, no new plans, download code and data;
+     Rocket says 1.5M+ people used it; $15M seed 2025 led by Salesforce Ventures; planned $40-50M round at ~$500M valuation
+     cancelled; "a couple of months of runway"; outside agency runs the wind-down, remaining funds to employees). Rubric ~72
+     (19/14/11/8/17/3). 64.8 s, -14.0 LUFS, style orb, 100% scenes (new: rocket-closing, launch-scrub, vibe-build, wind-down).
+     Left out: the Moneycontrol revenue-discrepancy report (unproven, disputed), the CEO's illness (private medical matter).
+  2. (midday) "Amid AI encryption rumours, 21 cryptographers just teamed up" (CIRG site, CyberScoop, CoinDesk, SiliconANGLE,
+     The Block; Coinbase as quoted by CoinDesk + CyberScoop: Cryptography Incident Review Group, 21 members, advises on
+     disclosure, affected parties and resilience; Weis (Anthropic) shared it Sunday, "not an Anthropic group"; rumours of AI-lab
+     breakthroughs unconfirmed, no practical break shown; statement "forthcoming"). Rubric ~76 (20/16/13/8/15/4). 68.4 s,
+     -14.0 LUFS, style neural, 100% scenes (new: cipher-vault, rumour-city, site-post, lock-bench). Lead review fix: the hook
+     "rumours just made 21 cryptographers team up" (and "So why now?") implied a cause the group hasn't stated (CyberScoop:
+     CIRG hasn't said whether its work relates to the AI talk). Reworded to "Amid AI encryption rumours..." and "Meanwhile...",
+     then re-voiced and re-rendered.
+  3. (evening) "A man secretly recorded dates for an AI report" (NYT, Kashmir Hill, Nov 29, via TechCrunch, Digital Today,
+     IBTimes SG, The Brief, Misryoum, AI Weekly. The NYT itself was unreachable, so every fact is attributed to the Times and
+     checked against >= 2 write-ups. Pseudonymous "Kyle": AI-polished Hinge photos, phone face down with Granola transcribing,
+     Claude "post-date intelligence report", a date's verbatim objection, NY one-party consent, October Hinge ban incl. Tinder,
+     no reason given, he regrets it; internal OpenAI doc per NYT: ~15% of ChatGPT chats seek life advice, ~half interpersonal).
+     Rubric ~81 (20/20/13/10/13/5). 63.1 s, -14.0 LUFS, style flow, 100% scenes (new: date-table, profile-glowup, app-ban,
+     advice-grid). Left out: single-outlet details (150 dates, the "gray-market" advice line), dates' names.
+  Order: evening went to the dating story (AI misuse that affected real people holds on For You, per Tik's 11-23 read). Crypto went
+  midday for same-day search ("AI encryption"). Rocket went morning.
+  Picks: thin feed again (news: 14 non-arXiv items; DeepMind blog feed failed to parse). Skipped: Jensen Huang/Nvidia scandal +
+  testimony (allegations about named people), Aschenbrenner letter ("X says", investor inside baseball), Manhattan AI office
+  leasing and UK investment (low stakes), Nvidia neocloud allocation (inside baseball), Anthropic "sabotage" denial (skipped
+  3 nights), WIRED "AA for AI" (single outlet in feed; a good slow-night candidate if a 2nd source appears), DeepMind RSI
+  interview ("X says").
+  Lead review: claim tables vs scripts; contact sheets for all three (the crypto one re-pulled from the re-rendered MP4); ffprobe
+  1080x1920 30 fps. Note: the crypto cold open's counter reads "2" at frame 0 (it counts up to 21 on the spoken "21", which is
+  later in the new hook); acceptable.
+  Drive: connector available; no 2026-11-30 titles existed; 3 Google Docs filed (create returned fileSize 1 as before). Emoji
+  now come through as [names] in drive.json, so nothing was garbled.
+  Timings: a full `git fetch origin` hung again (video branches) and was killed; setup ~4 min, news 6 s, picks ~12 min,
+  producers 15-18 min in parallel, crypto re-voice + re-render ~1 min, review + delivery ~10 min.
+  Problems: publish-videos.sh got a 403 at the push step again, but the remote videos/2026-11-30 sha matches local
+  (bf9e657). The Stop hook asked for commits mid-run, so a WIP data commit went to main.
 - 2026-11-29 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Fans are using AI to put GTA 6 on PC" (BBC Nov 27 + Take-Two DMCA notice on GitHub (lead-verified: Nov 20 leak
      of an Xbox Series build, 3,007 repositories, "no remedies available") + PC Gamer, Kotaku, GamesRadar+, TechRadar: consoles
