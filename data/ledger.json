@@ -2639,6 +2639,61 @@
         "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
       ],
       "video": "out/2026-11-29/2026-11-29-explainer-deepseek-shutdown.mp4"
+    },
+    {
+      "id": "2026-11-30-explainer-rocket-shutdown",
+      "date": "2026-11-30",
+      "hook": "AI app builder Rocket is shutting down for good",
+      "topic": "STARTUPS",
+      "title": "AI app builder Rocket is shutting down",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
+        "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+        "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/"
+      ],
+      "video": "out/2026-11-30/2026-11-30-explainer-rocket-shutdown.mp4"
+    },
+    {
+      "id": "2026-11-30-explainer-ai-date-reports",
+      "date": "2026-11-30",
+      "hook": "A man secretly recorded dates for an AI report",
+      "topic": "AI DATING",
+      "title": "Man secretly recorded his dates and asked Claude for 'intelligence reports'; then Hinge banned him",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+        "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "https://www.digitaltoday.co.kr/en/view/132555/us-hedge-fund-manager-secretly-recorded-dates-uploaded-to-claude-for-advice",
+        "https://www.ibtimes.sg/how-hedge-fund-manager-used-chatgpt-claude-optimize-his-dating-life-until-hinge-banned-him-96831",
+        "https://www.thebrief.news/en/standard/article/48427/a-hedge-fund-manager-secretly-recorded-his-dates-and-asked-claude-to-critique-them",
+        "https://www.digitaltoday.co.kr/en/view/132625/about-15-percent-of-chatgpt-chats-are-life-advice-half-on-relationships",
+        "https://aiweekly.co/alerts/nyt-15-of-chatgpt-chats-are-life-advice-half-interpersonal"
+      ],
+      "video": "out/2026-11-30/2026-11-30-explainer-ai-date-reports.mp4"
+    },
+    {
+      "id": "2026-11-30-explainer-crypto-review",
+      "date": "2026-11-30",
+      "hook": "AI encryption rumours just made 21 cryptographers team up",
+      "topic": "ENCRYPTION",
+      "title": "21 cryptographers form a review group as AI encryption rumours swirl",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://cirg.org/",
+        "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+        "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+        "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+        "https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets",
+        "https://anthropic.com/research/discovering-cryptographic-weaknesses",
+        "https://www.thestar.com.my/tech/tech-news/2026/07/29/anthropic-ai-model-finds-flaws-in-tough-to-crack-encryption-algorithms"
+      ],
+      "video": "out/2026-11-30/2026-11-30-explainer-crypto-review.mp4"
     }
   ]
 }
