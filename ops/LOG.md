@@ -40,6 +40,12 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   producers 15-18 min in parallel, crypto re-voice + re-render ~1 min, review + delivery ~10 min.
   Problems: publish-videos.sh got a 403 at the push step again, but the remote videos/2026-11-30 sha matches local
   (bf9e657). The Stop hook asked for commits mid-run, so a WIP data commit went to main.
+  Known blemishes: the engineer found that launch-scrub (Rocket) and advice-grid (dating) overflow the safe area after the
+  scene zoom. The "$40-50M" truck label sits near the right edge and "15%" and its pill sit near the right edge. Both are
+  still legible in the delivered MP4s and were fixed in the library copies.
+  Improve: PR #65 merged (engine engineer, opus). Promoted service-closing.js (was rocket-closing; `rocket` param), launch-scrub.js,
+  advice-grid.js (`gridLabel` param), cipher-vault.js, rumour-city.js and app-ban.js to the shared library with generic
+  defaults and safe-area fixes. Verified with stills using tonight's params and the defaults. The README index is updated.
 - 2026-11-29 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Fans are using AI to put GTA 6 on PC" (BBC Nov 27 + Take-Two DMCA notice on GitHub (lead-verified: Nov 20 leak
      of an Xbox Series build, 3,007 repositories, "no remedies available") + PC Gamer, Kotaku, GamesRadar+, TechRadar: consoles
