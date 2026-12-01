@@ -12,9 +12,17 @@
 //          (stillCue); then the chart shrinks and index rows drop in with red arrows (rows [{name, value, cue}]).
 //   caveat (~7 s): the full day's chart, worry bubbles over the traders, a "worry" pill (worryCue), then a calendar
 //          page "DAY 1" lands (dayCue).
-// params: mode, ticker ("ABC"), exchange ("EXCHANGE"), ipo (83), open (111.5), close (97.17), openChip ("+34%"),
-//         stillChip ("+17% vs $83"), value, valueLabel, raised, raisedLabel, record, rows, hookPill, worry, day, daySub,
-//         cues: priceCue, exchangeCue, tradeCue, valueCue, raisedCue, recordCue, closeCue, stillCue, worryCue, dayCue
+// params: mode, ticker ("ABC"), exchange ("EXCHANGE"), value, valueLabel, raised, raisedLabel, record, rows,
+//         hookPill, dropPill, marketLabel, worry, day, daySub,
+//         price numbers (the intraday line is drawn from them; pass the story's published figures):
+//           ipo (83: the sale price; dashed line, price tag, pre-trade readout), open (111.5: first trade),
+//           peak (intraday high; 114.4 when open/close are the defaults, else max(open, close) + 10% of |open - ipo|),
+//           close (97.17: end of day), path ([[u, price], ...] with u 0..1 of the day, overrides the shape built from
+//           ipo/open/peak/close; first trade is at u 0.13, the default peak at u 0.27),
+//           ipoTag ("$83": the swinging price tag), ipoLabel ("IPO price $83": text under the dashed line),
+//           openChip ("+34%", default computed from open vs ipo), stillChip ("+5% vs IPO"),
+//         cues: priceCue, exchangeCue, tradeCue, valueCue, raisedCue, recordCue, closeCue, stillCue, marketCue,
+//               worryCue, dayCue, whyCue, dropCue
 // Cues are narration words ("word#n" = the (n+1)th time in the scene) or seconds; else fractions of the scene.
 // Fits: any IPO / listing-day / "stock popped then dropped" story.
 export default function draw(ctx, t, info) {
@@ -28,6 +36,7 @@ export default function draw(ctx, t, info) {
   const mode = P.mode || 'hook';
   const FLOOR = 1010;
   const S = { H, K, P, D, ACC, at, t, info, FLOOR, RED: '#ff5d5d', GOLD: '#ffd34d' };
+  Object.assign(S, pricePath(P));
 
   ctx.save();
   if (mode === 'hook') K.camera(ctx, t, [{ t: 0, zoom: 1.06, x: 487, y: 700 }, { t: D, zoom: 1.0, x: 487, y: 720 }]);
@@ -43,21 +52,48 @@ export default function draw(ctx, t, info) {
 }
 
 // ------------------------------------------------------------------ price path (u = 0..1 of the trading day)
+// Default shape (the 2026-11-20 story); other numbers remap it: pre-open flat at ipo, first trade at u 0.13, the
+// climb scaled to [open, peak], the slide scaled to [peak, close]. `path` replaces it outright.
 const KEYS = [[0, 83], [0.1, 83], [0.13, 111.5], [0.2, 113.2], [0.27, 114.4], [0.34, 110.6], [0.45, 108.4],
   [0.58, 103.8], [0.7, 101.6], [0.82, 99.2], [0.92, 98.4], [1, 97.17]];
-const PEAK_U = 0.27, OPEN_U = 0.13;
-function priceAt(u) {
-  u = Math.max(0, Math.min(1, u));
-  for (let i = 1; i < KEYS.length; i++) {
-    const [u1, p1] = KEYS[i];
-    if (u <= u1) {
-      const [u0, p0] = KEYS[i - 1]; const k = (u - u0) / (u1 - u0 || 1);
-      const base = p0 + (p1 - p0) * k;
-      const wig = u > OPEN_U && u < 0.99 ? Math.sin(u * 61) * 0.9 + Math.sin(u * 23 + 1) * 0.7 : 0;
-      return base + wig * Math.sin(k * Math.PI);
-    }
+const OPEN_U = 0.13, D_IPO = 83, D_OPEN = 111.5, D_PEAK = 114.4, D_CLOSE = 97.17;
+const num = (v, d) => (v == null || v === '' || !isFinite(+v) ? d : +v);
+const money = (v) => '$' + (Number.isInteger(v) ? String(v) : v.toFixed(2));
+function pricePath(P) {
+  const ipo = num(P.ipo, D_IPO), open = num(P.open, D_OPEN), close = num(P.close, D_CLOSE);
+  const peak = num(P.peak, open === D_OPEN && close === D_CLOSE ? D_PEAK : Math.max(open, close) + 0.1 * Math.abs(open - ipo));
+  let keys;
+  if (Array.isArray(P.path) && P.path.length >= 2) {
+    keys = P.path.map((k) => [Math.max(0, Math.min(1, +k[0])), +k[1]]).sort((a, b) => a[0] - b[0]);
+  } else if (ipo === D_IPO && open === D_OPEN && peak === D_PEAK && close === D_CLOSE) {
+    keys = KEYS;
+  } else {
+    const up = (p) => open + (p - D_OPEN) / (D_PEAK - D_OPEN) * (peak - open);
+    const down = (p) => close + (p - D_CLOSE) / (D_PEAK - D_CLOSE) * (peak - close);
+    keys = KEYS.map(([u, p]) => [u, u <= 0.1 ? ipo : u <= 0.27 ? up(p) : down(p)]);
   }
-  return KEYS[KEYS.length - 1][1];
+  // the peak is the highest point after the first trade (the line is green up to it, red after)
+  let peakU = keys[keys.length - 1][0], best = -Infinity;
+  for (const [u, p] of keys) if (u >= OPEN_U && p > best) { best = p; peakU = u; }
+  const prices = keys.map((k) => k[1]);
+  const mn = Math.min(...prices, ipo), mx = Math.max(...prices, ipo), span = Math.max(1e-6, mx - mn);
+  const k = span / (D_PEAK - D_IPO);                   // 1 for the default path -> chart range 78..120 as before
+  const lo = mn - 5 * k, hi = mx + 5.6 * k, wigA = k;
+  function priceAt(u) {
+    u = Math.max(0, Math.min(1, u));
+    if (u <= keys[0][0]) return keys[0][1];
+    for (let i = 1; i < keys.length; i++) {
+      const [u1, p1] = keys[i];
+      if (u <= u1) {
+        const [u0, p0] = keys[i - 1]; const f = (u - u0) / (u1 - u0 || 1);
+        const base = p0 + (p1 - p0) * f;
+        const wig = u > OPEN_U && u < 0.99 ? Math.sin(u * 61) * 0.9 + Math.sin(u * 23 + 1) * 0.7 : 0;
+        return base + wig * wigA * Math.sin(f * Math.PI);
+      }
+    }
+    return keys[keys.length - 1][1];
+  }
+  return { priceAt, PEAK_U: peakU, IPO: ipo, OPEN: open, CLOSE: close, LO: lo, HI: hi };
 }
 
 // ------------------------------------------------------------------ setting
@@ -131,14 +167,14 @@ function header(ctx, S, o) {
 
 // chart of the price path from u=0 to u=prog inside box
 function chart(ctx, S, prog, box, o = {}) {
-  const { H, K, ACC, RED } = S;
-  const [x0, y0, x1, y1] = box, lo = 78, hi = 120;
+  const { H, K, ACC, RED, PEAK_U, priceAt, IPO } = S;
+  const [x0, y0, x1, y1] = box, lo = S.LO, hi = S.HI;
   const X = (u) => x0 + u * (x1 - x0), Y = (p) => y1 - (p - lo) / (hi - lo) * (y1 - y0);
   // IPO price dashed line
   ctx.save(); ctx.setLineDash([12, 10]); ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 3;
-  ctx.beginPath(); ctx.moveTo(x0, Y(83)); ctx.lineTo(x1, Y(83)); ctx.stroke(); ctx.restore();
+  ctx.beginPath(); ctx.moveTo(x0, Y(IPO)); ctx.lineTo(x1, Y(IPO)); ctx.stroke(); ctx.restore();
   ctx.font = K.font.ui(24); ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.textAlign = o.ipoRight ? 'right' : 'left'; ctx.textBaseline = 'top';
-  ctx.fillText(o.ipoLabel || 'IPO price $83', o.ipoRight ? x1 - 4 : x0 + 4, Y(83) + 8);
+  ctx.fillText(o.ipoLabel || String(S.P.ipoLabel || 'IPO price ' + money(IPO)), o.ipoRight ? x1 - 4 : x0 + 4, Y(IPO) + 8);
   if (prog <= 0) return { X, Y };
   const n = 140, pts = [];
   for (let i = 0; i <= n; i++) { const u = prog * i / n; pts.push([X(u), Y(priceAt(u))]); }
@@ -233,7 +269,7 @@ function confetti(ctx, S, burstAt, n = 70) {
 
 // ------------------------------------------------------------------ modes
 function hook(ctx, S) {
-  const { H, K, P, t, ACC, RED } = S;
+  const { H, K, P, t, ACC, RED, PEAK_U, priceAt } = S;
   const prog = Math.min(1, 0.16 + t * 0.27);           // peak (u 0.27) at ~0.4 s, keeps sliding to the end
   const dropAt = S.at(P.dropCue || 'then', 1.9);
   boardFrame(ctx, S, prog > PEAK_U ? RED : ACC);
@@ -253,7 +289,7 @@ function hook(ctx, S) {
 }
 
 function openMode(ctx, S) {
-  const { H, K, P, D, t, ACC, RED, GOLD, FLOOR } = S;
+  const { H, K, P, D, t, ACC, RED, GOLD, FLOOR, PEAK_U, IPO, OPEN } = S;
   const priceAt0 = S.at(P.priceCue || '$83', D * 0.2);
   const exAt = S.at(P.exchangeCue || 'nasdaq', D * 0.35);
   const tradeAt = S.at(P.tradeCue || 'hundred', D * 0.45);
@@ -271,14 +307,15 @@ function openMode(ctx, S) {
     ctx.save(); ctx.translate(0, BY + BH / 2); ctx.scale(1, Math.max(0.05, sq)); ctx.translate(0, -(BY + BH / 2));
     const exF = K.phase(t, exAt - 0.3, exAt + 0.2);
     const flip = K.phase(t, tradeAt - 0.15, tradeAt + 0.15);
-    const price = flip < 0.5 ? 83 : Number(P.open || 111.5);
+    const price = flip < 0.5 ? IPO : OPEN;
     header(ctx, S, { price: t > priceAt0 - 0.3 ? price : null, priceFlip: flip, priceCol: flip < 0.5 ? '#ffffff' : ACC,
       priceLabel: flip < 0.5 ? 'IPO price' : 'first trade', exFlip: exF, exText: String(P.exchange || 'EXCHANGE') });
     // chart: flat at the IPO price before the first trade, then jumps and climbs toward the peak
     const prog = t < tradeAt ? Math.min(0.1, 0.1 * K.phase(t, priceAt0, exAt)) : Math.min(PEAK_U, 0.1 + (t - tradeAt) * 0.12);
     chart(ctx, S, Math.max(0.001, prog), [BX + 40, BY + 160, BX + BW - 40, BY + BH - 30]);
     const cp = K.popIn(t, tradeAt + 0.3, 0.45);
-    chip(ctx, S, BX + BW - 120, BY + 175, String(P.openChip || '+34%'), ACC, cp);
+    const pct = Math.round((OPEN / IPO - 1) * 100);
+    chip(ctx, S, BX + BW - 120, BY + 175, String(P.openChip || (pct >= 0 ? '+' : '') + pct + '%'), pct >= 0 ? ACC : RED, cp, pct >= 0 ? '#10131f' : '#ffffff');
     ctx.restore();
   } else {
     // page 2: facts
@@ -314,7 +351,7 @@ function openMode(ctx, S) {
   if (tp > 0 && t < pageAt) {
     const away = K.phase(t, tradeAt - 0.2, tradeAt + 0.4);
     ctx.save(); ctx.globalAlpha = 1 - away; ctx.translate(lerp(0, -60, away), 0);
-    K.drawPriceTag(ctx, 487, 790, 1.25 * tp, { text: '$83', t });
+    K.drawPriceTag(ctx, 487, 790, 1.25 * tp, { text: String(P.ipoTag || money(IPO)), t });
     ctx.restore();
   }
   bellAndRobot(ctx, S, ringAt, { state: t > tradeAt ? 'happy' : 'idle', pill: page < 0.5 });
@@ -324,7 +361,7 @@ function openMode(ctx, S) {
 }
 
 function closeMode(ctx, S) {
-  const { H, K, P, D, t, ACC, RED } = S;
+  const { H, K, P, D, t, ACC, RED, PEAK_U, priceAt } = S;
   const closeAt = S.at(P.closeCue || 'ninetyseven', D * 0.18);
   const stillAt = S.at(P.stillCue || '17%', D * 0.33);
   const marketAt = S.at(P.marketCue || 'wider', D * 0.55);
@@ -372,7 +409,7 @@ function caveat(ctx, S) {
   const worryAt = S.at(P.worryCue || 'chips', D * 0.45);
   const dayAt = S.at(P.dayCue || 'day', D * 0.75);
   boardFrame(ctx, S, null);
-  header(ctx, S, { price: Number(P.close || 97.17), priceCol: RED, priceLabel: 'close', exFlip: 1 });
+  header(ctx, S, { price: S.CLOSE, priceCol: RED, priceLabel: 'close', exFlip: 1 });
   chart(ctx, S, 1, [BX + 40, BY + 160, BX + BW - 40, BY + BH - 30]);
   // worry pill over the chart
   const wp = K.popIn(t, worryAt - 0.4, 0.5);

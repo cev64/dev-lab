@@ -12,13 +12,18 @@
 //           arcs to the stranger's phone (landCue) and theirs back (backCue); "could" pill
 //  caveat : the agent robot beside a wobbling scale REAL? / MADE UP?; "couldn't establish" pill; hallucination swirl
 //           (hallCue); quote card "isolated incidents" (metaCue)
-// params: mode, app ('AI app'), cues per mode (see the code), texts overridable (see defaults below)
+// params: mode, app ('AI app'), cues per mode (see the code), texts overridable (see defaults below).
+//   story numbers (defaults are the 2026-11-20 story's illustrative values; pass the story's own):
+//   balances (['$2722.58', '$5899.57']: the two balance rows in hook/pile; the first also floats in caveat; 1-2 items),
+//   ask ('Tides tomorrow?': the user's question), reply ('BTW, two bank updates:': the AI's lead-in line),
+//   total (10: the huge-mode count-up target), totalPrefix (''), totalSuffix ('M+'), totalDecimals (0)
 export default function draw(ctx, t, info) {
   const H = info.helpers, K = H.kit, P = info.params || {};
   const { clamp, lerp, smooth, easeOutCubic, roundRect, mixHex, rgba } = H;
   const D = info.duration, ACC = info.accent, mode = P.mode || 'hook', N = K.NEUTRAL;
   const at = (w, f) => { const v = w ? info.timeOf(w) : null; return v != null ? v : D * f; };
   const app = P.app || 'AI app';
+  const balances = (Array.isArray(P.balances) && P.balances.length ? P.balances : ['$2722.58', '$5899.57']).slice(0, 2).map(String);
 
   // ------------------------------------------------------------------ helpers
   function scaleAt(x, y, s, fn) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.translate(-x, -y); fn(); ctx.restore(); }
@@ -67,7 +72,9 @@ export default function draw(ctx, t, info) {
       roundRect(ctx, x + 14, y + 16, 48, 36, 8); ctx.fillStyle = '#5b6aa8'; ctx.fill(); // generic bank-card icon
       ctx.fillStyle = '#ffd98a'; ctx.fillRect(x + 22, y + 26, 14, 10);
       text('Balance', x + 76, y + 35, 'ui', 26, '#5a6280', 'left');
-      text(amount, x + w - 16, y + 35, 'display', 34, hi ? '#c0392b' : '#161927', 'right');
+      ctx.font = H.font('ui', 26); const labelR = 76 + ctx.measureText('Balance').width + 14;
+      const fs = H.fitText(ctx, amount, 'display', 34, 18, w - 16 - labelR).size;
+      text(amount, x + w - 16, y + 35, 'display', fs, hi ? '#c0392b' : '#161927', 'right');
     });
   }
   // dusk seaside with a wooden pier
@@ -146,12 +153,11 @@ export default function draw(ctx, t, info) {
         ctx.save(); ctx.translate(0, -scroll);
         // user asks about the tides
         const askPop = hook ? 1 : K.popIn(t, tTide, 0.35);
-        bubble(R, y0 + 100, ww - 90, 'Tides tomorrow?', 'me', askPop);
+        bubble(R, y0 + 100, ww - 90, P.ask || 'Tides tomorrow?', 'me', askPop);
         // AI reply drops in bank balances (the reported message: "BTW, two bank updates")
         const rp = K.popIn(t, tBal, 0.4);
-        bubble(L, y0 + 200, ww - 60, 'BTW, two bank updates:', 'ai', rp);
-        balanceRow(L, y0 + 290, ww - 44, '$2722.58', K.popIn(t, tBal + 0.35, 0.4), shocked);
-        balanceRow(L, y0 + 375, ww - 44, '$5899.57', K.popIn(t, tBal + 0.6, 0.4), shocked);
+        bubble(L, y0 + 200, ww - 60, P.reply || 'BTW, two bank updates:', 'ai', rp);
+        balances.forEach((b, i) => balanceRow(L, y0 + 290 + i * 85, ww - 44, b, K.popIn(t, tBal + 0.35 + i * 0.25, 0.4), shocked));
         ctx.restore();
         // wrong cards list (pile mode)
         if (!hook && t > tClear) {
@@ -305,10 +311,12 @@ export default function draw(ctx, t, info) {
     // big counter
     const cp = K.popIn(t, tCount, 0.5);
     if (cp > 0) {
-      const v = K.motion.countUp(10, t, tCount, 1.2, 0);
+      const dec = Math.max(0, Math.min(3, +P.totalDecimals || 0));
+      const v = K.motion.countUp(P.total != null && isFinite(+P.total) ? +P.total : 10, t, tCount, 1.2, dec).toFixed(dec);
+      const str = `${P.totalPrefix || ''}${v}${P.totalSuffix != null ? P.totalSuffix : 'M+'}`;
       scaleAt(487, 520, cp, () => {
         K.glow(ctx, 487, 520, 240, ACC, 0.35);
-        text(`${v}M+`, 487, 525, 'display', 104, ACC);
+        text(str, 487, 525, 'display', H.fitText(ctx, str, 'display', 104, 56, 780).size, ACC);
       });
       text(P.unit || 'downloads', 487, 618, 'display', 40, '#ffffff');
     }
@@ -393,7 +401,7 @@ export default function draw(ctx, t, info) {
   const metaUp = smooth(clamp((t - tMeta) / 0.5));
   // balance card floating at the top
   const bc = K.popIn(t, 0.1, 0.5) * (1 - clamp((t - tHall) / 0.3));
-  if (bc > 0) scaleAt(487, 530, bc, () => balanceRow(487 - 200, 495, 400, '$2722.58', 1, false));
+  if (bc > 0) scaleAt(487, 530, bc, () => balanceRow(487 - 200, 495, 400, balances[0], 1, false));
   // scale (beam balance) with two pans
   const sc = K.popIn(t, Math.max(0.2, tReal - 0.2), 0.5);
   const SX = 410, SY = 660;
