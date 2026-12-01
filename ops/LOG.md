@@ -39,6 +39,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   matches local (e2ad083).
   Improve: PR #67 merged (engine engineer, opus): debut-day/muse-mixup/chip-alert numbers became params (defaults byte-identical
   over 25 frames; alternate values checked in stills), and the PR #54 scenes were added to the README index.
+  PR #68 merged (engine engineer, opus): promoted signup-breach, search-split, archive-trail and speed-gap to the library with
+  generic defaults and the left-edge safe-area fixes, verified with stills of every mode (defaults + tonight's params).
+  sketch-reveal.js not promoted (time).
 - 2026-11-30 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "AI app builder Rocket is shutting down for good" (TechCrunch, Inc42, Analytics India Magazine, Unite.AI:
      Gujarat vibe-coding builder, rival to Lovable/Replit, emailed users, closes Dec 31, no new plans, download code and data;
