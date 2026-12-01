@@ -2,6 +2,43 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-01 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "OpenAI's new model unmasked a 200-year-old mystery artist" (primary: Mark Humphries' Generative History
+     Substack, Nov 24; TechCrunch Nov 30; Yale Beinecke catalog record. GPT-6.2 Astra, tested before release, named the Vicomte de
+     Chabot as the artist of an unsigned c.1808 Great Lakes sketchbook in 22 min 1 s, via one footnote in a 2014 PhD thesis that
+     pointed to journals in two archives; Humphries confirmed it with Chabot's 18 June 1808 "I took a sketch" entry; ~3 working days
+     to write it up; quote "intrigues me the most and frightens me"). Rubric ~73 (19/13/14/9/14/4). 65.8 s, -14.0 LUFS, style
+     neural, 100% scenes (new: sketch-reveal, archive-trail, speed-gap). TechCrunch says "20 minutes"; we used the primary source's 22.
+     Left out: the "math 11 months ago" quote, the drawing count (Substack and Yale disagree), the grad-student paraphrase.
+  2. (midday) "Google's giving your searches their own AI off switch" (Google Keyword blog + Search Help page; TechCrunch Nov 30 + Jul 6;
+     Euronews Jul 7; Tom's Guide: a new setting lets you keep Search Services History and opt out of future activity training
+     generative AI, rolling out globally over the coming months; before, it was all or nothing; data kept up to 4 years; EFF/CFA raised
+     concerns; no reason given). Rubric ~75 (20/17/10/8/17/3). 65.4 s, -14.0 LUFS, style flow, 100% scenes (new: search-split).
+     Left out: the Migliaccio & Rathod investigation (an investigation, not a finding).
+  3. (evening) "The SAT's College Board got hacked, likely with AI" (College Board security update Nov 27/29 (primary), NPR Nov 29,
+     Washington Examiner, CyberScoop: access to the new-account and CSS Profile systems; names and emails for a "subset of users";
+     password resets could be started in some cases; scale not disclosed; "preliminary assessment ... sophisticated AI tools"; a
+     spokesperson told NPR it "has the markings" of ARTEX, an open-source tool the FBI warned about; new accounts paused, CSS Profile
+     offline; one-time codes; no evidence test scores were accessed). Rubric ~78 (20/19/12/9/14/4). 68.9 s, -14.0 LUFS, style horizon,
+     ~87% scenes (new: signup-breach, 6 modes). Left out: "no SSNs", the $14B CSS figure, and other single-outlet details.
+  Order: evening went to the SAT breach (families/kids + "College Board" search, the pattern from talkie/ny-ai-toys comments), midday to
+  Google (an everyday-tool change; holds on For You), morning to the sketchbook.
+  Picks: Anthropic's six-week pretraining delay + 14-day "speed limit" (strong, but it's an "X says" essay; Anthropic covered often;
+  a good follow-up candidate if laws or a model date follow), Mark Chen crypto memo / Anthropic lattice results (crypto covered
+  yesterday), OpenAI $20B round and Apple-OpenAI trade-secret suits (inside baseball / allegations), Perplexity Comet lawsuit (a
+  claim only), Amazon Quick docs (product launch), Canada/FBI cyber items (thin). The Verge and Ars Technica can't be fetched from
+  here; producers used the primary sources + other outlets.
+  Lead review: claim tables vs scripts (all claims traced); contact sheets for all three (Google also re-pulled from the final MP4);
+  ffprobe 1080x1920 30 fps. Blemishes: the SAT "New accounts" card and the Google settings card sit ~40-55 px from the left edge
+  after the zoom (legible); the sketchbook cold open stamps the name at 1.55 s (frame 0 shows threads and the "?").
+  Drive: connector available; no 2026-12-01 titles existed; 3 Google Docs filed (fileSize 1 as before).
+  Timings: `git fetch origin` hung again (killed; fetched main by name); setup 1m42s; news 6 s; picks ~10 min; producers 14-15 min in
+  parallel; review + delivery ~10 min.
+  Problems: `clipper explainer` writes the ledger + delivery note even though producers are told not to; one producer avoided it
+  and its ledger entry was added by hand (BACKLOG item). publish-videos.sh got the 403 again at push, but remote videos/2026-12-01
+  matches local (e2ad083).
+  Improve: PR #67 merged (engine engineer, opus): debut-day/muse-mixup/chip-alert numbers became params (defaults byte-identical
+  over 25 frames; alternate values checked in stills), and the PR #54 scenes were added to the README index.
 - 2026-11-30 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "AI app builder Rocket is shutting down for good" (TechCrunch, Inc42, Analytics India Magazine, Unite.AI:
      Gujarat vibe-coding builder, rival to Lovable/Replit, emailed users, closes Dec 31, no new plans, download code and data;

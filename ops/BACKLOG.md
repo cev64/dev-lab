@@ -4,6 +4,9 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [ ] (2026-12-01) `clipper explainer` always writes data/ledger.json + deliveries/<date>.md, so producers told not to touch them
+      either do it anyway or skip the command (then the ledger entry has to be added by hand). Add a `--no-ledger` flag, or make
+      the lead's `--no-render --date` run also write the ledger entry, and update the producer brief in skill section 0.
 - [x] (done 2026-12-01, branch daily/2026-12-01-scene-params) (2026-11-20) Library scenes with story numbers baked into drawing code: debut-day.js ($83 line, price curve),
       muse-mixup.js (two bank balances), chip-alert.js (99% count-up); make them params. Also list the 2026-11-19 PR #54
       scenes in the engine/render/README.md index.

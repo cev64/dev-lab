@@ -2694,6 +2694,55 @@
         "https://www.thestar.com.my/tech/tech-news/2026/07/29/anthropic-ai-model-finds-flaws-in-tough-to-crack-encryption-algorithms"
       ],
       "video": "out/2026-11-30/2026-11-30-explainer-crypto-review.mp4"
+    },
+    {
+      "id": "2026-12-01-explainer-sat-breach",
+      "date": "2026-12-01",
+      "hook": "The SAT's College Board got hacked, likely with AI",
+      "topic": "AI HACK",
+      "title": "The SAT's College Board got hacked, likely with AI",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://newsroom.collegeboard.org/securityupdate",
+        "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+        "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/"
+      ],
+      "video": "out/2026-12-01/2026-12-01-explainer-sat-breach.mp4"
+    },
+    {
+      "id": "2026-12-01-explainer-sketchbook-ai",
+      "date": "2026-12-01",
+      "hook": "OpenAI's new model unmasked a 200-year-old mystery artist",
+      "topic": "AI HISTORIAN",
+      "title": "OpenAI's GPT-6.2 Astra names the artist of an anonymous 1808 sketchbook",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "https://collections.library.yale.edu/catalog/32369099"
+      ],
+      "video": "out/2026-12-01/2026-12-01-explainer-sketchbook-ai.mp4"
+    },
+    {
+      "id": "2026-12-01-explainer-google-ai-optout",
+      "date": "2026-12-01",
+      "hook": "Google's giving your searches their own AI off switch",
+      "topic": "PRIVACY",
+      "title": "Google splits AI training from search history",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "https://support.google.com/websearch/answer/17024959?hl=en",
+        "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/",
+        "https://www.euronews.com/next/2026/07/07/is-google-using-your-searches-to-train-its-ai-heres-how-to-opt-out",
+        "https://www.tomsguide.com/computing/google-wants-to-train-its-ai-on-your-search-history-you-dont-have-to-let-it"
+      ],
+      "video": "out/2026-12-01/2026-12-01-explainer-google-ai-optout.mp4"
     }
   ]
 }
