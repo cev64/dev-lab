@@ -10,10 +10,14 @@
 //  police  night school front washed red/blue, cruisers roll in far back, counter pill, "lawsuit says" pill,
 //          teens raise hands, small cuff icons, a spotlight on the bag + NOTHING FOUND stamp
 //  lawsuit courtroom: a LAWSUIT doc lands, three defendant tiles, two "asks" chips
-//  number  wall of 100 alert tiles flip to grey "false", one stays lit; >99% count-up; attribution pill
+//  number  wall of 100 alert tiles flip to grey "false", `lit` stay lit; `pct` count-up (">99%"); attribution pills
 //  caveat  NOT PROVEN banner over a raised gavel; verbatim quote panel with attribution
 // params: mode, date, place, flag, phoneHead, phoneSub, cancelStamp, chips, missed, officer, lawsuitPill, cars,
-//   found, docHead, docSub, defendants [3], asks [2], pct, pctLabel, pctBy, notProven, quote, by + cues (see each mode)
+//   found, docHead, docSub, defendants [3], asks [2], pctBy, pctBy2, notProven, quote, by + cues (see each mode)
+//   number-mode figures (defaults are the 2026-11-20 story's; pass the story's published number):
+//   pct (99: the count-up target), pctPrefix ('>'), pctSuffix ('%'), pctDecimals (0), lit (tiles of 100 that stay
+//   lit; default round(100 - pct), at least 1), pctLabel ('of alerts were'), pctWord ('false positives', turns accent
+//   on falseCue), pctSub ('no police needed'); cues watchCue, countCue, falseCue
 export default function draw(ctx, t, info) {
   const H = info.helpers, K = info.helpers.kit, P = info.params || {}, D = info.duration;
   const { clamp, roundRect, rgba, lerp } = H;
@@ -419,9 +423,14 @@ export default function draw(ctx, t, info) {
     K.world.room(ctx, { t, time: 'night', lamp: false, window: false, picture: false, plant: false });
     // wall of 100 alert tiles
     const N = 10, cell = 40, gx = 487 - (N * cell) / 2, gyy = 520;
+    const pct = P.pct != null && isFinite(+P.pct) ? +P.pct : 99, pdec = Math.max(0, Math.min(2, +P.pctDecimals || 0));
+    const nLit = Math.max(1, Math.min(99, Math.round(P.lit != null && isFinite(+P.lit) ? +P.lit : 100 - pct)));
+    // lit tiles: #67 first (as before), then a stable scatter
+    const litSet = new Set([67, ...Array.from({ length: N * N }, (_, i) => i).filter((i) => i !== 67)
+      .sort((a, b) => H.hash(a, 91) - H.hash(b, 91)).slice(0, nLit - 1)]);
     const flipStart = tCount - 0.2, flipDur = Math.max(1.2, tFalse - tCount + 0.6);
     for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
-      const idx = r * N + c, keep = idx === 67;
+      const idx = r * N + c, keep = litSet.has(idx);
       const appear = pop(0.05 + (r + c) * 0.025, 0.35); if (appear <= 0) continue;
       const order = H.hash(idx, 77), fl = keep ? 0 : clamp((t - flipStart - order * flipDur) / 0.25);
       const x = gx + c * cell, y = gyy + r * cell;
@@ -435,17 +444,17 @@ export default function draw(ctx, t, info) {
       ctx.restore();
     }
     // count-up
-    const v = K.countUp(99, t, tCount - 0.1, 0.7, 0);
+    const v = K.countUp(pct, t, tCount - 0.1, 0.7, pdec);
     if (t > tCount - 0.1) {
       const p = pop(tCount - 0.1);
       ctx.save(); ctx.translate(487, 1000); ctx.scale(p, p);
       panel(-370, -80, 740, 160, 0.94, ACC);
-      text(`>${Math.round(v)}%`, -185, 0, 'display', 96, ACC);
+      text(`${P.pctPrefix != null ? P.pctPrefix : '>'}${pdec ? v.toFixed(pdec) : Math.round(v)}${P.pctSuffix != null ? P.pctSuffix : '%'}`, -185, 0, 'display', 96, ACC, 'center', 330);
       ctx.restore();
       ctx.save(); ctx.globalAlpha = clamp(p);
-      text('of alerts were', 650, 955, 'ui', 28, '#ffffff', 'center', 300);
-      text('false positives', 650, 998, 'display', 36, fade(tFalse) > 0 ? ACC : '#ffffff', 'center', 300);
-      text('no police needed', 650, 1040, 'ui', 26, rgba('#ffffff', 0.8), 'center', 300);
+      text(P.pctLabel || 'of alerts were', 650, 955, 'ui', 28, '#ffffff', 'center', 300);
+      text(P.pctWord || 'false positives', 650, 998, 'display', 36, fade(tFalse) > 0 ? ACC : '#ffffff', 'center', 300);
+      text(P.pctSub != null ? P.pctSub : 'no police needed', 650, 1040, 'ui', 26, rgba('#ffffff', 0.8), 'center', 300);
       ctx.restore();
     }
     pill(487, 470, pop(tWatch - 0.6), P.pctBy || 'Per source', { size: 26, accent: true });
