@@ -18,9 +18,12 @@ Charlie posts three a day (morning, midday, evening), so each night delivers **3
    URLs, this skill's sections 2-5, the id `<date>-explainer-<slug>`, its working folder work/explainers/<id>/,
    the style it must use (`neural`, `flow`, `horizon` or `orb`; all different), and the instruction to stop after
    rendering and report: the claim table, the storyboard, the scene modules written, still paths, duration, LUFS.
-   Producers must not commit or deliver.
+   Producers must not commit or deliver: they render with `explainer --script S --date D --no-package`, which leaves
+   data/ledger.json and deliveries/<date>.md alone (no write races between parallel producers).
 3. Lead review (the quality gate): read each claim table against the script (delete or fix any unsupported claim and
-   re-render); look at each explainer's stills; reject anything that fails the rules. Then deliver (section 6).
+   re-render); look at each explainer's stills; reject anything that fails the rules. Then, for each approved script
+   in posting order, run `explainer --script S --date D --no-render`: it writes the delivery block and, since the MP4
+   exists, the ledger entry. Then deliver (section 6).
 4. Producers' good new scenes: the lead copies the best reusable ones into the shared scene library on a branch +
    PR (they are code), so the library grows every night.
 
