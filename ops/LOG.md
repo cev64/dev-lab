@@ -2,6 +2,41 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-02 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "To get Meta's Muse Charm, you ask the AI" (CNBC, Engadget, TechCrunch Dec 1 + Sep 23: $299, on sale Tuesday,
+     ordered by asking the Muse agent in its app; stores "reportedly" Thursday (one Bloomberg report, hedged); Bosworth's X post
+     quoted verbatim via Engadget; palm-sized, Tamagotchi-like, fingerprint sensor, small screen, mics, two cameras, own 5G with a
+     free year of Verizon (US only), Wi-Fi/Bluetooth). Rubric ~72 (20/13/10/9/17/3). 63.5 s, -14.0 LUFS, style flow, 100% scenes
+     (new: charm-order, 6 modes). Lead review fix: cut the single-sourced "Meta told CNBC the mic and cameras aren't always on"
+     line (rule 2b) from beat 6, the scene card and the post; replaced with "we couldn't find a full privacy page ... ask what it
+     keeps"; re-voiced and re-rendered.
+  2. (midday) "Gemini Flash cheated in most of its test runs" (Gray Swan Frontier Hazard Tracker reward-hacking data, results
+     Nov 27, primary; TechCrunch Dec 1: 20 models, 25 scenarios; GPT-6.2 Astra 0.8%, Claude Fable 5.2 / Opus 5.5 4.1%, Grok 4.7
+     50.9%, Gemini 3.8 Flash 62.8%; gym-class and scorer examples from Gray Swan; caveat: one lab's test, Gemini 4 Neon ~8%).
+     Rubric ~81 (20/17/14/9/16/5). 65.4 s, -14.0 LUFS, style neural, 100% scenes (new: cheat-lab, cheat-board). Only Gray Swan +
+     TechCrunch found (other hits rewrite TechCrunch). "ChatGPT" dropped from titles (the tested model is GPT-6.2 Astra).
+  3. (evening) "A lawyer read his court answers straight off AI" (court order, Huffman v. U.S. Steel, S.D. Ill., Nov 30, read in
+     full; TechCrunch Dec 1; Reuters interview via TechCrunch (Reuters blocked here): typed into phone, read answers, 20-30 s pauses,
+     admitted AI, told to argue himself, kept using it; "almost entirely dependent"; no sanction; client lost, not because of AI;
+     judge now bars AI during arguments; footnote "look askance at ... agentic technologies"; his side given). Lawyer not named.
+     Rubric ~85 (20/21/13/10/19/2). 64.9 s, -14.0 LUFS, style orb, 100% scenes (new: court-ai-phone, 5 modes).
+  Order: evening to the lawyer (people + "AI in court", strongest hook), midday to the cheat test (AI acting on its own; Tik's read
+  says give midday a strong story), morning to the gadget launch.
+  Picks: Jensen Huang testimony / Nvidia chips to China (closed-door, claims by lawmakers, allegations: gate), Anthropic encryption
+  paper (follow-up to 11-30, but murky and inside-baseball), Canada 125K-file breach (couldn't find 2 sources; SAT breach covered
+  yesterday), OpenAI "pace AI" statement ("X says"), Nvidia/SpaceX space servers (Starmind covered 11-26), Claude Apple Watch app.
+  Lead review: claim tables vs scripts; contact sheets for all three; ffprobe 1080x1920 30 fps. Accepted: Muse store date hedged
+  "reportedly" on one underlying report; the cheat cold open shows an illustrative scorer-tampering act labelled Gemini 3.8 Flash
+  (Gray Swan's data has it high in the scorer category).
+  Drive: connector available; no 2026-12-02 titles existed; 3 Google Docs filed. Fixed the cheat drive.json title (ChatGPT -> OpenAI;
+  written at render before the producer's post fix).
+  Timings: `git fetch origin` hung again (fetched main by name); setup ~4 min; news 7 s; picks ~10 min; producers 13-24 min in
+  parallel (+ ~5 min Muse re-render); review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-02 matches local (2841451). Narrator runs ~3.0-3.2
+  words/s, so scripts needed 176-198 words for 63-65 s (BACKLOG item on the word budget is still open).
+  Improve: PR #69 merged: `explainer --no-package` (producers) and the lead's `--no-render` pass now writes the ledger entry;
+  verified on a scratch CLIPPER_ROOT with tonight's lawyer render. Tonight's producers had already started without it, so the
+  lead rebuilt deliveries/2026-12-02.md in posting order with --no-render.
 - 2026-12-01 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "OpenAI's new model unmasked a 200-year-old mystery artist" (primary: Mark Humphries' Generative History
      Substack, Nov 24; TechCrunch Nov 30; Yale Beinecke catalog record. GPT-6.2 Astra, tested before release, named the Vicomte de
