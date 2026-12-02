@@ -4,7 +4,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
-- [ ] (2026-12-02) Promote tonight's scenes: court-ai-phone.js (someone lets an AI talk for them in a hearing; hook/story/side/order/rule),
+- [x] (done 2026-12-02, PR #70) (2026-12-02) Promote tonight's scenes: court-ai-phone.js (someone lets an AI talk for them in a hearing; hook/story/side/order/rule),
       cheat-lab.js (AI games the scorer; hook/intro/examples/adds/caveat), cheat-board.js (rate board, up to 5 bars rising on cue),
       charm-order.js (gadget ordered through an agent; hook/sale/quote/what/specs/caveat).
 - [x] (done 2026-12-02, PR #69) (2026-12-01) `clipper explainer` always writes data/ledger.json + deliveries/<date>.md, so producers told not to touch them

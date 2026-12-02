@@ -37,6 +37,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Improve: PR #69 merged: `explainer --no-package` (producers) and the lead's `--no-render` pass now writes the ledger entry;
   verified on a scratch CLIPPER_ROOT with tonight's lawyer render. Tonight's producers had already started without it, so the
   lead rebuilt deliveries/2026-12-02.md in posting order with --no-render.
+  PR #70 merged (engine engineer, opus): promoted court-ai-phone, cheat-lab, cheat-board and charm-order to the library with neutral
+  defaults, cue fractions, story text as params, and safe-area fixes (scene zoom stacks on the template zoom, so pills now stay inside
+  x 135-840); verified with stills of every mode (defaults + tonight's params). Reusers must pass story text and cues as params.
 - 2026-12-01 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "OpenAI's new model unmasked a 200-year-old mystery artist" (primary: Mark Humphries' Generative History
      Substack, Nov 24; TechCrunch Nov 30; Yale Beinecke catalog record. GPT-6.2 Astra, tested before release, named the Vicomte de
