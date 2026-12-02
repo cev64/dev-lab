@@ -282,7 +282,11 @@ def delivery_block(script: dict, clip: dict, video_rel: str | None, stock_credit
     return "\n".join(lines) + "\n"
 
 
-def explainer(paths: Paths, script_path: Path, date: str | None = None, render: bool = True) -> dict:
+def explainer(paths: Paths, script_path: Path, date: str | None = None, render: bool = True,
+              package: bool = True) -> dict:
+    """Build + render one explainer. package=False (producers) skips deliveries/<date>.md and the ledger; the lead
+    then runs `explainer --no-render --date D` per script, which writes the delivery block and, when the MP4 exists,
+    the ledger entry."""
     date = date or today_et()
     script = load_script(script_path)
     eid = script["id"]
@@ -309,6 +313,9 @@ def explainer(paths: Paths, script_path: Path, date: str | None = None, render: 
     if video is None and (paths.root / "out" / date / f"{eid}.mp4").exists():  # copy-only re-run (--no-render)
         video = paths.root / "out" / date / f"{eid}.mp4"
     video_rel = str(video.relative_to(paths.root)) if video else None
+    if not package:
+        log(f"explainer: --no-package: deliveries/ and the ledger left untouched for {eid}")
+        return {"id": eid, "video": video_rel, "duration": clip["duration"]}
     dpath = paths.root / "deliveries" / f"{date}.md"
     dpath.parent.mkdir(parents=True, exist_ok=True)
     existing = dpath.read_text(encoding="utf-8") if dpath.exists() else f"# Deliveries {date}\n\n"
@@ -319,7 +326,7 @@ def explainer(paths: Paths, script_path: Path, date: str | None = None, render: 
         dpath.write_text(existing, encoding="utf-8")
     else:
         dpath.write_text(existing + block, encoding="utf-8")
-    if render and video:
+    if video:  # fresh render, or a --no-render re-run over an existing MP4
         data = ledger.load(paths.ledger)
         exp = data.setdefault("explainers", [])
         if not any(e["id"] == eid for e in exp):

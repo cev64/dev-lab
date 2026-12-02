@@ -107,6 +107,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--script", required=True, type=Path)
     p.add_argument("--date", default=None)
     p.add_argument("--no-render", action="store_true")
+    p.add_argument("--no-package", action="store_true",
+                   help="do not touch deliveries/ or the ledger (producers); the lead re-runs with --no-render")
 
     p = sub.add_parser("news", help="recent AI headlines for the explainer track -> work/news.json")
     p.add_argument("--days", type=float, default=3)
@@ -156,7 +158,7 @@ def main(argv: list[str] | None = None) -> int:
     elif a.cmd == "explainer":
         from .explainer import explainer
 
-        print(json.dumps(explainer(paths, a.script, date=a.date, render=not a.no_render), indent=2))
+        print(json.dumps(explainer(paths, a.script, date=a.date, render=not a.no_render, package=not a.no_package), indent=2))
     elif a.cmd == "news":
         from .news import news
 
