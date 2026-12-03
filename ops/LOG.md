@@ -36,6 +36,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   attacker script (163 words -> 64.4 s) vs ~3.0 on the others.
   Improve: PR #71 merged: news feeds + Guardian AI, AP (via Google News), NPR tech, Engadget (backlog 2026-11-15 slow-news item);
   verified with `news --days 3` (Guardian 18, AP 13, Engadget 4 recent AI items; 2 Guardian stories in the top 15).
+  PR #72 merged (engine engineer, opus): promoted ai-attacker.js, feed-belt.js and tier-drop.js (from dots-plus.js) to the library
+  with neutral defaults, story text/numbers as params, cue fractions and safe-area clamps (x 135-840); verified with 72 stills
+  (every mode, defaults + tonight's params), no renderer errors; lead checked the tier-drop defaults sheet.
 - 2026-12-02 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "To get Meta's Muse Charm, you ask the AI" (CNBC, Engadget, TechCrunch Dec 1 + Sep 23: $299, on sale Tuesday,
      ordered by asking the Muse agent in its app; stores "reportedly" Thursday (one Bloomberg report, hedged); Bosworth's X post

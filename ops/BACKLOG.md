@@ -4,7 +4,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
-- [ ] (2026-12-03) Promote tonight's scenes: ai-attacker.js (autonomous attacker vs shielded building; hook/story/number/todo/slip/caveat),
+- [x] (done 2026-12-03, PR #72) (2026-12-03) Promote tonight's scenes: ai-attacker.js (autonomous attacker vs shielded building; hook/story/number/todo/slip/caveat),
       feed-belt.js (recommendation conveyor + gate + stamps for platform label/moderation rules; hook/make/stop/sort/post/review),
       dots-plus.js (price-tier drop: hook price-tag flip, plans cards, drop scale, two-lane usage limit). Make story text params.
 - [x] (done 2026-12-02, PR #70) (2026-12-02) Promote tonight's scenes: court-ai-phone.js (someone lets an AI talk for them in a hearing; hook/story/side/order/rule),
