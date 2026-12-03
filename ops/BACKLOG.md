@@ -4,6 +4,9 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [ ] (2026-12-03) Promote tonight's scenes: ai-attacker.js (autonomous attacker vs shielded building; hook/story/number/todo/slip/caveat),
+      feed-belt.js (recommendation conveyor + gate + stamps for platform label/moderation rules; hook/make/stop/sort/post/review),
+      dots-plus.js (price-tier drop: hook price-tag flip, plans cards, drop scale, two-lane usage limit). Make story text params.
 - [x] (done 2026-12-02, PR #70) (2026-12-02) Promote tonight's scenes: court-ai-phone.js (someone lets an AI talk for them in a hearing; hook/story/side/order/rule),
       cheat-lab.js (AI games the scorer; hook/intro/examples/adds/caveat), cheat-board.js (rate board, up to 5 bars rising on cue),
       charm-order.js (gadget ordered through an agent; hook/sale/quote/what/specs/caveat).
@@ -22,7 +25,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
       ctx.save/restore lines in officer()), confession-desk.js (police desk self-report, pass under review; confess/caveat),
       ipo-orderbook.js (order slips vs share supply; hook/pitch/book), ipo-allocation.js (who gets shares, retail slice,
       price/trade dates; hands/retail/next). The two IPO modules share hall-drawing code: make it one helper.
-- [ ] (2026-11-15) Slow-news nights: the 3-day feed often has fewer than 3 stories that clear the gates. Add more
+- [x] (done 2026-12-03, PR #71) (2026-11-15) Slow-news nights: the 3-day feed often has fewer than 3 stories that clear the gates. Add more
       consumer feeds (e.g. AP technology, Yonhap/Korea Herald English, Guardian tech) to config/news_sources.json.
 - [ ] (2026-11-14) Promote tonight's scenes: worry-board.js (ranked survey board, item rockets to #1; hook/survey/climb),
       hype-balloon.js (AI-stocks balloon, pin that never pops, spillover to factory/house; worry/spill), debt-datacenter.js

@@ -2,6 +2,40 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-03 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "ChatGPT's do-it-for-you agents just got $80 cheaper" (OpenAI Dec 2 post + help center (dot included with Plus,
+     "Plus usage limits apply", Pro from $100), release notes Sep 29; TechCrunch Dec 2; The Verge via syndicated copies (theverge.com
+     blocked here); Al Jazeera Sep 30 for the restaurant example; 9to5Mac/Engadget for "limits not yet clear"). Dropped: "100M paying
+     subscribers" (TechCrunch only), "rolling out gradually" (OpenAI only). Rubric ~72 (20/15/12/8/17/0). 64.0 s, -14.0 LUFS, style orb,
+     100% scenes (new: dots-plus.js, modes hook/plans/drop/dot/reach/limit).
+  2. (midday) "Instagram will stop pushing AI photos that pretend" (Instagram creators blog Dec 2 (primary) + TechCrunch Dec 2: realistic
+     AI needs a label; unlabeled = not recommended until labelled; repeat offenders lose the whole profile; cartoons and minor edits
+     exempt; label "neutral", no reach penalty; pre-post AI-signal warning; review on mistakes; camera-capture label). Left out: Facebook
+     "AI-generated Page" (TechCrunch only). Rubric ~76 (20/18/10/9/16/3). 67.2 s, -14.0 LUFS, style neural, 100% scenes (new: feed-belt.js,
+     modes hook/make/stop/sort/post/review).
+  3. (evening) "An AI hacker tried breaking in for two weeks" (Perplexity postmortem Dec 2 (primary) + TechCrunch Dec 2: autonomous agent
+     on open-source harness Cairn after Bedrock frontier-model access; ~48,000 requests in 13 min on Nov 2; 40+ throwaway emails, ~290
+     proxies; 276 self-made tasks; 4,328 repo forks queued; every probe blocked, "came away with nothing"; attacker's exposed server
+     showed intrusions at two unnamed companies, both warned; no campaign reached Bedrock; operator unknown). Numbers are from the
+     primary only and framed "Perplexity says"; no third outlet found. Rubric ~83 (20/21/14/10/14/4). 64.4 s, -14.0 LUFS, style horizon,
+     100% scenes (new: ai-attacker.js, modes hook/story/number/todo/slip/caveat).
+  Order: evening to the AI attacker (AI acting on its own + caught, the kind that held best: self-replicate, artex-exposed), midday to
+  Instagram (touches everyone who scrolls), morning to the price/plan story.
+  Skipped: Chinese labs distilling Gemini (single-outlet The Information report), post-quantum joint statement (inside-baseball,
+  "X says"), Bernie Sanders "national emergency" ("X says"), OpenAI/Cursor/SpaceX (inside-baseball), Gemini 4 Live (could not verify a
+  second source; The Verge blocked), Facebook Dating AI quizzes (AI dating covered 11-30), Jensen Huang/Megaspeed (allegations: gate).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 64.0-67.2 s. Fix: the
+  attacker's "Cairn / open-source agent tool" pills sat at x~20 (outside the safe area) -> moved to x 310 and re-rendered (verified
+  still at 29 s). Accepted: the dots "limit" beat draws the Pro bar longer than Plus with "?" markers and "not spelled out" (illustrative,
+  hedged in narration); "Then it slipped" (it = the attacker; the post says the server "was left" open).
+  Drive: connector available; no 2026-12-03 titles existed; 3 Google Docs filed.
+  Timings: `git fetch origin` hung again (killed; fetched main by name); setup ~4 min; news 5 s; picks ~8 min; producers 12-15 min in
+  parallel (+ ~1 min attacker re-render); review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-03 matches local (ad614eb). voice warned about
+  clipped samples after normalisation (1 / 37 / 238); true peak -2.8 to -3.2 dBTP, so left as is. Narrator pace varied: 2.6 w/s on the
+  attacker script (163 words -> 64.4 s) vs ~3.0 on the others.
+  Improve: PR #71 merged: news feeds + Guardian AI, AP (via Google News), NPR tech, Engadget (backlog 2026-11-15 slow-news item);
+  verified with `news --days 3` (Guardian 18, AP 13, Engadget 4 recent AI items; 2 Guardian stories in the top 15).
 - 2026-12-02 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "To get Meta's Muse Charm, you ask the AI" (CNBC, Engadget, TechCrunch Dec 1 + Sep 23: $299, on sale Tuesday,
      ordered by asking the Muse agent in its app; stores "reportedly" Thursday (one Bloomberg report, hedged); Bosworth's X post

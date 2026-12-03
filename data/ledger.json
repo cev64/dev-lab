@@ -2788,6 +2788,54 @@
         "https://techcrunch.com/2026/09/23/meta-made-a-tamagotchi-like-wearable-for-its-muse-ai-agent/"
       ],
       "video": "out/2026-12-02/2026-12-02-explainer-muse-charm.mp4"
+    },
+    {
+      "id": "2026-12-03-explainer-dots-plus",
+      "date": "2026-12-03",
+      "hook": "ChatGPT's do-it-for-you agents just got $80 cheaper",
+      "topic": "AI AGENTS",
+      "title": "ChatGPT's do-it-for-you agents just got $80 cheaper",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://help.openai.com/en/articles/20001530",
+        "https://help.openai.com/en/articles/9793128-chatgpt-pro-tiers",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "https://www.aljazeera.com/economy/2026/9/30/openai-launches-dots-personal-ai-assistant-built-to-handle-everything",
+        "https://9to5mac.com/?p=1081967"
+      ],
+      "video": "out/2026-12-03/2026-12-03-explainer-dots-plus.mp4"
+    },
+    {
+      "id": "2026-12-03-explainer-insta-ai-labels",
+      "date": "2026-12-03",
+      "hook": "Instagram will stop pushing AI photos that pretend",
+      "topic": "AI LABELS",
+      "title": "Instagram will stop pushing AI photos that pretend",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      ],
+      "video": "out/2026-12-03/2026-12-03-explainer-insta-ai-labels.mp4"
+    },
+    {
+      "id": "2026-12-03-explainer-ai-attacker",
+      "date": "2026-12-03",
+      "hook": "An AI hacker tried breaking in for two weeks",
+      "topic": "AI SECURITY",
+      "title": "An AI hacker tried breaking in for two weeks",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      ],
+      "video": "out/2026-12-03/2026-12-03-explainer-ai-attacker.mp4"
     }
   ]
 }
