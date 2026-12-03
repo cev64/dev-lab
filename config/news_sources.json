@@ -114,6 +114,38 @@
       "weight": 1
     },
     {
+      "id": "guardian-ai",
+      "name": "The Guardian - AI",
+      "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "kind": "press",
+      "weight": 2,
+      "note": "Consumer outlet (added 2026-12-03, BACKLOG slow-news item)"
+    },
+    {
+      "id": "ap-ai-gnews",
+      "name": "AP AI coverage via Google News RSS",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+when:3d+source:Associated+Press&hl=en-US&gl=US&ceid=US:en",
+      "kind": "press",
+      "weight": 2,
+      "note": "Consumer outlet (added 2026-12-03); Google News links must be resolved to apnews.com before citing"
+    },
+    {
+      "id": "npr-tech",
+      "name": "NPR - Technology",
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "kind": "press",
+      "weight": 1,
+      "note": "Consumer outlet (added 2026-12-03); filtered to AI by keyword"
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "url": "https://www.engadget.com/rss.xml",
+      "kind": "press",
+      "weight": 1,
+      "note": "Consumer gadgets (added 2026-12-03); filtered to AI by keyword"
+    },
+    {
       "id": "hf-blog",
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
