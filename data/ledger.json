@@ -2836,6 +2836,63 @@
         "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
       ],
       "video": "out/2026-12-03/2026-12-03-explainer-ai-attacker.mp4"
+    },
+    {
+      "id": "2026-12-04-explainer-bitcoin-encryption",
+      "date": "2026-12-04",
+      "hook": "Big Tech joined the encryption alarm, then Bitcoin tumbled",
+      "topic": "ENCRYPTION",
+      "title": "Big Tech backs a US encryption warning; Bitcoin falls to a two-year low",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "https://www.wfsb.com/2026/12/04/bitcoin-tumbles-2-year-low-following-significant-threat-discovered-by-ai-companies/",
+        "https://www.ibtimes.co.uk/bitcoin-falls-ai-quantum-computing-crypto-security-fears-1836582",
+        "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+        "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+        "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+      ],
+      "video": "out/2026-12-04/2026-12-04-explainer-bitcoin-encryption.mp4"
+    },
+    {
+      "id": "2026-12-04-explainer-doordash-ai-hack",
+      "date": "2026-12-04",
+      "hook": "AI tools just got into DoorDash users' delivery addresses",
+      "topic": "SECURITY",
+      "title": "DoorDash says AI tools were used to get users' addresses",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+        "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
+        "https://www.yahoo.com/news/us/articles/doordash-says-customer-data-exposed-051643365.html",
+        "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+        "https://www.digitaltrends.com/phones/doordash-is-the-latest-victim-of-an-ai-powered-cyberattack/"
+      ],
+      "video": "out/2026-12-04/2026-12-04-explainer-doordash-ai-hack.mp4"
+    },
+    {
+      "id": "2026-12-04-explainer-amazon-ai-toys",
+      "date": "2026-12-04",
+      "hook": "Amazon just pulled talking AI toys from its store",
+      "topic": "AI TOYS",
+      "title": "Amazon just pulled talking AI toys from its store",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.yahoo.com/news/us/articles/amazon-pulls-ai-toys-over-182127688.html",
+        "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
+        "https://www.techtimes.com/articles/332096/20261203/amazon-removes-ai-powered-toys-its-platform-over-child-safety-privacy-concerns.htm",
+        "https://www.theregister.com/2025/11/13/ai_toys_fmatches_knives_kink/",
+        "https://www.thestar.com.my/tech/tech-news/2025/11/25/an-ai-toy-bear-speaks-of-sex-knives-and-pills-a-consumer-group-warns",
+        "https://techbytes.app/posts/amazon-bans-ai-toys-that-taught-kids-about-bondage-and/",
+        "https://www.channelnews.com.au/amazon-and-ebay-face-growing-pressure-to-remove-ai-powered-childrens-toys/",
+        "https://frnt.com/story/96936/amazon-removes-ai-powered-toys-following-reports-of-inappropriate-content"
+      ],
+      "video": "out/2026-12-04/2026-12-04-explainer-amazon-ai-toys.mp4"
     }
   ]
 }

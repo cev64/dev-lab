@@ -2,6 +2,37 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-04 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning, follow-up to 11-30 crypto-review) "Big Tech joined the encryption alarm, then Bitcoin tumbled" (CISA/ONCD/NSA joint
+     statement Dec 2 + Anthropic-hosted industry statement (primary; 9 signers incl. Meta, most outlets say 8: video shows names, no
+     count); The Record, Al Jazeera, CNBC, MacRumors; AP (via WFSB) + IBTimes UK for Bitcoin below $52,000 several times on Thursday,
+     lowest since Aug 2024; causation worded only as AP/CoinShares put it; "no immediate and widespread threat" per agencies). Lead
+     review fix: dropped AP-only "~$97,000 early this year" (a search found ~$87,575 as the 2026 start price elsewhere), re-rendered.
+     Rubric ~76 (20/17/13/8/16/2). 64.4 s, -14.0 LUFS, style neural, 100% scenes (new: alarm-coin.js, modes
+     hook/agencies/statement/price/link/unknown). No financial advice.
+  2. (midday) "AI tools just got into DoorDash users' delivery addresses" (DoorDash consumer + Dasher help-center notices (primary),
+     CNN via Yahoo, Bloomberg headline/snippet (bot-walled), Digital Trends: found in November; "automated AI tools"; mostly contact
+     info; no passwords/cards/full bank details; no password change needed; scam warning + "will never ask for your password";
+     number affected not disclosed; no evidence of who/why; law enforcement + independent firm). Countries are from CNN/Bloomberg/
+     Digital Trends (not in DoorDash's notice). Rubric ~80 (20/21/11/9/17/2). 65.1 s, -14.0 LUFS, style orb, ~94% scenes (new:
+     address-heist.js, modes hook/story/data/safe/scam/caveat).
+  3. (evening) "Amazon just pulled talking AI toys from its store" (Amazon statement via The Independent; TNW, Tech Times, Tech Bytes
+     (Verge summary), The Register + NYT/The Star for PIRG's findings, ChannelNews for 150+ groups; WSB-TV finding via The Independent
+     (+ FRNT aggregator)). Accepted: PIRG findings partly date from its Nov 2025 report; the script says "tested" without dating them.
+     Rubric ~84 (20/22/13/10/15/4). 67.3 s, -14.0 LUFS, style flow, 100% scenes (new: toy-pulled.js, modes
+     hook/lab/gate/letter/bedroom/caveat).
+  Order: evening to the kids/AI-toys story (kids and companion bots drew the most comments last week; "Amazon AI toys" is searched),
+  midday to DoorDash (anyone with the app), morning to the encryption/market follow-up.
+  Skipped: US chip-export bills (inside-baseball), TeraWulf $5B debt (finance), OpenAI UN human-rights complaint (allegation, "X
+  says"), OpenAI revenue miss (single-outlet WSJ report), Anthropic Nasdaq 100 (covered IPO earlier; finance), Dew browser and Google
+  Pillowfort (product, single source), Jensen Huang stories (allegations gate), DeepSeek open-source limits (Reuters only, unreadable
+  via Google News), Bernie Sanders "national emergency" ("X says").
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 64.4-67.3 s.
+  Drive: connector available; no 2026-12-04 titles existed; 3 Google Docs filed.
+  Timings: `git fetch origin` hung again (killed; fetched main by name); setup ~4 min; news 4 s; picks ~5 min; producers 10-13 min in
+  parallel (+ ~4 min Bitcoin re-render); review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-04 matches local (04efaaa). theverge.com, pirg.org
+  and the Guardian blocked fetches; producers used syndicated copies. Hooks ran 3.5-3.8 s (target 3 s).
 - 2026-12-03 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "ChatGPT's do-it-for-you agents just got $80 cheaper" (OpenAI Dec 2 post + help center (dot included with Plus,
      "Plus usage limits apply", Pro from $100), release notes Sep 29; TechCrunch Dec 2; The Verge via syndicated copies (theverge.com
