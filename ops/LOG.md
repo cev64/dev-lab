@@ -33,6 +33,10 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   parallel (+ ~4 min Bitcoin re-render); review + delivery ~10 min.
   Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-04 matches local (04efaaa). theverge.com, pirg.org
   and the Guardian blocked fetches; producers used syndicated copies. Hooks ran 3.5-3.8 s (target 3 s).
+  Improve: PR #73 merged (engine engineer, opus): promoted address-heist.js, toy-pulled.js and alarm-coin.js to the library with
+  neutral defaults, story text/labels/numbers as params, cue fractions or word#n, safe-area clamps (x 135-840); verified with 144
+  stills (6 modes x 4 times x defaults/tonight's params), no renderer errors; lead checked the defaults contact sheet. Known nits left:
+  toy-pulled caveat box ends in the header area, gate stamp briefly crosses the checklist chips.
 - 2026-12-03 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "ChatGPT's do-it-for-you agents just got $80 cheaper" (OpenAI Dec 2 post + help center (dot included with Plus,
      "Plus usage limits apply", Pro from $100), release notes Sep 29; TechCrunch Dec 2; The Verge via syndicated copies (theverge.com
