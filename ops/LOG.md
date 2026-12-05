@@ -38,6 +38,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-05 matches local (76cb566). theverge.com,
   theguardian.com, bbc.co.uk, arstechnica.com blocked fetches; Forbes, Inc., Business Standard, ANI returned 403. 2-10 clipped samples
   after voice normalisation (all three), not audible in review.
+  Improve: PR #74 merged (engine engineer, opus): promoted file-room.js, royalty-pipe.js and chat-sale.js to the library with neutral
+  defaults, story text/numbers as params, word#n or fraction cues, text clamped to x 135-840 (fixes tonight's chat-sale label nit);
+  verified with 136 stills (defaults + tonight's params), no renderer errors; lead checked the defaults contact sheet. Known nits
+  left: chat-sale split pill briefly covers the mover's head; some art (robot singer, gavel, buildings) reaches past x 840; tonight's
+  look needs `moves` (chat-sale transfer) and `rollCue: "rolling"` (royalty-pipe cutoff).
 - 2026-12-04 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning, follow-up to 11-30 crypto-review) "Big Tech joined the encryption alarm, then Bitcoin tumbled" (CISA/ONCD/NSA joint
      statement Dec 2 + Anthropic-hosted industry statement (primary; 9 signers incl. Meta, most outlets say 8: video shows names, no

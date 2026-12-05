@@ -4,6 +4,9 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [x] (done 2026-12-05, PR #74) (2026-12-05) Promote tonight's scenes: file-room.js, royalty-pipe.js, chat-sale.js.
+- [ ] (2026-12-05) chat-sale.js split mode: buyer-name pill briefly covers the mover's head; royalty-pipe robot singer and chat-sale
+      gavel/buildings reach past x 840 (art only, no text).
 - [x] (done 2026-12-04, PR #73) (2026-12-04) Promote tonight's scenes: address-heist.js, toy-pulled.js, alarm-coin.js.
 - [ ] (2026-12-04) toy-pulled.js nits: caveat mode's lifted box ends in the header area; gate stamp crosses the checklist chips.
 - [x] (done 2026-12-03, PR #72) (2026-12-03) Promote tonight's scenes: ai-attacker.js (autonomous attacker vs shielded building; hook/story/number/todo/slip/caveat),
