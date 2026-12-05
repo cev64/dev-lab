@@ -2,6 +2,42 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-05 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning, follow-up to 11-27 chat-auction) "Character.AI's platform, chats included, just found a buyer" (Character.AI Dec 2 auction
+     notice (primary): Smirks and Pangs Acquisition LLC, bid "over $32 million in cash and other valuable consideration"; brand, website,
+     apps, AI models; Disney affiliate $20M non-exclusive licence; accounts + chat histories move, under-18 accounts don't; "not a sale of
+     user data"; Engadget, Malwarebytes, TechCrunch, Gizmodo, The Record (DOJ watchdog "ambiguous"), Data Phoenix; buyer formed Nov 13;
+     42 AGs / 21M+ accounts objected to an earlier version; sale hearing Dec 7-8). Producer corrected the brief: $32M is cash + other
+     consideration, not cash. Dropped: Octave Advisors (outlets vs filing disagree), delete/export advice. Rubric ~82 (18/21/13/8/17/5).
+     65.2 s, -14.0 LUFS, style orb, 100% scenes (new: chat-sale.js, modes hook/bid/split/transfer/objection/court).
+  2. (midday) "YouTube's cutting fully AI songs off subscription money" (YouTube blog Dec 4 (primary): exclude fully AI tracks from
+     subscription payouts, rolling out now, low-quality AI tracks recommended less, opt-in singing-voice detection; Engadget, Digital
+     Trends ("hasn't said when they'll reach everyone"), Business Upturn; Alphabet Q3 remarks + MBW for 150M+ subs incl. trials; ads
+     point via Engadget/Business Upturn relaying paywalled Variety, worded "may"). Dropped: Lyria by name, Tidal "29 million", label
+     backing. Rubric ~83 (20/20/12/9/18/4). 64.2 s, -14.0 LUFS, style flow, 100% scenes (new: royalty-pipe.js, modes
+     cutoff/pool/notban/voice/unclear).
+  3. (evening) "An AI hacking tool likely got into CIA networks" (NYT Dec 4 via Reuters/AsiaOne + Fox/Yahoo: China-linked hackers likely
+     behind several breaches incl. CIA, FBI, USDA systems, using Artex; NYT Nov 24 via The Nightly, Ynetnews, BankInfoSecurity, IBTimes UK
+     for the November CIA/NGA/ODNI breach of an unclassified system, the FBI NCIC hack, the FBI's Nov 13 Artex alert, ODNI "no
+     disruptions to critical capabilities or classified systems", CIA declined comment, Beijing denies). Attribution worded "the Times
+     reports / likely" throughout. Dropped: Japan/South Korea attacks (one source), SpyCloud quote (states guilt). "Experts say AI lowers
+     the bar" rests on Fox's paraphrase + Reuters' "rapid succession": accepted as attributed. Note: TechRadar page carried planted
+     instructions; producer ignored it and did not cite it. Rubric ~80 (20/22/12/9/13/4). 71.1 s, -14.0 LUFS, style horizon, ~94% scenes
+     (new: file-room.js, modes hook/story/tool/context/open/caveat).
+  Order: evening to the AI-hacking story (AI tools acting against real targets held best: self-replicate, artex-exposed, ai-attacker),
+  midday to YouTube music (anyone who pays for Music/Premium), morning to the Character.AI follow-up.
+  Skipped: TSMC +$100B Arizona (groundbreaking of a plan announced in July; company statement), Nvidia late 10-Q / "tone at the top"
+  filing and Huang transcript stories (real-person scandal, allegations gate), OpenAI vs Apollo evaluator access ("X says" dispute),
+  FT/RAND lab-security reviews (overlaps tonight's hack story; FT paywalled), AI stocks sell-off (finance), Motional Las Vegas (Dec 2,
+  could not confirm details), BBC viral real-person chatbot (could not open), Guardian US-states feature.
+  Lead review: claim tables vs scripts and post copy (re-fetched Digital Trends for the verbatim "reach everyone" phrase); contact
+  sheets for all three; ffprobe 1080x1920 30 fps 64.2-71.1 s. Nit accepted: chat-sale transfer mode's "Character.AI" building label
+  sits at the left edge (partly outside x 60).
+  Drive: connector available; no 2026-12-05 titles existed; 3 Google Docs filed.
+  Timings: setup ~4 min; news 4 s; picks ~10 min; producers 12-15 min in parallel; review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-05 matches local (76cb566). theverge.com,
+  theguardian.com, bbc.co.uk, arstechnica.com blocked fetches; Forbes, Inc., Business Standard, ANI returned 403. 2-10 clipped samples
+  after voice normalisation (all three), not audible in review.
 - 2026-12-04 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning, follow-up to 11-30 crypto-review) "Big Tech joined the encryption alarm, then Bitcoin tumbled" (CISA/ONCD/NSA joint
      statement Dec 2 + Anthropic-hosted industry statement (primary; 9 signers incl. Meta, most outlets say 8: video shows names, no

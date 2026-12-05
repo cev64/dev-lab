@@ -2893,6 +2893,61 @@
         "https://frnt.com/story/96936/amazon-removes-ai-powered-toys-following-reports-of-inappropriate-content"
       ],
       "video": "out/2026-12-04/2026-12-04-explainer-amazon-ai-toys.mp4"
+    },
+    {
+      "id": "2026-12-05-explainer-chatbot-sold",
+      "date": "2026-12-05",
+      "hook": "Character.AI's platform, chats included, just found a buyer",
+      "topic": "AI PRIVACY",
+      "title": "Character.AI picks a buyer for its platform, chat histories included",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+        "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+        "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+        "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+        "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
+        "https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale",
+        "https://dataphoenix.info/news/character-ai-auction-bidder-chat-data-terms"
+      ],
+      "video": "out/2026-12-05/2026-12-05-explainer-chatbot-sold.mp4"
+    },
+    {
+      "id": "2026-12-05-explainer-youtube-ai-music",
+      "date": "2026-12-05",
+      "hook": "YouTube's cutting fully AI songs off subscription money",
+      "topic": "AI MUSIC",
+      "title": "YouTube cuts fully AI songs out of subscription payouts",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+        "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
+        "https://businessupturn.com/technology/ai/youtube-stops-paying-for-fully-ai-made-music-from-subscription-revenue/",
+        "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+        "https://www.musicbusinessworldwide.com/youtube-music-and-premium-surpass-150-million-subscribers-globally/"
+      ],
+      "video": "out/2026-12-05/2026-12-05-explainer-youtube-ai-music.mp4"
+    },
+    {
+      "id": "2026-12-05-explainer-cia-ai-hack",
+      "date": "2026-12-05",
+      "hook": "An AI hacking tool likely got into CIA networks",
+      "topic": "SECURITY",
+      "title": "An AI hacking tool likely got into CIA networks",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.asiaone.com/china/china-linked-hackers-used-ai-breach-us-agencies-nyt-reports",
+        "https://www.yahoo.com/news/us/articles/china-linked-hackers-likely-behind-002340607.html",
+        "https://thenightly.com.au/from/the-new-york-times/hackers-adapt-chinese-ai-cyber-defence-tool-to-breach-cia-files--c-23209413",
+        "https://www.ynetnews.com/article/by8einq1mx",
+        "https://www.bankinfosecurity.com/cia-dni-probe-hack-unclassified-intelligence-system-a-33514",
+        "https://www.ibtimes.co.uk/artex-ai-tool-cia-odni-cyberattack-1834649"
+      ],
+      "video": "out/2026-12-05/2026-12-05-explainer-cia-ai-hack.mp4"
     }
   ]
 }
