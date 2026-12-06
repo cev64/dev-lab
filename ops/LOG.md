@@ -41,6 +41,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Timings: setup ~4 min; news 4 s; picks ~5 min; producers 14-16 min in parallel (+ ~2 min teen re-render); review + delivery ~10 min.
   Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-06 matches local (2b86034). Guardian, ITV (503) and
   TechCrunch (403) blocked fetches; producers used syndicated copies. 1-4 clipped samples after voice normalisation, not audible.
+  Improve: PR #76 merged (engine engineer, opus): promoted people-march.js, lab-cracks.js and account-sweep.js to the library with
+     neutral defaults, story text/numbers as params (new: people-march `signs`/`icons`, account-sweep `age`/`plus`), pills clamped to
+     x 135-840, blank placards when text would leave the box; verified with 128 stills (defaults + tonight's params), no renderer
+     errors; lead checked the defaults contact sheet. Known nits left: tonight's teen look needs `"age": "16+"`; lab-cracks door/
+     shield/robot art reaches past x 840; lab-cracks story and account-sweep count modes are quiet for ~1 s before the first cue.
 - 2026-12-05 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning, follow-up to 11-27 chat-auction) "Character.AI's platform, chats included, just found a buyer" (Character.AI Dec 2 auction
      notice (primary): Smirks and Pangs Acquisition LLC, bid "over $32 million in cash and other valuable consideration"; brand, website,

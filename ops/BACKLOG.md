@@ -4,6 +4,8 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [x] (done 2026-12-06, PR #76) (2026-12-06) Promote tonight's scenes: people-march.js, lab-cracks.js, account-sweep.js.
+- [ ] (2026-12-06) lab-cracks.js story mode and account-sweep.js count mode: stage quiet ~1 s before first cue; lab-cracks door/shield art past x 840.
 - [x] (done 2026-12-05, PR #74) (2026-12-05) Promote tonight's scenes: file-room.js, royalty-pipe.js, chat-sale.js.
 - [ ] (2026-12-05) chat-sale.js split mode: buyer-name pill briefly covers the mover's head; royalty-pipe robot singer and chat-sale
       gavel/buildings reach past x 840 (art only, no text).
