@@ -2948,6 +2948,58 @@
         "https://www.ibtimes.co.uk/artex-ai-tool-cia-odni-cyberattack-1834649"
       ],
       "video": "out/2026-12-05/2026-12-05-explainer-cia-ai-hack.mp4"
+    },
+    {
+      "id": "2026-12-06-explainer-ai-march",
+      "date": "2026-12-06",
+      "hook": "Hundreds marched through London demanding a say over AI",
+      "topic": "AI RULES",
+      "title": "Hundreds march through London demanding a say over AI",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.itv.com/news/2026-12-05/its-not-too-late-protesters-call-for-ai-to-be-regulated-by-everyday-people",
+        "https://www.aol.co.uk/articles/protesters-march-downing-street-london-150714000.html",
+        "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "https://www.aa.com.tr/en/science-technology/interview-regulatory-capture-uk-campaign-group-challenges-tech-giants-power/4096963",
+        "https://aa.com.tr/en/artificial-intelligence/-risk-of-human-extinction-london-protesters-demand-limits-on-advanced-ai/4135571"
+      ],
+      "video": "out/2026-12-06/2026-12-06-explainer-ai-march.mp4"
+    },
+    {
+      "id": "2026-12-06-explainer-crypto-confirmed",
+      "date": "2026-12-06",
+      "hook": "OpenAI and Anthropic's own AI found the encryption weaknesses",
+      "topic": "ENCRYPTION",
+      "title": "OpenAI and Anthropic confirm their AI found the encryption weaknesses",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.wral.com/news/ap/bd8ee-ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+        "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat"
+      ],
+      "video": "out/2026-12-06/2026-12-06-explainer-crypto-confirmed.mp4"
+    },
+    {
+      "id": "2026-12-06-explainer-teen-accounts",
+      "date": "2026-12-06",
+      "hook": "AI helped remove 1.5 million kids' accounts",
+      "topic": "KIDS ONLINE",
+      "title": "Meta removes 1.5 million under-16 accounts in Australia, with AI's help",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://asia.nikkei.com/business/technology/meta-removes-1.5m-teen-accounts-under-australia-s-social-media-ban",
+        "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630",
+        "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+        "https://about.fb.com/news/2026/08/metas-compliance-with-australias-social-media-ban/",
+        "https://www.bandt.com.au/meta-turns-to-ai-powered-age-scans-to-keep-teens-off-its-platforms/"
+      ],
+      "video": "out/2026-12-06/2026-12-06-explainer-teen-accounts.mp4"
     }
   ]
 }

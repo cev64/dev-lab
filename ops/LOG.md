@@ -2,6 +2,45 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-06 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Hundreds marched through London demanding a say over AI" (ITV (via Yahoo copy) + Evening Standard (via AOL) for Sat 5 Dec,
+     "hundreds", Broadcasting House -> Downing Street, "March Against the Machines"; Guardian (read via a syndicated copy) for Pull the
+     Plug organising and "people-led regulation, not regulation defined by big tech"; Anadolu Oct/Nov for citizens' assemblies, the
+     data-centre moratorium demand and PauseAI's November march; ITV verbatim quote "We're not anti-AI, we are not anti-tech.").
+     Dropped: "unified across the political spectrum" (one campaigner, one outlet), citizens'-assembly 77% figures (unclear who ran it),
+     PauseAI crowd size (outlets disagree), Extinction Rebellion co-organiser (Standard only), PM/MI6 lines. Rubric ~72
+     (20/15/9/9/14/5; stakes capped at 3 after tonight's review). 64.8 s, -14.0 LUFS, style flow, 100% scenes (new: people-march.js,
+     modes hook/route/assembly/pause/worries/split).
+  2. (midday, follow-up to 11-30 crypto-review and 12-04 bitcoin-encryption) "OpenAI and Anthropic's own AI found the encryption
+     weaknesses" (joint statement Dec 5 on openai.com + anthropic.com (primary); AP via WRAL, The Hacker News, Cointelegraph, TechCrunch
+     (403, summary only): found while testing unreleased models, separately; the Dec 2 government warning referred to them; promptly
+     reported; flaws "have always existed" in the math; "aren't an immediate threat to the public"; NIST PQC unaffected; own migration
+     moved to H1 2027; safeguards; methods/timelines not published; which algorithms not said (THN + statement names none)). Dropped:
+     Binance $10M (unverified), Bitcoin price (Cointelegraph only, finance), Chrome/Cloudflare timelines (THN only), a commentator's
+     remark. Rubric ~81 (20/18/13/8/18/4). 67.3 s, -14.0 LUFS, style neural, 100% scenes (new: lab-cracks.js, modes
+     hook/story/math/move; reused alarm-coin agencies/unknown).
+  3. (evening) "AI helped remove 1.5 million kids' accounts" (Reuters via Nikkei: 1,536,000 FB+IG under-16 accounts; ABC: >1M Instagram,
+     ~500,000 Facebook, 750,000 since July, minister Wells "still far too many kids on social media" + "lift their game", eSafety probing
+     Meta, Snapchat, TikTok, YouTube; Guardian (via mirror): 477,000 Facebook, ban took effect 10 Dec 2025; Meta Aug 2026 post + B&T for
+     the AI age-signal method; Meta's Antigone Davis on "AI-supported review"). Lead review fix: hook said "delete"; sources say
+     removed/barred access, so hook, cover and Instagram copy changed to "remove" and re-rendered. Dropped: "accounts not people"
+     (Guardian only), eSafety repeat-age-check finding (ABC only). Rubric ~84 (20/22/13/9/16/4). 64.5 s, -14.0 LUFS, style horizon,
+     100% scenes (new: account-sweep.js, modes hook/ban/count/clues/still/probe).
+  Order: evening to the kids story (Sunday review: kids/companion + AI-acting stories held 17.7 s vs 11.8 s, most comments), midday to
+  the encryption follow-up, morning to the march (protest; now capped on stakes).
+  Skipped: MI6 chief's AI warnings ("X says"), OpenAI ads $3B run rate (CFO quote, finance; kept as the march producer's fallback),
+  SoftBank/SkyVault and Nvidia Taiwan filing (inside-baseball), Jensen Huang stories (allegations gate), Anthropic investor extinction
+  warning ("X says", BBC blocked), Guardian features (AI medical influencers, AI dolls; single outlet), Binance (overlaps crypto).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 64.5-67.3 s. Nits accepted:
+  crypto hook spoken in ~3.9 s; teen frame 0 counter mid-count (1,395,000+) before settling at 1,500,000+ by 1.4 s.
+  Sunday Skeptic review (opus, n=72 mature v2 rows, Nov 27-30 held out): weights unchanged (total rubric rho +0.11 with avg watch;
+  surprise vs full % failed last week's test at +0.21). Stakes-5 examples tightened: AI acting on its own, harm that already happened to
+  kids/companion-bot users, people who already lost jobs, physical events; jobs surveys/forecasts/plans and protests cap at 3. Search
+  share predicts views (rho +0.35) but not watch time. PR #75 merged (skill + playbook). Re-check at n >= 30 new rows.
+  Drive: connector available; no 2026-12-06 titles existed; 3 Google Docs filed.
+  Timings: setup ~4 min; news 4 s; picks ~5 min; producers 14-16 min in parallel (+ ~2 min teen re-render); review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-06 matches local (2b86034). Guardian, ITV (503) and
+  TechCrunch (403) blocked fetches; producers used syndicated copies. 1-4 clipped samples after voice normalisation, not audible.
 - 2026-12-05 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning, follow-up to 11-27 chat-auction) "Character.AI's platform, chats included, just found a buyer" (Character.AI Dec 2 auction
      notice (primary): Smirks and Pangs Acquisition LLC, bid "over $32 million in cash and other valuable consideration"; brand, website,
