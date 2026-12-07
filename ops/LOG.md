@@ -39,6 +39,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   detector re-render); review + delivery ~10 min.
   Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-07 matches local (486181b). theguardian.com and
   etsy.com blocked fetches; npr-tech feed 403. 4-9 clipped samples after voice normalisation, not audible.
+  Improve: PR #77 merged (engine engineer, opus): promoted craft-shop.js, ad-to-app.js and detector-flag.js to the library with neutral
+     defaults, story text/numbers as params, word#n cues, pills clamped to x 135-840; terms-rewrite.js gains `erase:false`, `own`/`ownCue`
+     and `narrow` options (defaults pixel-identical to before). Verified with 140 stills (defaults + tonight's params), no renderer errors;
+     lead checked the ad-to-app defaults contact sheet. Known nits left: re-renders of tonight's clips differ slightly where clamps moved
+     pills; some box edges (not text) still reach ~x 865; pills wider than 705 px are centred, not shrunk.
 - 2026-12-06 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Hundreds marched through London demanding a say over AI" (ITV (via Yahoo copy) + Evening Standard (via AOL) for Sat 5 Dec,
      "hundreds", Broadcasting House -> Downing Street, "March Against the Machines"; Guardian (read via a syndicated copy) for Pull the
