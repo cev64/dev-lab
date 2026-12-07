@@ -16,7 +16,12 @@
 //         cues (narration words; without them, fractions of the scene): writeCue, flipCue, notifCue ("updated"),
 //         dateCue, audCue, clauseCue, keyCue (key), backlashCue ("backlash"), eraseCue (key), limitCue,
 //         quoteCue ("statement"), startsCue, qCue ("should")
-// Fits: any "company quietly changed its terms / policy, then walked it back" story.
+//         options (2026-12-07, defaults unchanged): erase (false = the key word stays highlighted and is never
+//         rubbed out: the company narrowed the clause instead of removing it; the "!" bubbles then fade before the
+//         `own` / `limit` pill), own (an extra pill shown at the limit tag's spot on ownCue, replaced by `limit` on
+//         limitCue; erase mode), narrow (true = slimmer clause / statement panels, 770 / 740 px instead of 850 / 800,
+//         so their edges stay closer to the x 135-840 text box).
+// Fits: any "company quietly changed its terms / policy, then walked it back" story (erase: false for "narrowed it").
 export default function draw(ctx, t, info) {
   const H = info.helpers, K = H.kit, P = info.params || {}, D = info.duration, ACC = info.accent;
   const { clamp, lerp, smooth, roundRect, rgba } = H;
@@ -37,7 +42,8 @@ export default function draw(ctx, t, info) {
     C.key = at(P.keyCue || KEY, D * 0.9) - 0.1;
   } else if (mode === 'erase') {
     C.backlash = at(P.backlashCue || 'backlash', D * 0.07) - 0.15;
-    C.erase = at(P.eraseCue || KEY, D * 0.27) - 0.35;
+    C.erase = P.erase === false ? Infinity : at(P.eraseCue || KEY, D * 0.27) - 0.35;
+    C.own = P.own ? at(P.ownCue, D * 0.2) - 0.2 : Infinity;
     C.limit = at(P.limitCue, D * 0.41) - 0.2;
     C.quote = at(P.quoteCue || 'statement', D * 0.63) - 0.1;
   } else {
@@ -143,8 +149,9 @@ export default function draw(ctx, t, info) {
     const bk = smooth((t - C.backlash) / 0.4);
     K.drawPerson(ctx, 120, 1040, 1.0, { t, pose: bk > 0 ? 'point' : 'stand', mood: bk > 0 ? 'angry' : 'neutral', skin: 3, hair: 0, shirt: 1, hairStyle: 'short', seed: 2, look: 0.5, talk: bk > 0 && t < C.erase ? info.env * 0.6 : 0 });
     K.drawPerson(ctx, 865, 1040, 1.0, { t, pose: bk > 0 ? 'shrug' : 'phone', mood: bk > 0 ? 'angry' : 'neutral', skin: 2, hair: 1, shirt: 3, hairStyle: 'long', flip: true, seed: 6, look: -0.5 });
+    const fadeAt = P.erase === false || P.own ? Math.min(C.erase + 0.5, (C.own < Infinity ? C.own : C.limit) - 0.2) : C.erase + 0.5;
     for (let i = 0; i < 4; i++) {
-      const k = K.popIn(t, C.backlash + i * 0.18, 0.35), fade = 1 - smooth((t - C.erase - 0.5) / 0.6);
+      const k = K.popIn(t, C.backlash + i * 0.18, 0.35), fade = 1 - smooth((t - fadeAt) / 0.6);
       if (k <= 0 || fade <= 0) continue;
       const bx = [150, 830, 250, 740][i], by = [800, 800, 740, 730][i] + K.bob(t, 5, 2.4, i);
       ctx.save(); ctx.globalAlpha = fade; K.drawSpeechBubble(ctx, bx, by, 0.9 * Math.min(1.05, k), { text: '!', size: 44, tail: i % 2 ? 'right' : 'left', dark: true }); ctx.restore();
@@ -169,11 +176,14 @@ export default function draw(ctx, t, info) {
     // limit tag
     const lk = K.popIn(t, C.limit, 0.45);
     if (lk > 0) K.drawLabel(ctx, 487, 778 + K.bob(t, 3, 1.3), Math.min(1.05, lk), { text: P.limit || 'Only: some products', size: 28, accent: true });
+    // optional `own` pill at the same spot, replaced by the limit tag
+    const ok = K.popIn(t, C.own, 0.45) * (1 - smooth((t - C.limit + 0.1) / 0.25));
+    if (ok > 0.02) K.drawLabel(ctx, 487, 778 + K.bob(t, 3, 1.3), Math.min(1.05, ok), { text: P.own, size: 28, dot: true });
     // statement quote panel
     const qk = K.popIn(t, C.quote, 0.45);
     if (qk > 0) {
       ctx.save(); ctx.translate(487, 905); ctx.scale(Math.min(1.04, qk), Math.min(1.04, qk));
-      const W = 800, Hh = 170;
+      const W = P.narrow ? 740 : 800, Hh = 170;
       roundRect(ctx, -W / 2, -Hh / 2, W, Hh, 24); ctx.fillStyle = 'rgba(8,10,24,0.95)'; ctx.fill();
       ctx.lineWidth = 3; ctx.strokeStyle = rgba(ACC, 0.8); roundRect(ctx, -W / 2, -Hh / 2, W, Hh, 24); ctx.stroke();
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -230,7 +240,7 @@ export default function draw(ctx, t, info) {
   // ---------- clause panel (shared by write + erase) ----------
   var KP;
   function drawClause(k, typeFrom, keyOn, eraseK, struck, keyT) {
-    const W = 850, Hh = 236, cx = 487, cy = 610;
+    const W = P.narrow ? 770 : 850, Hh = P.narrow ? 250 : 236, cx = 487, cy = P.narrow ? 615 : 610;
     // connector lines from the sheet's new line up to the panel
     ctx.save(); ctx.globalAlpha = clamp(k); ctx.strokeStyle = rgba(ACC, 0.5); ctx.lineWidth = 3; ctx.setLineDash([8, 10]);
     ctx.beginPath(); ctx.moveTo(lineX0, LINE_Y - 12); ctx.lineTo(cx - W / 2 + 30, cy + Hh / 2); ctx.moveTo(lineX1, LINE_Y - 12); ctx.lineTo(cx + W / 2 - 30, cy + Hh / 2); ctx.stroke();
