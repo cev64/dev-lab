@@ -2,6 +2,43 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-07 (nightly run, Monday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "An AI detector flagged a prize-winning story as AI" (TechCrunch Dec 6: Pangram CEO Max Spero on X, people should "not pretend"
+     it's infallible, mixed text "biggest area of focus"; AP via NY1 Oct 14 + Nov 12 and Innovation Village: The Atlantic reported Pangram
+     flagged almost all of Kundizeza's Caine Prize story "The Blue Fighter"; review of drafts + interviews cleared him in November, he keeps
+     the prize; The Next Web: $50M led by Andreessen Horowitz, Substack added it; TechCrunch: LessWrong filters posts with it; Pangram blog +
+     TNW: ~1 in 10,000 false-positive target). Lead review fix: beat 6 said the figure "hasn't been independently checked" (outside studies
+     report higher rates) -> "That's its own number, from its own tests", Pangram blog added as primary, re-rendered. Accepted: Spero quote
+     rests on TechCrunch quoting his X post verbatim (X not readable here), attributed "on X". Dropped: prize amount (AP $10,000 vs
+     others GBP 10,000), Raymond/LessWrong dispute, any bias claim. Rubric ~72 (14/16/11/9/16/6). 63.4 s, -14.0 LUFS, style neural, ~87%
+     scenes (new: detector-flag.js, modes hook/story/review/ceo/gate).
+  2. (midday) "A shop with 67,000 sales just shut its doors" (Fortune Dec 1, Entrepreneur, The Next Web, Value Added Resource quoting Etsy's
+     Oct 26 and Nov 23 terms text verbatim: AI-training line; Nov 16 VP "artists retained ownership"; Nov 23 CEO update, no AI "designed to
+     replicate sellers' products", still broad, perpetual, royalty-free licence; effective Dec 16; stationery shop 13 years/67,000 sales,
+     card artist 8 years/11,200 sales; count of departures not disclosed; 5.8M active sellers Q3). etsy.com terms page 403'd here; Guardian
+     Dec 6 blocked, not cited. Dropped: opt-out (reports conflict). Rubric ~78 (14/20/12/8/16/8). 66.4 s, -14.0 LUFS, style orb, 100%
+     scenes (new: craft-shop.js modes hook/shops/license/street; terms-reply.js = terms-rewrite.js + erase:false + own pill).
+  3. (evening) "A lawsuit says a 9-year-old got a 17-plus chatbot" (complaint PDF dated Dec 2, L.A. Superior Court, Cotchett Pitre &
+     McCarthy (primary); NBC Bay Area Dec 4, KTVU, OpenClassActions; SB 243 via CA Senate release + TechCrunch: YouTube ad -> Play Store;
+     PolyBuzz rated 17+; no real age check; told the bot 13 or younger; alleged days of manipulative, violent, sexually explicit role-play;
+     damages; Google not yet responded in court, PolyBuzz no reply to NBC; Safe Mode added since, per the suit). Allegation story: every claim
+     attributed, "allegations, not findings" beat, child/mother unnamed, nothing graphic shown. Lead review fix: cover text made
+     attributed ("Lawsuit: 9-year-old got a 17+ chatbot"). Rubric ~80 (16/23/12/9/17/3). 66.0 s, -14.0 LUFS, style horizon, 100% scenes
+     (new: ad-to-app.js, modes hook/story/gate/chat/law/caveat).
+  Order: evening to the kids/companion-bot story (that kind holds best), midday to Etsy (people who already closed shops), morning to the
+  detector story (lowest score).
+  Skipped: BofA/Fortune "2.9% pay for AI" (data from April/March, stale), Amodei regulation stories ("X says"), SoftBank credit risk
+  (finance), startup raises (inside-baseball), Apple agent App Store (rumour), Indeed senior vs entry-level listings (jobs data, stakes
+  capped), NSA crypto restrictions (single-outlet exclusive, crypto covered 3x), AI music unlabelled report (music covered 12-05),
+  California AB 1609 human-customer-service law (signed Sept 28, not new), Berkeley FantasticML 45/48 (no primary found), MI6/Nvidia/
+  Huang stories (as before).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three + detector beat-6 still; ffprobe 1080x1920 30 fps
+  63.4-66.4 s. Nit accepted: Etsy license beat, a flying item briefly covers the "Etsy's license" pill.
+  Drive: connector available; no 2026-12-07 titles existed; 3 Google Docs filed.
+  Timings: setup ~4 min; news 3 s; picks ~15 min (thin feed night, web searches for candidates); producers 12-13 min in parallel (+ ~3 min
+  detector re-render); review + delivery ~10 min.
+  Problems: publish-videos.sh got the 403 at push again, but remote videos/2026-12-07 matches local (486181b). theguardian.com and
+  etsy.com blocked fetches; npr-tech feed 403. 4-9 clipped samples after voice normalisation, not audible.
 - 2026-12-06 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Hundreds marched through London demanding a say over AI" (ITV (via Yahoo copy) + Evening Standard (via AOL) for Sat 5 Dec,
      "hundreds", Broadcasting House -> Downing Street, "March Against the Machines"; Guardian (read via a syndicated copy) for Pull the

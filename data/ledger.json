@@ -3000,6 +3000,60 @@
         "https://www.bandt.com.au/meta-turns-to-ai-powered-age-scans-to-keep-teens-off-its-platforms/"
       ],
       "video": "out/2026-12-06/2026-12-06-explainer-teen-accounts.mp4"
+    },
+    {
+      "id": "2026-12-07-explainer-detector-flag",
+      "date": "2026-12-07",
+      "hook": "An AI detector flagged a prize-winning story as AI",
+      "topic": "AI DETECTORS",
+      "title": "An AI detector flagged a prize winner's story. Now its CEO says it isn't infallible",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/12/caine-prize-clears-zimbabwean-author-of-ai-writing-allegations-and-adds-new-rules",
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/14/zimbabwes-caine-prize-winner-rejects-claim-he-used-ai-to-write-his-story",
+        "https://innovation-village.com/caine-prize-finds-no-evidence-of-ai-use-in-winning-story-by-zimbabwean-author-simbarashe-kundizeza/",
+        "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection",
+        "https://www.pangram.com/blog/is-pangram-accurate"
+      ],
+      "video": "out/2026-12-07/2026-12-07-explainer-detector-flag.mp4"
+    },
+    {
+      "id": "2026-12-07-explainer-etsy-exodus",
+      "date": "2026-12-07",
+      "hook": "A shop with 67,000 sales just shut its doors",
+      "topic": "ETSY",
+      "title": "Etsy sellers close shops over AI training terms",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/",
+        "https://www.entrepreneur.com/business-news/heres-why-popular-etsy-sellers-are-leaving-right-before-the-holiday-rush-its-terrifying",
+        "https://www.valueaddedresource.net/etsy-revises-ai-training-terms/",
+        "https://www.valueaddedresource.net/etsy-expands-ai-training-rights/",
+        "https://thenextweb.com/news/etsy-ai-terms-sellers-close-shops-revise-policy",
+        "https://www.etsy.com/legal/terms"
+      ],
+      "video": "out/2026-12-07/2026-12-07-explainer-etsy-exodus.mp4"
+    },
+    {
+      "id": "2026-12-07-explainer-polybuzz-suit",
+      "date": "2026-12-07",
+      "hook": "A lawsuit says a 9-year-old got a 17-plus chatbot",
+      "topic": "LAWSUIT",
+      "title": "Lawsuit says a YouTube ad led a 9-year-old to a 17+ AI chatbot",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://files.openclassactions.com/pdf/google-chatbot-class-action.pdf",
+        "https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/",
+        "https://www.ktvu.com/news/google-polybuzz-sued-over-alleged-abuse-nine-year-old-girl",
+        "https://openclassactions.com/lawsuits/polybuzz-google-ai-companion-chatbot-child-lawsuit.php",
+        "https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law",
+        "https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots/"
+      ],
+      "video": "out/2026-12-07/2026-12-07-explainer-polybuzz-suit.mp4"
     }
   ]
 }
