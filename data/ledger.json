@@ -3089,6 +3089,23 @@
         "https://store.steampowered.com/app/4232910"
       ],
       "video": "out/2026-12-08/2026-12-08-explainer-ck3-ai-writing.mp4"
+    },
+    {
+      "id": "2026-12-08-explainer-stair-robots",
+      "date": "2026-12-08",
+      "hook": "Amazon is testing stair-climbing delivery robots in Austin",
+      "topic": "ROBOTS",
+      "title": "Amazon confirms stair-climbing delivery robot tests in Austin",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+        "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+        "https://www.therobotreport.com/amazon-acquires-robotic-doorstep-delivery-provider-rivr/",
+        "https://www.cnbc.com/2026/03/19/amazon-acquires-startup-rivr-to-test-robots-for-doorstep-delivery.html",
+        "https://wisevoter.com/world/us/tx/austin/2026/12/08/amazon-delivery-robots-austin-tests"
+      ],
+      "video": "out/2026-12-08/2026-12-08-explainer-stair-robots.mp4"
     }
   ]
 }

@@ -2,6 +2,43 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-08 (nightly run, Tuesday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "The New York Times just took Grok to court" (Reuters via Yahoo/Investing + The Next Web, Guardian syndicated copy, NPR/Axios
+     for the 2023 OpenAI/Microsoft suit: sued SpaceXSI Mon Dec 7, federal court San Francisco; millions of articles without permission;
+     complaint quote "recites Times content verbatim, closely summarizes it, and mimics its expressive style"; real-time copying (TNW +
+     RuntimeWire); billions sought; "appears to be the first" US news outlet suit vs SpaceXSI; no immediate comment). Allegation story,
+     "no court has ruled" beat; Musk named, never drawn. Dropped: "bypass the paywall" step and Athletic/Wirecutter screenshots
+     (RuntimeWire only; complaint PDF and nytimes.com unreachable), injunction/model destruction (TNW only), Musk DealBook quote.
+     Rubric ~72 (20/15/12/9/16/0+; stakes capped, company vs company). 64.1 s, -14.0 LUFS, style neural, 100% scenes (new: news-hoover,
+     court-filing, sofa-recite, live-fetch, billions-scale; reused company-reply, token-take).
+  2. (midday) "Gamers caught AI writing in a brand-new expansion" (Crusader Kings III: Silk & Silver; director Alexander Oltner's Dec 4
+     forum post via verbatim quotes in Kotaku, MP1st, GAMES.GG, PC Gamer headline; Steam store page read Dec 8: Mostly Negative, 27% of
+     1,517). His own admission, so no defamation gate; script never says AI caused the low rating. Dropped: patch 1.21.2 and number of
+     events (single outlet). Paradox forum blocked by a JS bot check. Rubric ~75 (18/16/11/9/16/5). 64.5 s, -14.0 LUFS, style flow, 100%
+     scenes (new: event-scroll, approve-desk, rewrite-room).
+  3. (evening) "Amazon is testing stair-climbing delivery robots in Austin" (aboutamazon.com Dec 7 post (primary) + GeekWire via its RSS
+     feed (page 403); Robot Report + CNBC Mar 19 for the Rivr acquisition and design; sightings videos; Safety Ambassadors; robot takes one
+     package while driver takes another; opt out via customer service; early stages; number of robots and autonomy not disclosed; Scout
+     field tests ended 2022). Lead review fix: hook/cover/header said "are delivering packages in Austin" -> "Amazon is testing ...";
+     beat 4 reframed as "the idea being tested"; re-voiced + re-rendered. Dropped: remote-controller video detail (GeekWire only), the X
+     poster's name. Rubric ~79 (20/18/11/10/16/4). 64.7 s, -14.0 LUFS, style horizon, ~84% scenes (new: stair-bot.js modes
+     hook/van/legs/plan/optout/caveat; beat 5 timeline card).
+  Order: evening to the robots (physical thing already on real streets), midday to CK3 (players caught it, own admission), morning to NYT
+  (stakes capped).
+  Skipped: Tidal purge starts Dec 9 (covered 2026-11-25, nothing new but the date), Tumbler Ridge ChatGPT messages / OpenAI dismissal bid
+  (school shooting; too graphic for an animated short, revisit only if a ruling lands), US officials routing crypto math discoveries
+  (crypto covered 3x), abc conjecture claim (Riemann covered 11-21, unverified), Nvidia/MSFT/OpenAI agent protocol (inside-baseball),
+  Nvidia-Beijing deal and smuggling (allegations gate / single outlet "sources"), Nvidia 10-Q and stock moves (finance), Suno badge
+  (music covered 12-05), bank AI-agent liability (Reuters only, "your X could"), Meta NDAs (NYT only), Anthropic CEO pause remarks and
+  OpenAI chief scientist ("X says").
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three (+ robots re-render); ffprobe 1080x1920 30 fps
+  64.1-64.7 s. Nits accepted: NYT caveat card edges (box, not text) slightly past x 915 (shared company-reply.js); NYT beat 4 grab-arm
+  passes over a pill; robots hook spoken in ~3.8 s; robots captions spell "twenty twenty-two"; 3-22 clipped samples after voice
+  normalisation (true peak ~-3 dBTP).
+  Drive: connector available; no 2026-12-08 titles existed; 3 Google Docs filed.
+  Setup: Piper fallback voice download hit HF 429 (Kokoro fine). publish-videos.sh got the 403 at push again, but remote videos/2026-12-08
+  matches local (682010b). Blocked fetches: arstechnica, theguardian, techmeme, geekwire page, nytimes, forum.paradoxplaza.
+  Timings: setup ~4 min; news 2 s; picks ~15 min; producers 13-16 min in parallel (+ ~5 min robots re-render); review + delivery ~10 min.
 - 2026-12-07 (nightly run, Monday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI detector flagged a prize-winning story as AI" (TechCrunch Dec 6: Pangram CEO Max Spero on X, people should "not pretend"
      it's infallible, mixed text "biggest area of focus"; AP via NY1 Oct 14 + Nov 12 and Innovation Village: The Atlantic reported Pangram
