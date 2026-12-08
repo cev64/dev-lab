@@ -3054,6 +3054,41 @@
         "https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots/"
       ],
       "video": "out/2026-12-07/2026-12-07-explainer-polybuzz-suit.mp4"
+    },
+    {
+      "id": "2026-12-08-explainer-nyt-grok",
+      "date": "2026-12-08",
+      "hook": "The New York Times just took Grok to court",
+      "topic": "LAWSUIT",
+      "title": "The New York Times sues Musk's SpaceXSI over Grok",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://ca.finance.yahoo.com/news/york-times-sues-musks-spacexsi-055931331.html",
+        "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+        "https://artsandvoices.com/articles/new-york-times-demands-billions-over-grok-s-use-of-its-journalism",
+        "https://runtimewire.com/article/new-york-times-suit-shows-grok-logging-a-step-to-bypass-the-paywall",
+        "https://www.npr.org/2023/12/27/1221821750/new-york-times-sues-chatgpt-openai-microsoft-for-copyright-infringement"
+      ],
+      "video": "out/2026-12-08/2026-12-08-explainer-nyt-grok.mp4"
+    },
+    {
+      "id": "2026-12-08-explainer-ck3-ai-writing",
+      "date": "2026-12-08",
+      "hook": "Gamers caught AI writing in a brand-new expansion",
+      "topic": "AI IN GAMES",
+      "title": "Gamers caught AI writing in Crusader Kings 3",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/",
+        "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
+        "https://mp1st.com/news/crusader-kings-3-director-admits-ai-use-dlc",
+        "https://pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+        "https://games.gg/news/crusader-kings-3-silk-and-silver-event-rewrites/",
+        "https://store.steampowered.com/app/4232910"
+      ],
+      "video": "out/2026-12-08/2026-12-08-explainer-ck3-ai-writing.mp4"
     }
   ]
 }
