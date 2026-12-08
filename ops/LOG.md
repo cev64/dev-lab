@@ -39,6 +39,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Setup: Piper fallback voice download hit HF 429 (Kokoro fine). publish-videos.sh got the 403 at push again, but remote videos/2026-12-08
   matches local (682010b). Blocked fetches: arstechnica, theguardian, techmeme, geekwire page, nytimes, forum.paradoxplaza.
   Timings: setup ~4 min; news 2 s; picks ~15 min; producers 13-16 min in parallel (+ ~5 min robots re-render); review + delivery ~10 min.
+  Improve: PR #79 merged (engine engineer, opus): promoted stair-bot.js (modes hook/van/legs/plan/optout/caveat), court-filing.js,
+     billions-scale.js and approve-desk.js to the library with neutral defaults, story text as params, word#n cues, pills clamped to
+     x 135-840. Verified with frames-only renders of every mode (tonight's params + defaults), no renderer errors; lead checked the
+     stair-bot defaults contact sheet. Known nits: approve-desk bubbles briefly overlap a pill; one magnifier edge past x 915 at 1.15x zoom;
+     court-filing name pill lags the robot while it rolls in.
 - 2026-12-07 (nightly run, Monday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI detector flagged a prize-winning story as AI" (TechCrunch Dec 6: Pangram CEO Max Spero on X, people should "not pretend"
      it's infallible, mixed text "biggest area of focus"; AP via NY1 Oct 14 + Nov 12 and Innovation Village: The Atlantic reported Pangram
