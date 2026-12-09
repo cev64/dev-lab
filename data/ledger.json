@@ -3106,6 +3106,55 @@
         "https://wisevoter.com/world/us/tx/austin/2026/12/08/amazon-delivery-robots-austin-tests"
       ],
       "video": "out/2026-12-08/2026-12-08-explainer-stair-robots.mp4"
+    },
+    {
+      "id": "2026-12-09-explainer-dwarf-planet",
+      "date": "2026-12-09",
+      "hook": "An AI spotted a hidden world in five hours",
+      "topic": "SPACE",
+      "title": "Claude helps find a dwarf planet candidate in public telescope data",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+      ],
+      "video": "out/2026-12-09/2026-12-09-explainer-dwarf-planet.mp4"
+    },
+    {
+      "id": "2026-12-09-explainer-crypto-ban",
+      "date": "2026-12-09",
+      "hook": "Anthropic just banned Claude from cracking widely used encryption",
+      "topic": "ENCRYPTION",
+      "title": "Anthropic bans using Claude to break widely used encryption",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "https://www.anthropic.com/legal/aup",
+        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+        "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "video": "out/2026-12-09/2026-12-09-explainer-crypto-ban.mp4"
+    },
+    {
+      "id": "2026-12-09-explainer-colossus-smog",
+      "date": "2026-12-09",
+      "hook": "A satellite caught an AI data center's smog",
+      "topic": "AI POLLUTION",
+      "title": "Satellite study: SpaceX's Colossus 2 AI data center turbines emit 19x the expected smog-forming NOx",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.pnas.org/doi/10.1073/pnas.2629795123",
+        "https://arxiv.org/abs/2608.22153",
+        "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+        "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
+        "https://broadbandbreakfast.com/spacex-removing-gas-turbines-from-mississippi-data-center/"
+      ],
+      "video": "out/2026-12-09/2026-12-09-explainer-colossus-smog.mp4"
     }
   ]
 }

@@ -2,6 +2,44 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-09 (nightly run, Wednesday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "An AI spotted a hidden world in five hours" (Anthropic research post Dec 8 (primary) + Scientific American's own
+     reporting: U of Toronto PhD student asked Claude to hunt Planet Nine in public data, else a dwarf planet; Claude wrote shift-and-stack
+     code, up to 25,000 paths per patch of sky; just under five hours; 700-900 km est., ~1/3 Pluto, ~20th by size; photographed since
+     2010; MIT team found it independently; measurements to the Minor Planet Center; size needs more data). Dropped: the separate
+     Wolk/Farritor/DePue Rubin candidate (~590 km, 50 bn orbits) that a search summary conflated with it; model name; student name.
+     Lead spot-checked the Anthropic post. Rubric ~74 (19/11/13/9/18/4). 65.7 s, -14.0 LUFS, style orb, ~89% scenes (new: sky-hunt.js,
+     modes cold/ask/stack/size/archive/caveat).
+  2. (midday) "Anthropic just banned Claude from cracking widely used encryption" (FOLLOW-UP to 12-06 crypto-confirmed; claude.com
+     changelog Dec 8 + AUP (primary), TechCrunch, Engadget, The Verge: no novel/improved methods to break widely used cryptography or its
+     math; live now; < 0.006% of Opus sessions; applies to Cyber Verification Program too; still allowed: adding encryption, finding bugs
+     in crypto code; may flag permitted work by mistake; Dec 5 joint statement; NSA Dec 2 post-quantum urging). Dropped: Guardian (blocked),
+     AP (not found), NSA-as-cause framing, NYT elliptic-curve details, Bitcoin. Lead spot-checked the changelog. Rubric ~76
+     (18/15/11/8/19/5). 63.8 s, -14.0 LUFS, style neural, 100% scenes (new: crypto-ban.js modes hook/policy/gate/stakes/allowed; reused
+     lab-cracks story, token-take).
+  3. (evening) "A satellite caught an AI data center's smog" (PNAS paper via arXiv 2608.22153 (pnas.org 403) + MIT News Dec 8 +
+     Scientific American: MIT + Carbon Mapper, NASA TEMPO; Colossus 2 in Memphis, turbines ~1 mile away in Southaven MS; ~870 kg NOx/h
+     avg Aug 2025-Aug 2026, peak 1,250; ~19x expected with standard controls; 14 of 69 turbines with SCR as of July 2026; smog, lung/heart
+     effects; no in-stack monitors; company's July 30 agreed order with MDEQ to remove all 69 temporary turbines (Broadband Breakfast
+     quoting the statement; lead added Mississippi Today + WLOX Jul 31 as second sources); effect after the window not measured). Dropped:
+     NYT report and the "transitioning to cleaner power" reply (NYT/Reuters/Guardian/AP blocked here, no other source carried a reply);
+     any "unpermitted"/lawbreaking wording; first-plume number (preprint versions disagree). Musk named in narration only, never drawn.
+     Rubric ~83 (19/19/13/9/16/7). 65.7 s, -14.0 LUFS, style horizon, 100% scenes (new: smog-sat.js modes
+     hook/study/number/controls/street/caveat).
+  Order: evening to the smog (people breathing it, measured from space, 19x), midday to the encryption ban (policy, stakes capped),
+  morning to the dwarf planet (wonder, low stakes). Assumption: two Anthropic stories in one night (different kinds: science vs safety
+  rule) because no third story cleared the bar.
+  Skipped: Rapidus/Nvidia digital twins and Nvidia/MSFT/OpenAI agent protocol (inside-baseball), Niantic Vega (Techmeme/MIT TR only,
+  product), NYT v SpaceXSI (covered 12-08), UK PM/Altman and Microsoft "slipping beyond our control" ("X says"), BBC shadow-fleet AI
+  (feature, vendor figures only), Megaspeed chip smuggling indictment and Nvidia-Beijing (allegations, finance/geopolitics), UK chatbot
+  safety law + Clegg (policy, stakes capped), Canada school shooting ChatGPT messages (as before), Canva/Nano Banana 3 (product launches).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 63.8-65.7 s. Nits accepted:
+  crypto hook ~3.5 s; colossus turbine grid small, data center art touches frame edges at 1.15x zoom (no text); dwarf beat-2 prompt card
+  empty ~0.4 s; clipped samples after normalisation (peaks -2.8 to -3.1 dBFS).
+  Drive: connector available; no 2026-12-09 titles existed; 3 Google Docs filed.
+  publish-videos.sh got the usual 403 at push, but remote videos/2026-12-09 matches local (f3143b3). A full `git fetch origin` hung
+  (>2 min, video branches); fetched main only.
+  Timings: setup ~5 min; news 4 s; picks ~10 min; producers 9-13 min in parallel; review + delivery ~10 min.
 - 2026-12-08 (nightly run, Tuesday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "The New York Times just took Grok to court" (Reuters via Yahoo/Investing + The Next Web, Guardian syndicated copy, NPR/Axios
      for the 2023 OpenAI/Microsoft suit: sued SpaceXSI Mon Dec 7, federal court San Francisco; millions of articles without permission;
