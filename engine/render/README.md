@@ -618,6 +618,50 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
 - `court-filing.js` (1 beat ~10-13 s, dusk street: a generic newspaper building (blank masthead, `paper` as a text pill) and a generic courthouse (blank pediment, balance emblem, no seal); `date` (dateCue), a `doc` (LAWSUIT) folder arcs into the courthouse + `filed` check (fileCue), chatbot robot rolls in under "`company`, maker of `bot`" (companyCue; `maker` overrides), `court` (courtCue), pages stream into the robot under a `says` / `train` claim card (trainCue), cross `stamp` (NO PERMISSION) (stampCue)). Tonight's clip: New York Times, Mon · Dec 7, Federal court · San Francisco, SpaceXSI / Grok, THE TIMES SAYS, "Trained on millions of its articles"
 - `billions-scale.js` (1 beat ~11-14 s, kit courtroom: a balance scale, newspapers on the left pan; coin sacks drop in the right pan and it tips, amount panel `currency` + `amount` / `unit` (moneyCue); hedged `first` ribbon with `firstTag` (firstCue; empty `first` = none); room dims and a two-dot timeline `early` {when, text} -> `late` {when, text} (earlyCue / lateCue); kit lawyer points, robot with a `bot` pill watches). Tonight's clip: $ BILLIONS "of dollars sought", "First U.S. news outlet to sue it over AI training" (appears to be), 2023 Times v. OpenAI & Microsoft -> 2026 Times v. SpaceXSI
 - `approve-desk.js` (2-beat span, night studio office: a kit lead at a desk, robot assistant, a big parchment scroll on a stand; beat 1 `role` (roleCue), small scrolls + `handful` (handfulCue), robot's `suggest` bubbles fill the scroll + `aiText` (aiCue), text-only `quote` / `by` panel types in (quoteCue; empty = none); beat 2 a `review` station with two kit reviewers slides in, the lead slams `stamp` (APPROVED) + `final` (finalCue), the scroll rolls up and arcs past the reviewers into a `shipped` crate + `counted` (approveCue), reviewers shrug and `eyes` gets a red strike (skipCue / eyesCue)). Tonight's clip: Game director, "A handful of events", "significantly below our quality standards" (game director), "2nd pair of eyes"
+- `smog-sat.js` (one beat per mode, dusk industrial edge: a generic air-quality satellite with a scan cone and coloured
+  "pixels", a plain data center, trailer-mounted gas turbines with stacks and a drifting plume, kit neighbours /
+  scientist; modes hook (cold open: scan already on the plume, reticle lock + `stamp` DETECTED, `tag`) | study
+  (scientist at a laptop `who` (whoCue), satellite `sat` beams down (satCue), `dc` / `co` / `place` pills (dcCue /
+  coCue / placeCue)) | number (data center + turbines linked by a cable, dashed `dist` (distCue), beam (spaceCue),
+  count-up `value` `unit` + `sub` (countCue), `peak` (peakCue); `dcLabel`, `tbLabel`) | controls (expected vs measured
+  bars to a big `times` (timesCue; bar ratio `ratio`, default the number in `times`), then a grid of `total` (<= 70)
+  turbines, `good` lit with controls (goodCue; `goodLabel` defaults to "good of total had controls"), `gridTitle`
+  (gridCue), `cut` (cutCue)) | street (houses + neighbours under haze, `smog` (smogCue), lungs/heart + `health`
+  (healthCue), crossed gauge `noMon` (monCue) -> satellite `check` (satCue)) | caveat (`from` -> `end` timeline,
+  `endLabel` (endCue), agreed-order document + `stamp` AGREED + `who` (docCue), turbines drive off with `remove` /
+  `when` (remCue), question card `q` + `not` (qCue / notCue))). Tonight's clip: NO₂ plume, MIT + Carbon Mapper, NASA
+  TEMPO satellite, Colossus 2, SpaceX AI data center, Memphis, Tennessee, ~1 mile, 870 kg / hour "nitrogen oxides,
+  on average", Peak: 1,250 kg / hour, 19×, 14 of 69, As of July 2026, "Controls cut NOx by 90%+", "Nitrogen oxides →
+  smog", Aug 2025 -> Aug 2026, Mississippi regulators, "Remove all 69 temporary turbines"
+- `sky-hunt.js` (one beat per mode, night sky with a Milky Way band, telescope image plates with fixed stars and one
+  moving dot, the kit robot as the AI, kit people; modes cold (cold open: plates blink, the dot hops, ring (ringCue),
+  dashed orbit, `label` + clock `clock` (clockCue); `plateLabel`) | ask (night room, student at a laptop `who` /
+  `whoSub` (whoCue), robot pops out of the laptop (botCue), prompt card types `p1` (p1Cue) then `p2` (p2Cue), plates
+  float in + `data` (dataCue); `promptLabel`) | stack (hilltop console: `codeTitle` window (codeCue), plates slide in
+  and align (stackCue), count-up `count` + `countLabel` (countCue), racing clock + `clock` (clockCue), `hit` stamp
+  (hitCue)) | size (`nope` card crossed (nopeCue), a known disc `pluto` vs the candidate `obj` 1/`ratio` its width
+  (default 3), `size` / `sizeSub` panel (sizeCue), `ratio`-step ruler + `third` (thirdCue), `rank` (rankCue)) |
+  archive (a clothesline of `years` plates [<= 6] with the dot ringed on each (plainCue / photoCue), downloads to a
+  person's phone + `free` (freeCue), the band swells + `band` (bandCue), `decade` (decadeCue)) | caveat (the dot in a
+  round sky window, `tag` CANDIDATE (tagCue), student + robot and a `team` (teamCue) draw sight-lines, `same`
+  (sameCue), envelope into a mailbox + `mpc` (mpcCue), wobbling size ring + `more` (moreCue))). Tonight's clip:
+  Dwarf planet candidate, < 5 hours, PhD student / studies galaxies, "Find Planet Nine" / "...or a new dwarf planet",
+  Public telescope data, 25000 "paths per patch of sky", Planet Nine, Pluto, 700–900 km, ≈ 1/3 of Pluto, ~20th
+  largest known, 2010-2023, Free to download, Milky Way, Unnoticed for 10+ years, MIT team, Minor Planet Center
+- `crypto-ban.js` (one beat per mode, night lab hall: the kit robot (`who` as a text pill, never a logo) and a giant
+  steel padlock (= widely used encryption; metaphor only, no attack steps); fits an AI company banning / filtering a
+  use of its own model; modes hook (cold open: the robot's lockpick reaches the keyhole, a rule book `book` slams
+  down between them, cross `stamp` NOT THIS, `tag`) | policy (`head` card, `date` (dateCue), up to 2 crossed `rules`
+  typed in (ruleCue / mathCue), a red rule line drops between robot and padlock, `live` check stamp (liveCue)) | gate
+  (chat bubbles on a belt through a scanner gate into the robot, `value` / `label` counter (countCue), a red `bad`
+  card bounces off + `blocked` (badCue), a `vip` badge card bounces too + `noVip` (vipCue / noCue)) | stakes (living
+  room, person on the sofa with a phone linked to the padlock, `chips` [<= 2] (chipCues), pinned `notice` /
+  `noticeText` card (noticeCue), a glowing lattice padlock `newLabel` drops in (newCue)) | allowed (`head` (headCue),
+  up to 2 green-tick `ok` rows (okCues), a person at a chalkboard gets a cross `flag` stamp and shrugs (flagCue),
+  `note` (noteCue))). Tonight's clip: CLAUDE, POLICY, TUE, DEC 8, "New or better ways to break widely used
+  encryption" / "Or the math problems it relies on", < 0.006% OF OPUS SESSIONS, BREAK THE LOCK, VERIFIED PRO, NO
+  EXCEPTIONS, BANKING / PRIVATE MESSAGES, NSA "Move to post-quantum encryption", "Add encryption to an app" / "Find
+  bugs in crypto code", "May block some legit math"
 
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
