@@ -40,6 +40,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh got the usual 403 at push, but remote videos/2026-12-09 matches local (f3143b3). A full `git fetch origin` hung
   (>2 min, video branches); fetched main only.
   Timings: setup ~5 min; news 4 s; picks ~10 min; producers 9-13 min in parallel; review + delivery ~10 min.
+  Improve: PR #80 merged (engine engineer, opus): promoted smog-sat.js, sky-hunt.js and crypto-ban.js to the library with neutral
+     defaults, story text/numbers as params (new ratio/plateLabel/promptLabel/codeTitle params), pills clamped to x 135-840, README index
+     entries. Verified with frames-only renders of every mode (defaults + tonight's params), no renderer errors; lead checked the smog-sat
+     defaults contact sheet. Known nits: smog-sat study pills touch with long texts; pills > ~705 px centre rather than shrink; crypto-ban
+     gate card enters from off-screen left.
 - 2026-12-08 (nightly run, Tuesday, fired ~07:40 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "The New York Times just took Grok to court" (Reuters via Yahoo/Investing + The Next Web, Guardian syndicated copy, NPR/Axios
      for the 2023 OpenAI/Microsoft suit: sued SpaceXSI Mon Dec 7, federal court San Francisco; millions of articles without permission;
