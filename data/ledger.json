@@ -3155,6 +3155,53 @@
         "https://broadbandbreakfast.com/spacex-removing-gas-turbines-from-mississippi-data-center/"
       ],
       "video": "out/2026-12-09/2026-12-09-explainer-colossus-smog.mp4"
+    },
+    {
+      "id": "2026-12-10-explainer-chatgpt-water",
+      "date": "2026-12-10",
+      "hook": "Your ChatGPT question sips a sesame seed of water",
+      "topic": "AI ENERGY",
+      "title": "OpenAI's numbers: one ChatGPT question vs power users",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+        "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption",
+        "https://letsdatascience.com/news/openai-publishes-per-query-chatgpt-and-codex-energy-and-wate-24687bf9"
+      ],
+      "video": "out/2026-12-10/2026-12-10-explainer-chatgpt-water.mp4"
+    },
+    {
+      "id": "2026-12-10-explainer-chatgpt-pause",
+      "date": "2026-12-10",
+      "hook": "ChatGPT can now lock you out for a day",
+      "topic": "AI SAFETY",
+      "title": "ChatGPT can now pause your account for 24 hours",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+        "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+      ],
+      "video": "out/2026-12-10/2026-12-10-explainer-chatgpt-pause.mp4"
+    },
+    {
+      "id": "2026-12-10-explainer-jobless-attacks",
+      "date": "2026-12-10",
+      "hook": "AI attacks hit at least 17 states' unemployment systems",
+      "topic": "CYBERATTACKS",
+      "title": "AI attacks hit at least 17 states' unemployment systems",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.wsls.com/tech/2026/12/10/ai-attacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/",
+        "https://www.yahoo.com/news/us/articles/unemployment-portals-offline-least-8-041916580.html",
+        "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+        "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/"
+      ],
+      "video": "out/2026-12-10/2026-12-10-explainer-jobless-attacks.mp4"
     }
   ]
 }
