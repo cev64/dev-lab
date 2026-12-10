@@ -41,6 +41,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh got the usual 403, but remote videos/2026-12-10 matches local (e50a06a). Full `git fetch origin` hung again; fetched
   main only.
   Timings: setup ~5 min; news 10 s; picks ~10 min; producers 10-14 min in parallel (+ replacement producer ~10 min); review + delivery ~10 min.
+  Improve: PR #81 merged (engine engineer, opus): promoted jobless-attack.js, sip-gulp.js and lockout.js to the library with neutral
+     defaults, story facts as params (new tileLabel/button/countLabel/changed/who, whSub/waterSub/barTitle/typLabel/avgLabel, hours/steps;
+     lockout cues accept word#n and seconds). Verified with frames-only renders of every mode with defaults (65 stills, no renderer
+     errors); lead checked the jobless-attack contact sheet. Known nits: sip-gulp `pipe` param unused, energy value near TV panel edge;
+     jobless offline grid capped at 9 windows; lockout chips shrink long text to 18 px. safety-lab/fixation-row not promoted.
 - 2026-12-09 (nightly run, Wednesday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI spotted a hidden world in five hours" (Anthropic research post Dec 8 (primary) + Scientific American's own
      reporting: U of Toronto PhD student asked Claude to hunt Planet Nine in public data, else a dwarf planet; Claude wrote shift-and-stack
