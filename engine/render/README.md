@@ -662,6 +662,43 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   encryption" / "Or the math problems it relies on", < 0.006% OF OPUS SESSIONS, BREAK THE LOCK, VERIFIED PRO, NO
   EXCEPTIONS, BANKING / PRIVATE MESSAGES, NSA "Move to post-quantum encryption", "Add encryption to an app" / "Find
   bugs in crypto code", "May block some legit math"
+- `jobless-attack.js` (one beat per mode, night city / office / living room: a swarm of small faceless red-eyed bots
+  (= "AI tools", metaphor only, no techniques) hits public benefit portals; places only as text; fits attacks or
+  fraud waves on public-service portals (benefits, tax, licences), sites taken offline, bank-detail swaps; modes hook
+  (cold open: bots pour into a big `portal` window, `counterLabel` counter races to `total` (default 12), the screen
+  dies and an `offline` sign slams down by ~2.2 s; `button`) | grid (`n` (<= 21) mini `tileLabel` portals turn red
+  as bots land, `hitLabel` counter, `source` (sourceCue), `began` (beganCue), accent `ai` (aiCue) pills; `off`
+  portals go dark (offCue) under an `offLabel` counter) | claims (clerk's tray fills with claim forms; `meter` /
+  `meter2` spike meter + headstone badges (spikeCue; `meter: ""` = none); account card `card` EMAIL `email0` ->
+  `email1` (emailCue) and BANK `bank0` -> `bank1` (bankCue) overwritten + `changed`; `unusual` pill (unusualCue)) |
+  offline (facade of `states` windows [<= 9], shutters roll down downCue -> downEndCue under `countLabel` (countCue),
+  `hi` windows glow (hiCues), `link` pill (linkCue), verbatim `quote` card with `qHead` / `by` (quoteCue; `quote: ""`
+  = none), `ok` pill + OK stamp (okCue)) | check (laid-off claimant on the sofa `wait`s; coins flow from `office` to
+  the `mine` bank tile, a bot swaps it for `theirs` (swapCue), coins divert to a faceless "?" shadow + `who`
+  (divertCue)) | unknown (three `qs` question cards (qCues) under a magnifier, then a `folder` + `stamp` OPEN and
+  `agency` pill (folderCue))). Tonight's clip: UNEMPLOYMENT, STATES HIT 17, 7 portals offline, "Per a government
+  official (AP)", "Began: Friday", KS MD MO NJ PA SC SD TX WI with TX / WI lit, "to protect claimants' information"
+  (spokesperson for Wisconsin's governor), U.S. Labor Department says, CRIMINAL INVESTIGATION
+- `sip-gulp.js` (one beat per mode, night room fed by one overhead pipe with two taps: a person asks one question
+  (one drop into a small glass) vs a robot on a long laptop job (a stream into a big jug); fits per-query / per-use
+  footprint stories (energy, water, cost), typical vs average, light vs heavy users; defaults are placeholders, pass
+  the story's numbers; modes hook (cold open: both taps running, drop lands ~1.9 s, `left` / `right` pills) | number
+  (TV panel `wh` / `whSub` (whCue), 0:00 -> `secs` timer + `tv` (tvCue), magnifier droplet `water` / `waterSub`
+  (waterCue), seed + `seed` (seedCue; `seed: ""` = none)) | heavy (`barTitle` two-bar panel `typLabel` `typ` vs
+  `avgLabel` `avg`, heights `typV` : `avgV` (avgCue), `ratio` (nineCue), `power` (powerCue), `job` card (jobCue),
+  token chips up the pipe (tokenCue)) | trend (`head` panel (calCue), up to 2 `rows` [{label, pct}] bars shrink by
+  pct with "-pct%" chips (elecCue / waterCue), `tok` pill (tokCue)) | caveat (up to 3 `pills` (ownCue / monthCue /
+  trainCue), `total` meter "? ? ?" gets a `notShown` strip (totalCue), person shrugs)). Tonight's clip: 1 question /
+  Long Codex job, 0.33 Wh per query, ≈ 15 s of TV, 0.002 mL on-site water, ≈ a sesame seed, 0.33 Wh vs 2.9 Wh,
+  nearly 9x, POWER USERS, "Pick a drug candidate from lab data", PER QUERY, MARCH → JULY 2026, Electricity -27% /
+  On-site water -49%, "even with more tokens per query", OpenAI's own numbers / One month: July 2026 / Training not
+  included
+- `lockout.js` (one beat, night room: a cartoon user at a laptop and a big generic chat window (grey bars only);
+  escalation ladder: `warn` strip (warnCue), `ended` banner + lock + `reopen` pill (endCue), shutter + padlock +
+  `paused` stamp + an `hours`:00:00 countdown (pauseCue; `hours: 0` = none), 3 step chips (`steps` overrides their
+  text) light up in turn; modes steps | hook (cold open: ended + pause land within ~1.6 s); fits "the AI can now warn
+  you / end the chat / lock or pause your account" stories). Tonight's clip: AI chat, Warning, Chat ended, Can't
+  reopen, PAUSED 24H
 
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
