@@ -699,6 +699,52 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   text) light up in turn; modes steps | hook (cold open: ended + pause land within ~1.6 s); fits "the AI can now warn
   you / end the chat / lock or pause your account" stories). Tonight's clip: AI chat, Warning, Chat ended, Can't
   reopen, PAUSED 24H
+- `rental-scan.js` (one beat per mode, night rental-car return garage with a drive-through scanner arch, a small kit
+  robot on the beam = "the AI", a generic cartoon car; fits "AI inspects / scores you and sends a bill" stories:
+  rental returns, car washes, parking, insurance photos; defaults are placeholders, pass the story's names and
+  numbers; modes hook (cold open: sweep from frame 0, ring + `spot` magnifier on a pinhead dot, `billTitle` card
+  `what` / `amount` by ~1.7 s (amountCue)) | letter (`docTitle` / `from` / `date` letter types in, `first` / `second`
+  pills (secondCue), worried renter, `eye` pill (eyeCue)) | setup (car drives in (dropCue), stops in the arch with
+  flashes + `photos` pill (archCue), `vendor` pill (vendorCue), scan grid + `hunt` (huntCue)) | bill (`place` pill
+  (placeCue), `total` counts up (totalCue), 2 `lines` [{text, value}] (repairCue / feeCue), `dispute` button fails
+  with `broken` (disputeCue), cross `stamp` (stampCue)) | company (cars stream through and get ticks, `side` pill
+  (default "<company>'S SIDE"), `scans` counter + `scansLabel` (scanCue), `pct` meter + `pctLabel` (pctCue),
+  staff + `humans` (humanCue), optional verbatim `quote` / `by` (quoteCue)) | caveat (`notRuling` card with an
+  unstruck gavel (rulingCue), gauge at `rateV` + `rate` + `still` (rateCue), `reply` pill with a clock (replyCue))).
+  Tonight's clip: $544 Door ding Pinhead-size, Letter to Hertz / Sen. Blumenthal / Dec 9, 2026, 2nd letter, UVeye,
+  Atlanta airport, $350 = Repairs $160 + Admin fees $190, COLLECTIONS, HERTZ, 8,000,000+ rental scans, 98% no
+  billable damage, "A letter, not a ruling", ~3% false positives, "Hertz: will respond"
+- `site-pause.js` (one beat per mode, a construction site that stops work: half-built data hall with 3 floodlit
+  zones, tower crane with a swinging beam, crews in hard hats + hi-vis; companies only as plain text on pills, a site
+  board and generic towers; fits "construction stops / project paused / money runs short" stories (data centers,
+  fabs, factories, plants); defaults are placeholders; modes hook (cold open: barrier `sign` drops by ~0.5 s, crane
+  halts, lights go out zone by zone, `place` pill) | story (`name` pill (nameCue), verbatim `quote` + `by`
+  (quoteCue; `quote: ""` = none), site board `site` "L1|L2" + `siteSub` (placeCue), zones go dark in stages +
+  `stageText` (stageCue), `moneyLabel` gauge with "?" (moneyCue)) | money (`payer` tower sends coins (coinCue) to
+  `siteLabel`, `amountHead` / `prefix` `amount` `suffix` / `amountSub` counter (countCue), `chips` flatbed waits
+  (chipCue)) | warning (night: `doc` gets a cross `stamp` (docCue / stampCue), `market` pill (marketCue), `warner`
+  tower (nvCue) + verbatim `warnHead` / `warnQuote` / `warnBy` (quoteCue; `warnQuote: ""` = none)) | why (person
+  with phone + `bubble`, pulses along a wire to the site (phoneCue / wireCue) + `wireText`, lights out +
+  `quietText` (quietCue)) | caveat (dawn: `temp` tag (tempCue), `calHead` / `cal` / `calSub` calendar (calCue),
+  `saleText` board crossed out + `sellText` (sellCue))). Tonight's clip: West Virginia, Builder: Nscale, "beginning a
+  managed ramp-down of work" (Nscale statement, Dec. 9), MONARCH CAMPUS, Anthropic, Monarch site, UP TO $45 BILLION
+  "Anthropic, over six years (reported)", Nvidia chips, NOT SECURED, "Market conditions": more time, Nvidia "delays
+  or changes in planned capital raising" (delayed quarterly report), Q1 2027 "Nscale hopes to close it", "Nscale:
+  not selling"
+- `offshore-model.js` (one beat ~11-15 s, abstract night map, no real coastlines: `home` island with a photo archive
+  (`owner`) vs land `abroad` with a data center (`company`); `sued` chip links them (suedCue; `sued: ""` = none),
+  photo cards arc across the sea (photosCue), the center lights up + `abroad` pill + model robot `model`
+  (trainCue), attributed `claim` card (claimCue; `claim: ""` = none), a `fileLabel` file rides a download line back
+  home to a laptop (homeCue); fits "trained abroad, used here", import / jurisdiction / offshoring stories).
+  Tonight's clip: UK, Trained outside the UK, Getty Images, Stability AI, Stable Diffusion, "Getty argued:
+  importing it infringed"
+- `tangible-test.js` (2-beat span ~15-19 s, night hearing room as an inspection table: a definition test applied to
+  a model; beat A: `chairs` (1-5) empty judges' chairs tick under `judges` (judgesCue), rule card `rule` (ruleCue),
+  a box gets a tick + `boxLabel` (boxCue), a download cloud `dlLabel` (dlCue) gets a cross `dlStamp` (dlStampCue);
+  beat B (copyCue): rule flips to `copyRule`, a `weights` panel of numbers, a magnifier finds only numbers
+  (lensCue), `accept` pill (acceptCue; attribute it), cross `copyStamp`; fits "the law covers physical things only"
+  / "the model holds no copy" / definition tests). Tonight's clip: 3 judges, all agree, "article" = a tangible
+  object, NOT AN ARTICLE, "Getty accepts: no copy inside", NOT A COPY
 
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
