@@ -2,6 +2,40 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-11 (nightly run, Friday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Getty Images has lost its AI copyright appeal" (Court of Appeal judgment [2026] EWCA Civ 1599, 10 Dec (primary; lead
+     read paras 110, 167, 182-184: "article" in ss.22-23 CDPA = tangible object; infringing copy must contain a copy; appeal dismissed,
+     Meade LJ and Moylan LJ agree) + Reuters via The Star, Complete Music Update, UKPulse). Dropped: Stability counsel quote (Reuters
+     only), 3.44 GB/220 TB figures (judgment only), "offshoring loophole" framing (one outlet, interpretive). Brief's High Court
+     citation was wrong (judgment cites [2025] EWHC 2862/2863); not used on screen. Rubric ~72 (18/13/10/8/17/6). 64.6 s, -14.0 LUFS,
+     style orb, 100% scenes (new: appeal-gavel.js, offshore-model.js, tangible-test.js, photographer-gap.js; judges = empty chairs).
+  2. (midday) "Anthropic's AI data center just hit pause" (WV MetroNews Dec 9 + Dec 10 (first report, Nscale statement) + TechCrunch +
+     Yahoo Finance + StockAnalysis: "managed ramp-down" at Monarch campus WV, stops in stages, financing not yet secured, market
+     conditions, Q1 2027 target, not selling the site; Anthropic up to $45B over six years for Nvidia chips there; Nvidia's delayed
+     quarterly report warned of partner capital-raising delays). Dropped: "hundreds of workers" (MetroNews only), Nvidia bridge-loan talks
+     (all relay Bloomberg), Anthropic share move, "UK firm" (Guardian only, unfetchable). Rubric ~74 (19/13/12/8/17/5). 64.2 s, -14.0 LUFS,
+     style horizon, 100% scenes (new: site-pause.js modes hook/story/money/warning/why/caveat).
+  3. (evening) "Hertz renter billed $544 for a pinhead ding" (Blumenthal Dec 9 letter + press release (primary; lead read it) + CBS News
+     Dec 10 + Reuters via KELO Dec 10 + InvestigateTV Jun 29 (source of the Atlanta $350 = $160 + $190 case, dispute link, collections):
+     second letter (first Aug 2025), UVeye camera arch, Hertz: 8M+ scans, 98% no billable damage, humans oversee; ~3% false-positive
+     rate question; Hertz says it will respond). Lead fixes: hook changed from "Hertz's AI scanner billed $544..." (stated the senator-cited
+     account as our fact, ~4.1 s) to "Hertz renter billed $544 for a pinhead ding." (~3.6 s), beat 2 attributes it; dropped Hertz's
+     "closed in full" quote (InvestigateTV only); loop lead-in "Because, a senator's letter says:". Dropped: 121M holiday travellers,
+     11+45 airports, Jan 8 deadline (Blumenthal docs only), $567 case (Reddit), "no visible damage" (InvestigateTV says two dents).
+     Rubric ~85 (19/20/13/9/16/8). 64.5 s, -14.0 LUFS, style flow, 100% scenes (new: rental-scan.js modes
+     hook/letter/setup/bill/hertz/caveat).
+  Order: evening to Hertz (a real renter's bill, searched brand), midday to Nscale (money, named companies), morning to Getty (court
+  ruling, searched brand; mornings have been the strongest slot).
+  Skipped: Apple HomeView chatbot apps and Instinct app / Gemini in Chrome skills (product launches, stakes capped), Time Person of the
+  Year Amodei (CEO honour, stakes capped; kept as Getty fallback), Google engineer Klingner resignation ("X says", one person's claims),
+  Nvidia chip-smuggling hearing and Reuters/Ipsos Huang poll (geopolitics / poll), UK draft AI safety standards (policy), Runlayer/ZaiNar/
+  Rogo funding, Wall St 3% drop (market move, advice risk), India data-center protests (Bloomberg only), Rowan Texas pause (Bloomberg only).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 64.2-64.6 s. Nits accepted:
+  Nscale caveat FOR SALE board slightly clipped at left edge; Getty "article = a tangibl" mid-type in one still; Hertz take-card chip
+  "Trust the scanner" partly behind the TOKEN tag; clipped samples after normalisation (Hertz 127, peaks ~-2.9 dBTP).
+  Drive: connector available; no 2026-12-11 titles existed; 3 Google Docs filed.
+  publish-videos.sh got the usual 403, but remote videos/2026-12-11 matches local (32ac0a2). Initial `git fetch origin` took ~3 min.
+  Timings: setup ~5 min; news 3 s; picks ~10 min; producers 9-14 min in parallel (+ Hertz fix ~5 min); review + delivery ~10 min.
 - 2026-12-10 (nightly run, Thursday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Your ChatGPT question sips a sesame seed of water" (OpenAI blog + paper Dec 9 (primary; lead spot-checked the blog:
      median 0.33 Wh "about as much as a TV uses in 15 seconds", 0.002 mL "a drop about the size of a sesame seed", mean 2.9 Wh,

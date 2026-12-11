@@ -3202,6 +3202,57 @@
         "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/"
       ],
       "video": "out/2026-12-10/2026-12-10-explainer-jobless-attacks.mp4"
+    },
+    {
+      "id": "2026-12-11-explainer-getty-appeal",
+      "date": "2026-12-11",
+      "hook": "Getty Images has lost its AI copyright appeal",
+      "topic": "AI COPYRIGHT",
+      "title": "Getty Images loses UK AI copyright appeal against Stability AI",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+        "https://www.thestar.com.my/tech/tech-news/2026/12/10/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator",
+        "https://completemusicupdate.com/ai-companies-can-circumvent-uk-copyright-rules-by-offshoring-training-says-court-of-appeal-judgement-in-stability-vs-getty-battle/",
+        "https://ukpulse.co.uk/news/getty-images-loses-appeal-against-stability-ai-in-uk-court-ruling",
+        "https://letsdatascience.com/news/uk-court-of-appeal-rejects-gettys-copyright-claim-against-st-660762cc"
+      ],
+      "video": "out/2026-12-11/2026-12-11-explainer-getty-appeal.mp4"
+    },
+    {
+      "id": "2026-12-11-explainer-nscale-pause",
+      "date": "2026-12-11",
+      "hook": "Anthropic's AI data center just hit pause",
+      "topic": "AI DATA CENTERS",
+      "title": "Nscale pauses work at the West Virginia AI data center meant for Anthropic",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+        "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/",
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+        "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+      ],
+      "video": "out/2026-12-11/2026-12-11-explainer-nscale-pause.mp4"
+    },
+    {
+      "id": "2026-12-11-explainer-hertz-scanners",
+      "date": "2026-12-11",
+      "hook": "Hertz renter billed $544 for a pinhead ding",
+      "topic": "RENTAL CARS",
+      "title": "Hertz renter billed $544 for a pinhead ding",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-seeks-update-from-hertz-on-ai-scanners-in-rental-car-inspection-process",
+        "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
+        "https://kelo.com/2026/12/10/senator-blumenthal-questions-hertzs-use-of-ai-scanners-to-inspect-rental-cars/",
+        "https://www.investigatetv.com/2026/06/29/rental-car-ai-scanners-flag-alleged-damage-leaving-customers-with-surprise-bills",
+        "https://www.cbsnews.com/news/hertz-uveye-ai-tech-rental-car-inspections"
+      ],
+      "video": "out/2026-12-11/2026-12-11-explainer-hertz-scanners.mp4"
     }
   ]
 }
