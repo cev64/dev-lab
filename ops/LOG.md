@@ -36,6 +36,12 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 2026-12-11 titles existed; 3 Google Docs filed.
   publish-videos.sh got the usual 403, but remote videos/2026-12-11 matches local (32ac0a2). Initial `git fetch origin` took ~3 min.
   Timings: setup ~5 min; news 3 s; picks ~10 min; producers 9-14 min in parallel (+ Hertz fix ~5 min); review + delivery ~10 min.
+  Improve: PR #82 merged (engine engineer, opus): promoted rental-scan.js (hertz mode renamed `company`), site-pause.js,
+     offshore-model.js and tangible-test.js to the library with neutral defaults, story facts as params (README index updated).
+     Verified with frames-only renders of every mode with defaults + a params run (no renderer errors); tonight's three clips re-render
+     byte-identical. Lead checked the rental-scan contact sheet. Known nits: site-pause board/crew and calendar/crane overlaps, money
+     counter lacks thousands separator; tangible-test stamp overlaps magnifier; rental-scan letter/bill empty ~1 s with fraction cues.
+     appeal-gavel.js and photographer-gap.js not promoted.
 - 2026-12-10 (nightly run, Thursday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Your ChatGPT question sips a sesame seed of water" (OpenAI blog + paper Dec 9 (primary; lead spot-checked the blog:
      median 0.33 Wh "about as much as a TV uses in 15 seconds", 0.002 mL "a drop about the size of a sesame seed", mean 2.9 Wh,
