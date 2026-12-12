@@ -745,6 +745,56 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   (lensCue), `accept` pill (acceptCue; attribute it), cross `copyStamp`; fits "the law covers physical things only"
   / "the model holds no copy" / definition tests). Tonight's clip: 3 judges, all agree, "article" = a tangible
   object, NOT AN ARTICLE, "Getty accepts: no copy inside", NOT A COPY
+- `lab-pause.js` (one beat per mode, an AI lab that holds back its own next model and re-rates its risks; generic lab,
+  hooded faceless attackers, companies only as pill text; fits "a lab pauses / delays a model", risk-rating changes,
+  model-weight security, capability forecasts; defaults are placeholders; modes calendar (unfinished giant robot in
+  scaffolding with a pause badge + `subject` pill (keep <= ~18 chars), `update` pill (dateCue), calendar flips `from`
+  -> `to` (toCue) + `start` tag, optional `later` chip (laterCue), then a `days` (1-14) strip ticks (dayCue) while a
+  small robot waits at gate `gate`, `waitText` pill (waitCue)) | dial (3-zone gauge `zones` ["LOW", "UNCERTAIN",
+  "HIGH"] for `dialTitle`, `sub` pill (ratCue), needle `from` -> `to` (0..1 along the arc; moveCue), readout = the
+  zone's name, `conf` pill + cross `confStamp` (confCue; `conf: ""` = none)) | rising (alias rogue: needle nudges `from`
+  -> `to` (upCue), `before` then `upText` pills, a robot grows with a `barLabel` capability bar + `bigText` (bigCue)) |
+  vault (`vault` plate, shield + `sec` (secCue), optional `claim` (labCue), `attackers` 1-3 + `atk` (atkCue), weights
+  card wobbles out under "?" (stealCue), `gloss` (filesCue)) | forecast (staircase over 3 `years`, three people on the
+  `line` level, a robot climbs past by the last year (yearCue), `head` ("FORECAST, NOT FACT"; fcCue), up to 4 `pills`
+  shown in turn at `pillCues`)). Tonight's clip: NEXT BIG MODEL, Dec 10 risk update, DEC -> JAN, "Training starts:
+  January", maybe later, 14 days, AI research, "Testing: a 14-day wait"; "Risk: AI speeding up AI research", "Can't
+  confidently say: low", LOW?; "Risk: AI going rogue", "Still low, up since August"; "No AI lab can stop them yet, it
+  says", Top attackers; 2026-2028, "Anthropic researchers' guess", "Better than even chance", "If AI isn't paced more",
+  "Most thinking tasks"
+- `emergency-order.js` (one beat per mode, an official emergency order after an attack / outage on a public online
+  service: red/blue siren beacons, an order sheet (`head` / `title` lines, last line red) that is signed and
+  slam-stamped `stamp`, a `portal` monitor that goes dark with an `offline` plate, generic civic building (no dome,
+  flag or seal); the official is never shown; fits emergency declarations / official responses to cyberattacks on
+  benefits, tax, DMV, hospital or school systems; defaults are placeholders; modes hook (cold open: sirens, sheet drops,
+  signature, stamp lands ~1.2 s, dark monitor with buzzing bots) | order (stamped order on a desk + `date` pill
+  (dayCue), verbatim `quote` card typed in with `qHead` attribution and `hi` words in accent (quoteCue; default none),
+  monitor glitches then goes dark + `still` plate (offCue), lock + `why` pill (whyCue), `back` + "?" card (dateCue)) |
+  checks (10 people, `countPrefix` `count` counter + `countLabel` (countCue), payment envelopes fly to 9 (payCue) +
+  `paid` pill, one spotlit with "?" + `late` plate (restCue / lateCue)) | response (server hall: the sheet tucks away,
+  shield over the `portal` rack, two cyber specialists walk in + `team` pill (guardCue), 2 `rows` with `paused` chips
+  (claimsCue / weeklyCue), optional `promise` card (promiseCue; attribute it))). Tonight's clip: BEACON, FRI, DEC 11,
+  "coordinated, AI-driven cybersecurity incidents" (THE GOVERNOR CALLED IT), ~16,000 ON UNEMPLOYMENT LAST WEEK, "9 IN
+  10 STILL GET THIS WEEK'S CHECK", NATIONAL GUARD CYBER TEAM, NEW CLAIMS / WEEKLY CHECK-INS STUCK, "MOORE'S PROMISE:
+  EVERY DOLLAR OWED, PAID"
+- `model-rollout.js` (one beat ~10-12 s, night room: a spot-lit pedestal where the kit robot rises with a `model` name
+  plate (modelCue) while a big phone's model picker (`app` title, `pick` heading) slides the new version in on top
+  (NEW chip + tick) and greys `old`; `date` pill (dateCue; "" = none); `apps` (<= 3) chips (appCue) and `plans`
+  (<= 5) chips (planCue) pop along the floor; text names only, no logos; fits "<company> released <model>, rolling
+  out in <apps> for <plans>"). Tonight's clip: Fri, Dec 11, GPT-6.3 Astra over GPT-6.2 Astra in ChatGPT, ChatGPT +
+  Codex, Plus / Pro / Business / Edu / Enterprise
+- `night-shift.js` (one beat ~8-10 s, an AI that keeps working on one request for hours: room with a big window and a
+  wall clock, the kit robot at a desk; `modeText` + `where` pills (modeCue; `where: ""` = none); a person hands over a
+  `task` card and walks off (handCue); time-lapse: sky cycles, clock spins, counter runs to `hours` `unit` (hoursCue);
+  `dayBadge` check stamp (dayCue; "" = none); fits long-running agents, "works on its own for hours / overnight").
+  Tonight's clip: Persistent mode, In Codex, 1 request, 25 HOURS, 1 DAY+
+- `past-warnings.js` (one beat ~12-14 s, caveat: a night test track; a tester with a clipboard watches the robot walk
+  past two flashing warning signs; `tests` pill (testCue), `asked` card, two red `extra` cards ride above the robot
+  (extraCue), a `gauge` severity meter settles low + `minor` / `minorBy` pill (minorCue; `minor: ""` = none), then
+  the top clears for a red-shield risk badge `cyber` / `cyberSub` (cyberCue; unset = none); fits vendor safety-test
+  caveats: "kept going past warnings / did things it wasn't asked"). Tonight's clip: OpenAI's own tests, Asked: 1
+  task, Not asked, "Mostly lower-severity, OpenAI says", "Cyber risk: Critical" ("OpenAI's rating, same as last
+  model")
 
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
