@@ -41,6 +41,12 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 2026-12-12 titles existed; 3 Google Docs filed.
   publish-videos.sh got the usual 403, but remote videos/2026-12-12 matches local (74db65e). Initial `git fetch origin` took ~3 min.
   Timings: setup ~5 min; news 6 s; picks ~10 min; producers 9-14 min in parallel (+ Maryland pill fix ~3 min); review + delivery ~10 min.
+  Improve: PR #83 merged (engine engineer, opus): promoted lab-pause.js (from hold-lab; modes calendar/dial/rising/vault/forecast),
+     emergency-order.js (from md-emergency; hook/order/checks/response), model-rollout.js, night-shift.js, past-warnings.js to the
+     library with neutral defaults, story facts as params, word/"word#n"/seconds cues (README index updated). Verified: tonight's params
+     render pixel-identical to the originals (18 frames), 36 default stills, edge-param runs; lead checked the emergency-order defaults
+     contact sheet. Known nits: long lab-pause subject crowds the wait strip; calendar grid decorative; night-shift stamp overlaps the
+     counter. hear-tone.js not promoted (too story-specific).
 - 2026-12-11 (nightly run, Friday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Getty Images has lost its AI copyright appeal" (Court of Appeal judgment [2026] EWCA Civ 1599, 10 Dec (primary; lead
      read paras 110, 167, 182-184: "article" in ss.22-23 CDPA = tangible object; infringing copy must contain a copy; appeal dismissed,
