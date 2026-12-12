@@ -2,6 +2,45 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-12 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Anthropic put its next big AI on hold" (Anthropic risk-report update Dec 10 + acceleration research post (primary; lead
+     read the update: pretraining of next frontier model delayed until January, maybe longer; AI R&D risk low -> "uncertain", security a
+     central reason; misalignment still "low" but up since August; 14-day waiting period being tested; not based on any incident) +
+     CryptoSlate, Al Jazeera, GCN, State of AI, Euronews, RTE). Producer found the January delay was first announced Nov 30, so the hook
+     dropped "just" and the loop lead-in is "Because, for now,". Dropped: WaPo "six weeks" (WaPo 403, outlet framing), "Model 7" name,
+     "very low -> low" framing, Amodei essay. Rubric ~76 (17/15/13/8/18/5). 68.9 s, -14.0 LUFS, style orb, 100% scenes (new: hold-lab.js
+     modes calendar/dial/rogue/vault/forecast; reused emergency-brake, fine-print, token-take).
+  2. (midday) "ChatGPT just learned to hear how you say things" (OpenAI launch post Dec 11 (primary; lead read it) + MacRumors, Fortune,
+     CNBC (+ Let's Data Science, StockAnalysis as backup only): native audio as tokens (tone, background sounds), video frames encoded
+     together, Plus/Pro/Business/Edu/Enterprise, API $8/$40 unchanged, persistent mode for hours / more than a day, "more likely to
+     continue past warnings or take actions beyond what the user had asked" mostly lower-severity, cyber Critical same as 6.2).
+     `news` flagged ALREADY COVERED (2026-10-25 offline-ai): false fuzzy match, different model and story. Dropped: WSJ leaked Q4
+     revenue shortfall (WSJ only), benchmarks, 3x usage. Rubric ~72 (20/12/11/8/17/4). 66.0 s, -14.0 LUFS, style neural, 100% scenes
+     (new: hear-tone.js, astra-rollout.js, video-price.js, night-shift.js, past-warnings.js; reused token-take).
+  3. (evening) "Maryland just declared an emergency over an AI hack" (FOLLOW-UP to 2026-12-10 jobless-attack; NBC Washington + Reuters
+     (via wtvbam syndication) + WMAR-2 + Baltimore Banner + Daily Caller + political.org: Gov. Moore declared a state of emergency Fri
+     Dec 11 citing "coordinated, AI-driven cybersecurity incidents"; BEACON offline, no return date; ~16,000 claimants last week, ~90%
+     still get this week's check; National Guard cyber specialists; Labor Dept IG open criminal investigation; attacker and AI role
+     unknown). No governor press release found (no primary doc); every claim has >= 2 outlets; "every dollar" promise paraphrased only
+     (wordings differ). Lead fix: beat-3 pill "Recap: Dec 10" -> "Recap: earlier this week" (read as an attack date), re-rendered.
+     Dropped: "world's new normal" quote and FBI (Reuters only), 1,600 late checks and phishing warnings (WMAR only), "since Dec 8"
+     (Banner only). Rubric ~82 (19/22/12/9/15/5). 65.8 s, -14.0 LUFS, style flow, 100% scenes (new: md-emergency.js modes
+     hook/order/checks/response; reused jobless-attack grid/unknown, token-take).
+  Order: evening to Maryland (real people's benefit checks), midday to ChatGPT (searched brand, product, stakes capped), morning to
+  Anthropic (company decision, stakes capped).
+  Assumption: Anthropic again (4th Anthropic-related story in 4 nights: encryption ban, Nscale, now this); the feed was thin (Saturday,
+  40 stories) and this was the strongest verified non-product story; varied by kind (safety decision vs product vs attack).
+  Skipped: Time Person of the Year Amodei (honour), WSJ OpenAI revenue leak (single outlet), OpenAI hardware delay to 2027 (thin),
+  Trump AI cyber memo (policy), Warren AI accountability speech ("X says"), Texas 286/429 data centers without customers (Bloomberg
+  only), SpaceX 64-ft data-center wall (TechCrunch only, Colossus ran Dec 9), Gemini Chrome skills / HomeView / Instinct (launches),
+  Chainalysis-Gen Labs, Huawei, SK (business), Nvidia CUDA-kernel study (inside baseball), UCL radiologist+AI study (not dated this week).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all three; ffprobe 1080x1920 30 fps 65.8-68.9 s. Nits accepted:
+  Anthropic glass box lands ~0.5 s in; library fine-print.js reader at left safe edge after zoom; gauge zone labels 24 px; Astra
+  UNCHANGED stamp ~0.7 s before the price text; Astra beat 6 ~14 s; Maryland OFFLINE plate covers the faint BEACON title in the hook,
+  envelopes over claimants' chests; clipped samples after normalisation (Anthropic 11, peaks ~-2.8 dBTP).
+  Drive: connector available; no 2026-12-12 titles existed; 3 Google Docs filed.
+  publish-videos.sh got the usual 403, but remote videos/2026-12-12 matches local (74db65e). Initial `git fetch origin` took ~3 min.
+  Timings: setup ~5 min; news 6 s; picks ~10 min; producers 9-14 min in parallel (+ Maryland pill fix ~3 min); review + delivery ~10 min.
 - 2026-12-11 (nightly run, Friday, fired ~07:50 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Getty Images has lost its AI copyright appeal" (Court of Appeal judgment [2026] EWCA Civ 1599, 10 Dec (primary; lead
      read paras 110, 167, 182-184: "article" in ss.22-23 CDPA = tangible object; infringing copy must contain a copy; appeal dismissed,

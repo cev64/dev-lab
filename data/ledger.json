@@ -3253,6 +3253,62 @@
         "https://www.cbsnews.com/news/hertz-uveye-ai-tech-rental-car-inspections"
       ],
       "video": "out/2026-12-11/2026-12-11-explainer-hertz-scanners.mp4"
+    },
+    {
+      "id": "2026-12-12-explainer-ai-on-hold",
+      "date": "2026-12-12",
+      "hook": "Anthropic put its next big AI on hold",
+      "topic": "AI SAFETY",
+      "title": "Anthropic puts its next frontier AI model on hold until January",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/",
+        "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "https://gcn.com/anthropic-delays-next-claude-model/23710/",
+        "https://thestateofai.com/news/anthropic-model-7-safety-tests-frontier-ai-training-delay",
+        "https://www.euronews.com/2026/12/11/ai-could-become-vastly-more-capable-than-humans-by-2028-study-warns",
+        "https://www.rte.ie/news/2026/1211/1602542-anthropic-ai/"
+      ],
+      "video": "out/2026-12-12/2026-12-12-explainer-ai-on-hold.mp4"
+    },
+    {
+      "id": "2026-12-12-explainer-astra-hears",
+      "date": "2026-12-12",
+      "hook": "ChatGPT just learned to hear how you say things",
+      "topic": "CHATGPT",
+      "title": "ChatGPT's new GPT-6.3 Astra can hear your tone",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+        "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+        "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "https://letsdatascience.com/news/openai-launches-gpt-63-astra-with-native-audio-and-video-5ec27373",
+        "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/"
+      ],
+      "video": "out/2026-12-12/2026-12-12-explainer-astra-hears.mp4"
+    },
+    {
+      "id": "2026-12-12-explainer-maryland-emergency",
+      "date": "2026-12-12",
+      "hook": "Maryland just declared an emergency over an AI hack",
+      "topic": "CYBERATTACKS",
+      "title": "Maryland declares a state of emergency over AI-driven attacks on its unemployment system",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-threats/4195311/",
+        "https://wtvbam.com/2026/12/11/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system/",
+        "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026",
+        "https://dailycaller.com/2026/12/11/wes-moore-maryland-state-of-emergency-cyberattacks-unemployment-portal/",
+        "https://www.thebanner.com/politics-power/state-government/maryland-unemployment-ai-hack-investigation-C3M7RA7DGNG2PN6GQ5RERS4PJU/",
+        "https://political.org/2026/12/11/wes-moore-declares-state-of-emergency-in-maryland-over-ai-driven-cyberattacks-on-unemployment-system/"
+      ],
+      "video": "out/2026-12-12/2026-12-12-explainer-maryland-emergency.mp4"
     }
   ]
 }
