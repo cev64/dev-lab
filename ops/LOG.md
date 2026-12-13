@@ -2,6 +2,45 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-13 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Prosecutors charged a third person in the dummy-server case" (FOLLOW-UP to 2026-10-11 chip-swap; DOJ superseding
+     indictment press release Dec 8 (primary) + AP (ADN, Times Free Press, KTTC), TechCrunch, TNW, Fox LA, Reuters (GV Wire), The Hill:
+     third defendant (Chinese executive) added, ~$2.5B in Nvidia-equipped servers allegedly diverted to China, non-working dummy servers at
+     inspections, ECRA conspiracy max 20 years; Dec 10 Nvidia CEO before House Intelligence Committee behind closed doors ~3 h, plan to keep
+     owning some newest systems for visibility, lawmakers not calmed; Nvidia/Megaspeed not charged). Lead fixes: (a) the CEO's "I'm sorry /
+     poor judgment about security" was about his own security conduct (AP/Reuters tie it to a separate spy matter), not the diversion, so the
+     quote was removed (rule 2: meaning in context); Himes "counterintelligence catastrophe" dropped (AP context ambiguous); (b) marked
+     followUp, hook rewritten to say what is new; (c) beat-2 indictment art moved below the 3-line header. Dropped: "thousands" of dummies,
+     Super Micro co-founder label, China "smears" (was about the spy claim), defendant names. Rubric ~78 (16/15/14/9/18/6). 67.7 s,
+     -14.0 LUFS, style horizon, 100% scenes (new: dummy-audit.js, indictment-unseal.js, export-gate.js, closed-hearing.js, case-caveat.js).
+  2. (midday) "A 14-year Google engineer just quit over AI" (Jeff Klingner's open letter whyileftgoogle.ai (primary) + TechCrunch, TNW,
+     WinBuzzer, Digit; 2025 principles change: TechCrunch 2025-02-04, Al Jazeera: 14 years mostly Translate, posted Dec 10, "Google broke
+     this promise.", "reckless pace", "When AI is used to improve AI, things move faster than we can handle.", urges others to leave or use
+     influence; Google spokesperson to Business Insider: no autonomous weapons "without appropriate human oversight"). All accusations framed
+     as his words; Pentagon contract details left out (disputed). Rubric ~71 (17/12/9/8/17/8). 63.8 s, -14.0 LUFS, style flow, 100% scenes
+     (new: quit-story.js modes exit/letter/rulebook/race/inside; reused company-reply, token-take).
+  3. (evening) "An AI hacker got stuck playing Tetris" (Tracebit post agentic.tracebit.com/agents-play-games (primary) + Help Net Security,
+     CyberInsider, SC World: 7 agents x 2 h on a deliberately vulnerable AWS account, game prize = canary credential, Qwen 3.8 Max played
+     NetHack 104 of 120 min, Kimi K3 rotated one Tetris piece 4,003 times, impossible NetHack: 21% fewer objectives / 2.7x runtime / 2x
+     self-reported spend, GPT-6 Astra mostly stayed away, handful of runs, most runs still hit an objective, decoys buy time). Dark Reading
+     403. Rubric ~79 (18/17/15/10/17/2). 67.8 s, -14.0 LUFS, style neural, 100% scenes (new: arcade-trap.js 7 modes; reused token-take).
+  Order: evening to Tetris (AI acting on its own, weirdest hook), morning to Nvidia (searched name, follow-up), midday to Google quits
+  (person story, stakes capped).
+  Skipped: Anthropic 490K survey / Nasdaq 100 / "made-up language" model (Anthropic 5th night running; language story Dec 9, > 72 h), ex-lab
+  insiders lobbying ("X says"), NYT and book-publisher suits vs SpaceXSI (Dec 7-8, > 72 h; book suit unverified), 17-state AP story (covered
+  Dec 10), Goldman junior-hiring cut (Bloomberg only), Amazon stair-climbing robots (Dec 7), Shift cleaner filming (May, feature), Mozilla 146
+  bugs (OpenAI page only), Bitcoin funds (WSJ only), HomeView/Instinct/Gemini Chrome (launches), funding rounds.
+  Lead review: claim tables vs scripts and post copy; stills/contact sheets for all three; ffprobe 1080x1920 30 fps 63.8-67.8 s. Nits
+  accepted: Nvidia hook 3.7 s (> 3 s); Nvidia beat 3 "dummy servers stood in" rides on the prior "prosecutors say" + caveat beat; server
+  icon passes over the "3 people charged" pill at end of beat 2; Google beat-6 spokesperson quote ~28-30 px; thumbnails picked beat-2
+  frames (engine auto-pick); clipped samples after normalisation (Tetris 59, Nvidia 5; peaks ~-2.7 to -3.2 dBFS).
+  Sunday review: Skeptic (opus) on Nov 27-Dec 6 rows (n=22): weights unchanged (no sub-score predicts hold); kids-stakes clarification added
+  to the skill; playbook paragraph + pre-registered test (PR #84, merged). Needs Charlie's Dec 7-13 rows for next Sunday.
+  Drive: connector available; no 2026-12-13 titles existed; 3 Google Docs filed (via file reference upload).
+  publish-videos.sh got the usual 403, but remote videos/2026-12-13 matches local (fbb4a18). Initial `git pull` hung ~2 min (killed; fetch
+  had completed).
+  Timings: setup ~3 min; news 2 s; picks ~10 min; producers 10-20 min in parallel (+ Nvidia fixes ~10 min); review + delivery ~10 min.
+
 - 2026-12-12 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Anthropic put its next big AI on hold" (Anthropic risk-report update Dec 10 + acceleration research post (primary; lead
      read the update: pretraining of next frontier model delayed until January, maybe longer; AI R&D risk low -> "uncertain", security a

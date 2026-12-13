@@ -11,6 +11,7 @@ Short list of things only Charlie can do. Newest first; the nightly run keeps it
       -> connectors). The run files one doc per video in Drive folder DailyToken and checks it for repeats.
 - [ ] Accounts: handle is **@thedaily_token** (done per Charlie, 2026-10-09). Set the bio ("AI news, animated. 3 stories
       a day.") and the profile picture (logo prompt in `docs/brand.md`) on TikTok, Instagram and YouTube.
+- [ ] (2026-12-13) Please log the Dec 7-13 TikTok rows (and re-read Dec 4-7): next Sunday's review needs >= 15 mature rows picked under the 12-06 stakes wording.
 - [ ] Once a week, add a row per posted video to `ops/PERFORMANCE.md` (views, avg watch %, shares). The Sunday run
       uses it to learn which stories and scenes hold viewers.
 - [ ] TikTok Creator Rewards (the money): needs 10k followers and 100k views in 30 days, videos over 1 minute

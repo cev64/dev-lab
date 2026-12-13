@@ -3309,6 +3309,62 @@
         "https://political.org/2026/12/11/wes-moore-declares-state-of-emergency-in-maryland-over-ai-driven-cyberattacks-on-unemployment-system/"
       ],
       "video": "out/2026-12-12/2026-12-12-explainer-maryland-emergency.mp4"
+    },
+    {
+      "id": "2026-12-13-explainer-chip-smuggling",
+      "date": "2026-12-13",
+      "hook": "Prosecutors charged a third person in the dummy-server case",
+      "topic": "CHIPS",
+      "title": "Third person charged in $2.5B Nvidia server case (dummy servers)",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "https://www.adn.com/business-economy/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+        "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "https://thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china",
+        "https://www.foxla.com/news/chinese-missile-supplier-megaspeed-linked-2-5b-nvidia-server-smuggling-case",
+        "https://www.timesfreepress.com/news/2026/dec/10/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill/",
+        "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/",
+        "https://www.kttc.com/2026/12/10/nvidia-ceo-jensen-huang-apologizes-poor-judgment-about-security/",
+        "https://www.yahoo.com/news/politics/articles/huang-tells-house-intelligence-committee-190636570.html"
+      ],
+      "video": "out/2026-12-13/2026-12-13-explainer-chip-smuggling.mp4"
+    },
+    {
+      "id": "2026-12-13-explainer-google-quits",
+      "date": "2026-12-13",
+      "hook": "A 14-year Google engineer just quit over AI",
+      "topic": "AI SAFETY",
+      "title": "A 14-year Google engineer quits over AI weapons and pace",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://whyileftgoogle.ai/",
+        "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
+        "https://winbuzzer.com/2026/12/11/google-engineer-quits-over-ai-weapons-policy-and-development-pace-xcxwbn/",
+        "https://www.digit.in/news/general/google-broke-its-promise-engineer-quits-after-14-years-over-ai-weapons-deal.html",
+        "https://techcrunch.com/2025/02/04/google-removes-pledge-to-not-use-ai-for-weapons-from-website/",
+        "https://www.aljazeera.com/economy/2025/2/5/chk_google-drops-pledge-not-to-use-ai-for-weapons-surveillance"
+      ],
+      "video": "out/2026-12-13/2026-12-13-explainer-google-quits.mp4"
+    },
+    {
+      "id": "2026-12-13-explainer-tetris-trap",
+      "date": "2026-12-13",
+      "hook": "An AI hacker got stuck playing Tetris",
+      "topic": "AI SECURITY",
+      "title": "AI hacking agents got distracted by video games",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://agentic.tracebit.com/agents-play-games/",
+        "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/",
+        "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+      ],
+      "video": "out/2026-12-13/2026-12-13-explainer-tetris-trap.mp4"
     }
   ]
 }
