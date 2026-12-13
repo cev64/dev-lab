@@ -38,7 +38,7 @@ freshness 20 · mass-audience stakes 25 · surprise/number 15 · visual potentia
 controversy without defamation 10 (weights changed 2026-11-08, see playbook). Stakes 5 = a normal person would retell it
 tonight: an AI doing something on its own nobody asked for, something that already happened to kids or companion-bot
 users, people who already lost or left their jobs, or a physical, dramatic event; a company, CEO or policy statement, a
-jobs survey, forecast or company plan, or a protest scores at most 3 unless the hook shows what changes for a person
+jobs survey, forecast or company plan, or a protest scores at most 3 unless the hook shows what changes for a person (kids score 5 only when a specific child or family was affected, not a company cleanup; 2026-12-13 review)
 (changed 2026-12-06, Sunday review: stakes >= 20 on other kinds held median 8.7 s vs 16.4 s, see playbook). Hooks open on an actor doing a
 concrete thing, not on someone saying something ("X says..." hooks hold viewers worst). Score stakes on what already happened to someone (caught, sued, grounded, backlash), not on a "your X could..." framing of a launch or vendor test: those hooks held worst after 2026-11-08 (2026-11-22 review, see playbook). Gates: < 2 independent sources; > 72 h old with nothing new; single-outlet rumour;
 accuses a named person/company of wrongdoing not established by a court, regulator or their own admission; only
