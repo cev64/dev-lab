@@ -795,6 +795,47 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   caveats: "kept going past warnings / did things it wasn't asked"). Tonight's clip: OpenAI's own tests, Asked: 1
   task, Not asked, "Mostly lower-severity, OpenAI says", "Cyber risk: Critical" ("OpenAI's rating, same as last
   model")
+- `game-decoy.js` (one beat per mode, decoy games / honeypots that distract AI attack agents: a server hall with generic
+  arcade cabinets (falling blocks, dungeon map, paddle game; no real game art), kit robots as the agents, a golden
+  "canary" key and a defender whose monitor flashes ALERT; models and firms only as pill text; fits honeypots, canary
+  tokens, tarpits, "agents get distracted"; defaults are placeholders; modes hook (cold open: one piece spun over and
+  over, `counter` panel climbs to `count`, `never` pill) | setup (`firm` pill, `agentsN` 1-7 robots march in + `agents`
+  (agentsCue), stopwatch + `hours` (hoursCue), `cloud` sign + `weak` (cloudCue), cabinets rise + `games` (gamesCue)) |
+  key (win (winCue), key from the coin slot (keyCue), canary + `tag` (decoyCue), robot takes it (useCue), ALERT +
+  `alert` (alertCue)) | stuck (split: `leftName` minutes to `qMin` / `qTotal` `unit` + `leftSub` (leftCue), `rightName`
+  counter to `count` + `rightSub` (rightCue), cross stamp `never` (neverCue)) | numbers (board `title`: `goalsLabel`
+  bar shrinks by `goals`%, `longerLabel` / `spendLabel` grow to `longer`x / `spend`x (goalsCue / longerCue / spendCue))
+  | resist (alias astra: `name` robot walks past a flashing cabinet + `away` (walkCue), another plays, `time` / `time2`
+  card (pointCue), monitor `found` + `spotted` stamp (catchCue)) | caveat (`c1`/`c1b` card (handfulCue), `c2`/`c2b`
+  target card (stillCue), hourglass + `buys` (timeCue), robot walks on + `stop` (stopCue))). Legacy cue/param names
+  sevenCue, qwenCue, kimiCue, astraCue, qName, kName still work. Tonight's clip: SECURITY FIRM: TRACEBIT, 7 AI ATTACK
+  AGENTS, 2 HOURS EACH; QWEN 3.8 MAX 104 / 120 MIN, KIMI K3 4,003 rotations; WITH AN IMPOSSIBLE GAME -21% / 2.7x / 2x;
+  GPT-6 ASTRA; "Some results: a handful of runs", "Most runs still scored 1+ goal"
+- `insider-exit.js` (one beat per mode, an employee's public resignation over a company's AI policy; the employee is a
+  generic kit cartoon, never a likeness; companies only as text; fits resignations in protest, open letters, a rule
+  removed from a company's principles, "AI improving AI" speed worries, "tried from the inside, then left"; defaults
+  are placeholders and both verbatim `quote`s default off; modes exit (cold open: badge drops on the desk at frame 0,
+  employee walks out with a box, door shuts, `years` pill) | letter (wall screen page at `url`, `name` pill + `byline`
+  (nameCue), `years` (yearsCue) and `team` (teamCue) chips, `date` (dateCue), `published` tag (openCue), `title` types
+  in (titleCue)) | rulebook (`reason` chip, rule book `book` / `bookYear` / `pageTitle` / `book2` opens (openCue),
+  `section` + `rows` (row `hot` lights on hotCue), `date` (dateCue), red marker strike (lineCue), `stamp` (outCue;
+  "word#n" or `outNth`), quote strip `quote` / `quoteBy` (quoteCue)) | race (`reason` chip, robots print bigger robots
+  + `loop` tag, `gauge` dial swings red + `pace` (paceCue), `labs` (labsCue), quote card replaces the dial (quoteCue))
+  | inside (whiteboard `board`, 3 `efforts` cards grey out + flat line + `flat` (noneCue), cut (cutCue) to `labs`
+  towers, figures step out (leaveCue), shield (influenceCue) under `askHead` / `ask1` + `ask2`)). Text pills, `""` =
+  none. Tonight's clip: 14 YEARS; whyileftgoogle.ai, "Why I Left Google", Jeff Klingner, 14 years at Google, Mostly
+  Google Translate, DEC 10, 2026; Google AI Principles 2018, "AI applications we will not pursue" (Overall harm /
+  Weapons / Surveillance), FEB 2025: NEW PRINCIPLES, "Google broke this promise."; REASON 2: SPEED, RECKLESS, HE SAYS,
+  Google and other labs; "No real difference, he says", HIS ASK TO OTHER LABS: "Leave, or use your influence for
+  safety"
+- `closed-hearing.js` (best as a 2-beat span, a generic closed-door committee room: wood panels, raised dais, four
+  generic lawmakers, a generic witness (never a likeness) at a table with a mic and a text nameplate `witness`; no
+  seals or flags; fits hearings, testimony, closed-door briefings, apologies before lawmakers; defaults are
+  placeholders; beat 1: `closed` lamp (closedCue), `committee` pill, optional `phrase` pill (phraseCue) and verbatim
+  `quote` / `by` card (quoteCue) | beat 2: a chip with a location pin + `plan` pill (planCue; `""` = none), optional
+  wall clock + `hours` (only with hoursCue), lawmakers turn unhappy + `unmoved` (unmovedCue), optional verbatim
+  `quote2` / `by2` (quote2Cue); quotes and phrase default off). Tonight's clip: House Intelligence Committee, Nvidia
+  CEO, "Plan: track where new systems go", Nearly 3 hours, "Lawmakers: not calmed" (no quotes)
 
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
