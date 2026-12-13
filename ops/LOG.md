@@ -40,6 +40,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh got the usual 403, but remote videos/2026-12-13 matches local (fbb4a18). Initial `git pull` hung ~2 min (killed; fetch
   had completed).
   Timings: setup ~3 min; news 2 s; picks ~10 min; producers 10-20 min in parallel (+ Nvidia fixes ~10 min); review + delivery ~10 min.
+  Improve: PR #85 (merged) promoted game-decoy.js (from arcade-trap), insider-exit.js (from quit-story), closed-hearing.js to the scene
+  library with neutral defaults; lead re-checked 58 frames pixel-identical to tonight's renders (PSNR inf). Skipped export-gate.js,
+  indictment-unseal.js, dummy-audit.js, case-caveat.js. Nit for backlog: insider-exit default rulebook heading wraps awkwardly.
 
 - 2026-12-12 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Anthropic put its next big AI on hold" (Anthropic risk-report update Dec 10 + acceleration research post (primary; lead
