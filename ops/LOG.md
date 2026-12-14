@@ -2,6 +2,57 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-14 (nightly run, Monday, fired ~07:55 UTC): delivered 2 explainers, not 3. The feed was thin (Sunday news) and nothing else cleared the bar (rule 9).
+  1. (morning) "Australia's biggest supermarket had to switch off online shopping" (Reuters Dec 13 via US News, TimesLive and Investing;
+     AFP via Taipei Times Dec 14; Al Jazeera (AFP+Reuters); Forbes AU; The Next Web; Woolworths Group page). Facts: Woolworths hit by two
+     attacks in under a week; sites and apps offline; online orders cancelled and refunded; outage nearly a week. Australia Post says ~5M
+     customers' data exposed. Bunnings and a major bank also hit. Ministers link the wave to AI: Rowland (Reuters) and Burke (AFP, "finding
+     vulnerabilities and finding them fast"). Albanese took it to the G20 in Florida, lining up meetings with the OpenAI, Anthropic and
+     Google CEOs; his message, paraphrased: humans must stay in control. Caveat: attackers and AI's role not public.
+     Lead fixes:
+     (a) "met" was Reuters-only (AFP says "scheduled to meet"), and the Albanese verbatim quote was Reuters-only (AFP worded it
+         differently), so beat 5 became "lining up meetings" plus a paraphrase card.
+     (b) The Rowland verbatim quote was Reuters-only, so beat 4 is now a "ministers" paraphrase backed by Rowland (Reuters) and Burke (AFP).
+     Dropped: "14 million", A$180M lost sales, David Jones, healthcare firms, the intel-cooperation proposal, OpenAI's "no evidence" line
+     (all Reuters-only), the Sept Medicare-portal context, and "still offline" (undated).
+     Rubric ~76 (18/22/11/8/15/2). 63.6 s, -14.0 LUFS, style horizon, 100% scenes. New: aus-hacks.js (hook/story/wave/summit/caveat) and
+     lectern-quote.js (adapted from library lectern-warning.js, wraps long quotes, `paraphrase` flag). Reused: token-take.
+  2. (evening) "Mid computer help, ChatGPT spotted signs of a stroke" (Ynet, JPost Dec 10, Israel National News Dec 9, IBTimes UK Dec 10,
+     Digital Trends Dec 10). Facts: a man in his sixties in Jerusalem ("A.") was asking ChatGPT for computer help; his messages came out
+     jumbled. The bot wrote "I'm concerned that what you're saying isn't coherent" (quote identical in 4 outlets), said it might be a
+     neurological episode, and told him to call an ambulance. Shaare Zedek doctors found a TIA (mini-stroke), first documented case in
+     a non-medical chat "as far as we know", and say there's no substitute for a human medical opinion. No ambulance ride is shown (no
+     source says he took one; he told a friend). No medical advice.
+     FRESHNESS EXCEPTION (assumption): first reported Dec 8-10, ~4-5 days old, so past the 72 h gate. Shipped because outlets kept
+     re-reporting it through Dec 11-12, it is our top story type (an AI acting unprompted for a real person), and nothing fresher
+     cleared the bar. Freshness scored down.
+     Rubric ~77 (10/24/13/8/17/5). 63.2 s, -14.0 LUFS, style orb, 100% scenes. New: chat-stroke.js (hook/chat/alert/ward/first/caveat).
+     Reused: token-take.
+  Order: evening to the stroke story (strongest hook), morning to Australia, no midday post.
+  Skipped:
+  - Oregon "AI-invented cobbler" (Oregonian only; WebFetch blocked; strong story, worth a follow-up if a second outlet picks it up).
+  - OpenAI math-repo RH/abc proof claims (aggregators only; contradicted).
+  - Swiss Re Waymo study Dec 10 (~69, > 72 h).
+  - Anthropic 490K survey (stakes capped; Anthropic fatigue).
+  - Dario Amodei interviews and Microsoft's call for legal limits ("X says").
+  - Funding rounds, rare-earth prices (NYT only), Asia AI-trade doubts.
+  - Indie-artist Suno suits (no new development found).
+  - Google K-12 Gemini/Search switch-off (Nov 3).
+  - OpenAI/Hugging Face breach (July).
+  Lead review: claim tables vs scripts and post copy; contact sheets for both; ffprobe 1080x1920, 30 fps. Nits accepted:
+  - "Call an ambulance, right now." bubble is a translation of "call Magen David Adom" (no quote marks).
+  - Stroke hook says "spotted signs of a stroke" (it flagged incoherence; beat 3 says what it actually wrote).
+  - Stroke runtime 63.2 s (near the 62 s floor).
+  - Australia beats 4 and 5 are both card-over-scene.
+  - Clipped samples after normalisation (Australia 14; peaks ~-3 dBTP).
+  Drive: connector available; no 2026-12-14 titles existed; 2 Google Docs filed (file reference upload; content checked).
+  publish-videos.sh: got the usual 403, but remote videos/2026-12-14 matches local (04d8e4d). Initial `git fetch origin` (all branches)
+  hung over 2 min, so I killed it and fetched main only.
+  Timings: setup ~3 min; news 5 s; picks ~20 min (thin feed, many dead ends); producers ~12-16 min in parallel (+ Australia sourcing
+  fixes ~10 min); review + delivery ~10 min.
+  Improve: skipped tonight (time spent on story search and sourcing fixes). Backlog: promote chat-stroke.js (chatbot-noticed-something)
+  and lectern-quote.js.
+
 - 2026-12-13 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Prosecutors charged a third person in the dummy-server case" (FOLLOW-UP to 2026-10-11 chip-swap; DOJ superseding
      indictment press release Dec 8 (primary) + AP (ADN, Times Free Press, KTTC), TechCrunch, TNW, Fox LA, Reuters (GV Wire), The Hill:

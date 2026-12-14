@@ -3365,6 +3365,45 @@
         "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
       ],
       "video": "out/2026-12-13/2026-12-13-explainer-tetris-trap.mp4"
+    },
+    {
+      "id": "2026-12-14-explainer-aus-hacks",
+      "date": "2026-12-14",
+      "hook": "Australia's biggest supermarket had to switch off online shopping",
+      "topic": "CYBER",
+      "title": "Australia's cyberattack wave: Woolworths offline, Australia Post breached, PM takes it to the G20",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-5084136",
+        "https://www.timeslive.co.za/news/world/2026-12-14-australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks/",
+        "https://taipeitimes.com/News/biz/archives/2026/12/14/2003869403",
+        "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/",
+        "https://www.thestar.com.my/tech/tech-news/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+        "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+        "https://www.dailymaverick.co.za/article/2026-12-10-australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/",
+        "https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline",
+        "https://thenextweb.com/news/australia-post-data-breach-5-million-customers",
+        "https://www.woolworthsgroup.com.au/au/en/media/latest-news.html"
+      ],
+      "video": "out/2026-12-14/2026-12-14-explainer-aus-hacks.mp4"
+    },
+    {
+      "id": "2026-12-14-explainer-chat-stroke",
+      "date": "2026-12-14",
+      "hook": "Mid computer help, ChatGPT spotted signs of a stroke",
+      "topic": "AI & HEALTH",
+      "title": "ChatGPT flagged a man's mini-stroke during a computer-help chat",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.ynetnews.com/health_science/article/bjtig9ilqe",
+        "https://jpost.com/israel-news/article-917696",
+        "https://www.israelnationalnews.com/news/438220",
+        "https://www.ibtimes.co.uk/chatgpt-warning-man-mini-stroke-diagnosis-1838028",
+        "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/"
+      ],
+      "video": "out/2026-12-14/2026-12-14-explainer-chat-stroke.mp4"
     }
   ]
 }
