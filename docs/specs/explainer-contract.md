@@ -58,8 +58,8 @@ out/YYYY-MM-DD/<id>.drive.json       {title, text}: the Google Doc filed in Char
   is `scenes/token-take.js` (Token's take + question); the last line runs into the hook (loop). Optional script keys:
   `"loop"` / `"camera"` (default true; false turns the loop dissolve / the scene zoom off). Audio is the narration
   only (Charlie adds a trending TikTok sound when posting).
-- 5-8 beats, ~150-180 words total (current narrator Kokoro am_adam at speed 1.0 with phrase pauses; pacing measured
-  2026-10-26 on am_michael: 168 words gave 69-71 s; seconds ~= words / 2.45 + 3.2, so this gives ~62-76 s).
+- 5-8 beats, ~180-205 words total (current narrator Kokoro am_adam at speed 1.0 with phrase pauses; pacing re-measured
+  2026-12-15 on am_adam: 179-181 words gave 63.8-64.7 s, 200 gave 66.9 s; seconds ~= words / 3.0 + 5, so this gives ~65-73 s).
 - Cadence (optional, see the skill's "Write for the voice"): a beat may set `"pace"` (0.85-1.15, default 1.0), and
   `say` may use `*word*` (stress a weakly read word) and `|` (a deliberate breath). Markup never reaches captions,
   the delivery note or the Drive card. The 62-75 s duration rule is unchanged. Beat 1 is the hook, spoken in <= 3 s.
