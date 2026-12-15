@@ -40,6 +40,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 2026-12-15 titles existed; 3 Google Docs filed (file reference upload; Grok doc content checked).
   publish-videos.sh: usual 403 messages, but remote videos/2026-12-15 matches local (f9f7a1f).
   Timings: setup ~5 min; picks ~10 min; producers ~11-25 min in parallel; review + delivery ~10 min.
+  Improve: PR #88 (merged) updates the skill/contract word budget to ~180-205 words for am_adam (measured tonight; old formula
+  overestimated by ~10 s). Backlog: promote skydive-mac.js, grok-mdl.js and agent-degree.js to the scene library.
 
 - 2026-12-14 (nightly run, Monday, fired ~07:55 UTC): delivered 2 explainers, not 3. The feed was thin (Sunday news) and nothing else cleared the bar (rule 9).
   1. (morning) "Australia's biggest supermarket had to switch off online shopping" (Reuters Dec 13 via US News, TimesLive and Investing;

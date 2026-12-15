@@ -140,7 +140,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
   2026-11-11-explainer-ring-drone/scenes/{drone-home,rover-patrol}.js, grok-links.js (publish + wall modes).
 - (2026-11-11) Producer prompts: give each producer its own scratch folder (they share the session scratchpad).
 
-- (2026-12-15) Skill pacing estimate is stale for Kokoro am_adam: 175 words read in 58.4 s (Skydive), 179 words = 64.7 s, 180 = 63.8 s.
+- [done #88] (2026-12-15) Skill pacing estimate is stale for Kokoro am_adam: 175 words read in 58.4 s (Skydive), 179 words = 64.7 s, 180 = 63.8 s.
   Update SKILL.md section 3 to ~180-200 words for 62-75 s and re-derive `seconds ~= words / k + c` from the last 10 voice.json files.
 - (2026-12-15) Promote to the scene library: skydive-mac.js (AI operates your computer; desk/race/pause modes), grok-mdl.js (case
   folders -> one court, balance-scale caveat), agent-degree.js (AI does coursework / oral exam call).
