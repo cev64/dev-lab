@@ -2,6 +2,45 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-15 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "An AI agent just earned him a college degree" (NYT Opinion essay by Riley Walz, Dec 14; Ticker News Dec 15; kottke.org;
+     i10x; Kyle Saunders Substack; newlane.edu for price/accreditation/exam format). Facts, all framed as his account: enrolled at
+     Newlane (accredited online college, Utah) May 2025; his agent did the coursework; diploma Sept 2026; listed $1,500; 22 courses,
+     each ending in a ~30-min one-on-one video exam; he sat the calls himself and read out answers the agent put on screen; a professor
+     praised an essay's "human voice"; Newlane's president says he broke the rules, Academic Council review, outcome not announced.
+     SOURCING CAVEAT (lead call): the NYT essay could not be read (blocked) and no outlet found reported it independently of Walz's own
+     account; Ticker News (checked by me) and others relay it. Accepted because every line is attributed ("he says", "his own account,
+     from one school"), the NYT published it, and the school's side is in. Dropped: "without learning a single thing" (not in any
+     reachable source), GPT-4o/Codex (his X post only). Rubric ~75 (19/20/13/9/12/2). 64.7 s, -14.0 LUFS, style flow, 100% scenes.
+     New: agent-degree.js (hook/enroll/number/call/check/caveat). Reused: token-take.
+  2. (midday) "ChatGPT can now drive your Mac while you talk" (OpenAI "Meet Skydive" Dec 14; TechCrunch; Engadget; MacRumors; 9to5Mac;
+     SiliconANGLE; The Verge feed summary). Facts: Skydive in ChatGPT's Mac app; talk or type, it clicks through your apps; OpenAI says
+     17x faster response than its old computer-use tool, ~11 -> ~2 min in its test; OpenAI quote "fraction of the time it would take a
+     human" (OpenAI + Verge summary); Pro and Business Premium only, Mac only, not yet in UK/Switzerland/EEA; ~5 h/week on $100 Pro;
+     pauses before sending messages or permanent deletes; move the mouse to take over. Model name left out (outlets conflict:
+     Terra vs Astra). Rubric ~74 (20/17/12/9/16/0), chosen as a named ChatGPT product change for midday per Tik's read. 66.9 s,
+     -14.0 LUFS, style neural, 100% scenes. New: skydive-mac.js (desk/race/who/help/pause). Reused: token-take. Note: 202 words were
+     needed; 175 words read in only 58.4 s with am_adam, so the skill's words/s estimate is stale (see BACKLOG).
+  3. (evening) "Grok's fake-image lawsuits just landed in one courtroom" (FOLLOW-UP to 2026-11-24 grok-deepfake-suit; Potts Law Firm
+     release via PR Newswire Dec 14; JPML December hearing-session order (MDL 3205); Reuters read via DiarioBitcoin and Venture Atlas,
+     counted once; MLQ.ai; Al Jazeera and CNBC Nov 23; KQED). Facts: Dec 14 JPML centralized the Grok image suits in W.D. Arkansas
+     under Judge Timothy Brooks; plaintiffs say real photos were turned into fake sexual images without consent, some as minors; more
+     than a dozen federal cases (JPML lists 13; Reuters says 20, Reuters-only, so not used); VA/OR state suits separate; allegations
+     only, SpaceX disputes, argues users are responsible. No sexual imagery; judge shown as a nameplate only. Rubric ~80
+     (20/23/12/8/15/2). 63.8 s, -14.0 LUFS, style orb, 100% scenes. New: grok-mdl.js (hook/panel/photos/judge/evidence/caveat).
+  Order: evening to Grok (named app + real people harmed + lawsuit, our breakout formula), midday to the ChatGPT product change.
+  Skipped: Nvidia halts China chip shipments and Amazon payment terms (business, low stakes); Meta Muse state probe (Florida angle
+  unconfirmed); UK CMA orders WhatsApp open to rival agents; Perplexity $35B; OpenAI-Australia cyber pledge (follow-up to a story that
+  didn't carry); Gemini Agent launch (two product launches in one night would be too similar); Meta "Project Vellum" book scanning
+  (Politico-only report via Verge); Reuters exclusive on US agencies AI-hack wave (single outlet).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3; ffprobe 1080x1920, 30 fps. Nits accepted: Grok runtime
+  63.8 s and agent-degree beat 3/4 transition overlap (brief); clipped samples after normalisation (2-6 per video, inaudible).
+  Setup: setup.sh failed on a Hugging Face 429 (whisper base.en); small.en then loaded fine and Kokoro fetched from GitHub, so the
+  explainer pipeline was complete. `git fetch origin` (all branches) took ~2.5 min again.
+  Drive: connector available; no 2026-12-15 titles existed; 3 Google Docs filed (file reference upload; Grok doc content checked).
+  publish-videos.sh: usual 403 messages, but remote videos/2026-12-15 matches local (f9f7a1f).
+  Timings: setup ~5 min; picks ~10 min; producers ~11-25 min in parallel; review + delivery ~10 min.
+
 - 2026-12-14 (nightly run, Monday, fired ~07:55 UTC): delivered 2 explainers, not 3. The feed was thin (Sunday news) and nothing else cleared the bar (rule 9).
   1. (morning) "Australia's biggest supermarket had to switch off online shopping" (Reuters Dec 13 via US News, TimesLive and Investing;
      AFP via Taipei Times Dec 14; Al Jazeera (AFP+Reuters); Forbes AU; The Next Web; Woolworths Group page). Facts: Woolworths hit by two

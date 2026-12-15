@@ -3404,6 +3404,62 @@
         "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/"
       ],
       "video": "out/2026-12-14/2026-12-14-explainer-chat-stroke.mp4"
+    },
+    {
+      "id": "2026-12-15-explainer-agent-degree",
+      "date": "2026-12-15",
+      "hook": "An AI agent just earned him a college degree",
+      "topic": "AGENTS",
+      "title": "An AI agent earned a college degree: Riley Walz, Newlane University",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+        "https://tickernews.co/ai-agent-completes-u-s-degree-triggers-college-exam-probe/",
+        "https://kottke.org/26/12/an-ai-earned-a-college-degree-now-what",
+        "https://i10x.ai/news/ai-agent-online-college-degree-newlane-oral-exams-identity-checks",
+        "https://kylesaunders.substack.com/p/the-guy-showed-up-for-all-22-oral",
+        "https://newlane.edu/"
+      ],
+      "video": "out/2026-12-15/2026-12-15-explainer-agent-degree.mp4"
+    },
+    {
+      "id": "2026-12-15-explainer-chatgpt-skydive",
+      "date": "2026-12-15",
+      "hook": "ChatGPT can now drive your Mac while you talk",
+      "topic": "CHATGPT",
+      "title": "ChatGPT's Skydive can now operate your Mac while you talk",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/meet-skydive/",
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+        "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+        "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+        "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/"
+      ],
+      "video": "out/2026-12-15/2026-12-15-explainer-chatgpt-skydive.mp4"
+    },
+    {
+      "id": "2026-12-15-explainer-grok-lawsuits",
+      "date": "2026-12-15",
+      "hook": "Grok's fake-image lawsuits just landed in one courtroom",
+      "topic": "AI LAWSUIT",
+      "title": "Grok image lawsuits sent to one federal court in Arkansas",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/federal-panel-of-judges-centralizes-nationwide-grok-ai-sexual-exploitation-lawsuits-in-arkansas-following-potts-law-firms-motion-302966900.html",
+        "https://www.jpml.uscourts.gov/sites/jpml/files/Hearing%20Session%20Filed_December%202026.pdf",
+        "https://www.diariobitcoin.com/regulacion/juez-de-arkansas-concentrara-20-demandas-contra-empresas-vinculadas-a-spacex-por-grok/",
+        "https://www.ventureatlas.org/news/2026-12-14-grok-image-mdl-3205",
+        "https://mlq.ai/news/federal-judicial-panel-centralizes-grok-ai-sexual-exploitation-lawsuits-in-arkansas-under-mdl-no-3205/",
+        "https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
+        "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
+        "https://www.kqed.org/news/12093233/elon-musks-ai-company-asks-san-jose-to-halt-lawsuit-over-deepfake-abuse"
+      ],
+      "video": "out/2026-12-15/2026-12-15-explainer-grok-lawsuits.mp4"
     }
   ]
 }
