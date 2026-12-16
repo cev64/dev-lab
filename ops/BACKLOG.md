@@ -4,7 +4,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
-- [x] (done 2026-12-16, PR #N: job-lure.js promoted) (2026-12-16) Promote tonight's job-lure.js (fake-job / recruitment-scam /
+- [x] (done 2026-12-16, PR #89: job-lure.js promoted) (2026-12-16) Promote tonight's job-lure.js (fake-job / recruitment-scam /
       AI-misuse takedown; hook/story/pitch/office/funnel/bans/caveat) with neutral defaults.
 - [ ] (2026-12-14) Promote chat-stroke.js (hook/chat/alert modes: "a chatbot noticed something in the conversation") and lectern-quote.js
       (long wrapped quote + `paraphrase` flag; fixes lectern-warning chip running off-frame) with neutral defaults; hospital name as a param.
