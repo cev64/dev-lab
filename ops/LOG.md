@@ -2,6 +2,44 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-16 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Florida just subpoenaed Meta over its AI agent" (Reuters via The Daily Guardian Dec 14; Gizmodo Dec 15; NBC Montana
+     Nov 24 for the Montana-led multistate probe; TechCrunch Sept 30 + The Next Web for the Inc. columnist's Mac Messages claim and Meta's
+     "entirely opt-in" reply; ChainCatcher for the consent focus). Facts: Florida AG sent Meta a subpoena over Muse on Mon Dec 14, joining a
+     Montana-led probe; investigating whether Meta improperly got personal data and whether users gave explicit consent; Montana gave Meta
+     30 days for records incl. minors and age checks; Meta disputes the columnist's claim, says Messages access is opt-in; a subpoena is not a
+     finding. Lead fixes: dropped Meta's "testing and red teaming" line (only a crypto-news site readable; The Hill 403) and removed The Hill
+     from sources; re-voiced and re-rendered. Rubric ~72 (19/16/11/8/14/4). 66.4 s, -14.0 LUFS, style flow, 100% scenes.
+     New: subpoena-door.js, report-sofa.js, state-map.js, consent-check.js. Reused: company-reply, token-take.
+  2. (midday) "OpenAI says its AI cracked a million-dollar math problem" (OpenAI's github.com/openai/math repo, family 385 + Lean notes;
+     MIT mathematician Andrew Sutherland's check page math.mit.edu/~drew/beal; AFP via thesun.my; AMS Beal Prize rules; Wikipedia for
+     background). Facts: OpenAI posted a paper saying its AI proved Beal's conjecture (posed 1993, Fermat special case); Lean version passed
+     every check Sutherland ran; OpenAI's own notes say the Lean route differs from the paper; no independent researcher has verified the
+     paper; prize needs a peer-reviewed journal proof and committee decision. Dropped: AFP's wrong "Millennium Prize" line, 45 pages, the
+     earlier Navier-Stokes claim (disputed). Only one reputable outlet (AFP) beyond primary + Sutherland; accepted. Rubric ~74
+     (20/15/15/7/14/3). 65.1 s, -14.0 LUFS, style neural, 100% scenes. New: beal-board.js, beal-towers.js, checker-machine.js,
+     two-routes.js. Reused: prize-case, token-take.
+  3. (evening) "AI-powered job offers lured men toward Russia's war" (Anthropic report Dec 15 (primary); Reuters via The Moscow Times;
+     MS NOW; Interesting Engineering; Semafor). Facts, all attributed to the companies: Anthropic, OpenAI and Meta disrupted one network;
+     Moscow-based company (not named) offered civilian work (driver, plumber), up to $3,000/month and a path to citizenship, in places like
+     Zimbabwe and Ecuador; Claude built a recruit tracker, wrote scripts in 3 languages, did payroll; Sept pipeline ~190 -> at least 61 visas
+     -> at least 15 reached Russia -> 1 enlisted; all three banned/suspended accounts; pay not verified; the company denies recruiting
+     (Reuters). Lead fix: hook "AI-written" -> "AI-powered" (AI wrote scripts and ran the back office, not necessarily the offers);
+     re-voiced and re-rendered. Rubric ~82 (20/22/13/9/15/3). 71.7 s, -14.0 LUFS, style horizon, 100% scenes. New: job-lure.js (7 modes).
+  Order: evening to the recruitment story (real people lured, three named AI companies); midday to the OpenAI named-product story per
+  Tik's read.
+  Skipped: Anthropic 43,000 agents vs 5,300 staff (Anthropic would be in 2 of 3; company report); Chinese grey market for Claude (FT,
+  relays only); NYT-Google licensing deal (business); Gemini Mac computer use (too close to last night's Skydive); Temper Trap vs
+  Albanese song (low stakes); Gemini teen lawsuit (Nov, > 72 h); Kentucky AG v Character.AI (Jan); NYC subway record (one outlet);
+  Nvidia/China, Pentagon $50B, Goodfire, Lyria 4.
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3; ffprobe 1080x1920, 30 fps. Nits accepted: Muse beat 3
+  clipping card touches the person's hair; Beal hook ~3.4 s; Beal beat 5 pill overlaps the reader figure; clipped samples after
+  normalisation (14-143; true peak ~-3 dBTP).
+  Setup: setup.sh ok. `git fetch origin` (all branches) again took >2 min.
+  Drive: connector available; no 2026-12-16 titles existed; 3 Google Docs filed (file reference upload; war-jobs content checked).
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-16 matches local (8fe2019) with all 3 MP4s.
+  Timings: setup ~3 min; picks ~10 min; producers ~14-17 min in parallel; review + fixes + re-renders ~10 min; delivery ~5 min.
+
 - 2026-12-15 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI agent just earned him a college degree" (NYT Opinion essay by Riley Walz, Dec 14; Ticker News Dec 15; kottke.org;
      i10x; Kyle Saunders Substack; newlane.edu for price/accreditation/exam format). Facts, all framed as his account: enrolled at

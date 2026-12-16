@@ -3460,6 +3460,60 @@
         "https://www.kqed.org/news/12093233/elon-musks-ai-company-asks-san-jose-to-halt-lawsuit-over-deepfake-abuse"
       ],
       "video": "out/2026-12-15/2026-12-15-explainer-grok-lawsuits.mp4"
+    },
+    {
+      "id": "2026-12-16-explainer-muse-subpoena",
+      "date": "2026-12-16",
+      "hook": "Florida just subpoenaed Meta over its AI agent",
+      "topic": "PRIVACY",
+      "title": "Florida subpoenas Meta over its AI agent Muse",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858",
+        "https://thedailyguardian.com/news/science-tech/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-783714/",
+        "https://www.kucoin.com/news/flash/florida-investigates-meta-over-alleged-unauthorized-sms-access-by-muse",
+        "https://nbcmontana.com/news/local/knudsen-leads-multi-state-probe-into-metas-muse-ai-over-data-privacy-concerns",
+        "https://techcrunch.com/2026/09/30/meta-disputes-claim-that-muse-read-a-users-private-messages-without-permission/",
+        "https://thenextweb.com/news/meta-muse-private-messages-denial-jason-aten"
+      ],
+      "video": "out/2026-12-16/2026-12-16-explainer-muse-subpoena.mp4"
+    },
+    {
+      "id": "2026-12-16-explainer-beal-proof",
+      "date": "2026-12-16",
+      "hook": "OpenAI says its AI cracked a million-dollar math problem",
+      "topic": "AI MATH",
+      "title": "OpenAI says its AI proved Beal's conjecture, a $1 million math problem",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-385",
+        "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md",
+        "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "https://math.mit.edu/~drew/beal/",
+        "https://thesun.my/news/openai-says-it-has-solved-another-million-dollar-math-problem/",
+        "https://www.ams.org/profession/prizes-awards/ams-supported/beal-prize",
+        "https://en.wikipedia.org/wiki/Beal_conjecture"
+      ],
+      "video": "out/2026-12-16/2026-12-16-explainer-beal-proof.mp4"
+    },
+    {
+      "id": "2026-12-16-explainer-war-jobs",
+      "date": "2026-12-16",
+      "hook": "AI-powered job offers lured men toward Russia's war",
+      "topic": "AI MISUSE",
+      "title": "AI-powered job offers lured men toward Russia's war",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536",
+        "https://www.ms.now/news/russian-firm-used-american-ai-tools-to-trick-foreigners-into-fighting-in-ukraine-tech-companies-say",
+        "https://interestingengineering.com/ai-robotics/anthropic-meta-openai-russian-military-recruitment-scam",
+        "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+      ],
+      "video": "out/2026-12-16/2026-12-16-explainer-war-jobs.mp4"
     }
   ]
 }
