@@ -837,6 +837,21 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   `quote2` / `by2` (quote2Cue); quotes and phrase default off). Tonight's clip: House Intelligence Committee, Nvidia
   CEO, "Plan: track where new systems go", Nearly 3 hours, "Lawmakers: not calmed" (no quotes)
 
+- `job-lure.js` (one beat per mode, a fake job offer that leads somewhere else: AI-assisted deceptive recruitment /
+  recruitment scams / AI-misuse takedowns as a calm cartoon; companies and places are text pills only, no flags, logos
+  or weapons; defaults are neutral placeholders; modes hook (cold open: job seeker with a phone, giant offer card
+  `tag` / `job` / `payText` types itself with an AI chip, dashed route to a dark signpost `dest`, `stamp` FAKE JOB) |
+  story (three company pills `cos` on coCues over a red network web + `same`, web shrinks into a generic tower `firm` /
+  `firmSub` (firmCue), job cards `jobs` (+ `pay2`) fly onto a `board` (jobCue) and flip to `dest` backs / `planText`
+  (planCue)) | pitch (poster `posterHead`, pay counts to `pay` with `currency` / `payPre` / `payUnit` (payCue), ribbon
+  `cit1` / `cit2` (citCue), globe + `mapHead` (mapCue) + up to 2 `places` pins (pinCues)) | office (AI robot at a desk,
+  `ai` / `head` pills, wall panels `track` / `scripts` + `langs` / `payroll` on trackCue / scriptCue / payCue) |
+  funnel (grid of person glyphs for `steps[0].n`, drawn to scale above 190; `steps` [{n, label, pre}] shrink the lit
+  set on stepCues, counter card, last survivor glows red; `head`) | bans (three account cards under `cos`, a gavel
+  strikes each (banCue), lock + `stamp` BANNED, web shatters + `removed` pill (removeCue); `head`) | caveat (thinking
+  robot, `head` pill, `rows` [{head, sub, cue, icon doc|coin|no}] or ownCue / paidCue / denyCue)). First used
+  2026-12-16 (AI-written job offers luring recruits abroad; companies banned the accounts)
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):

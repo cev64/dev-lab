@@ -4,8 +4,12 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [x] (done 2026-12-16, PR #89: job-lure.js promoted) (2026-12-16) Promote tonight's job-lure.js (fake-job / recruitment-scam /
+      AI-misuse takedown; hook/story/pitch/office/funnel/bans/caveat) with neutral defaults.
 - [ ] (2026-12-14) Promote chat-stroke.js (hook/chat/alert modes: "a chatbot noticed something in the conversation") and lectern-quote.js
       (long wrapped quote + `paraphrase` flag; fixes lectern-warning chip running off-frame) with neutral defaults; hospital name as a param.
+      2026-12-16: NOT done, the work/ sources are gone (work/ is not committed; only the rendered mp4 survives on videos/2026-12-14).
+      Re-derive as library `chatbot-notice.js` and `lectern-quote.js` from the description, or promote the same night next time.
 - [x] (done 2026-12-13, PR #85) (2026-12-13) Promote tonight's scenes: game-decoy.js, insider-exit.js, closed-hearing.js.
 - [ ] (2026-12-13) insider-exit.js rulebook mode: default heading "Things we will not do" wraps awkwardly on the right page; consider promoting export-gate.js / indictment-unseal.js (chip-smuggling) with neutral defaults.
 - [x] (done 2026-12-06, PR #76) (2026-12-06) Promote tonight's scenes: people-march.js, lab-cracks.js, account-sweep.js.
