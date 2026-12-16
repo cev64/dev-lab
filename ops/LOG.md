@@ -39,6 +39,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 2026-12-16 titles existed; 3 Google Docs filed (file reference upload; war-jobs content checked).
   publish-videos.sh: usual 403 message, but remote videos/2026-12-16 matches local (8fe2019) with all 3 MP4s.
   Timings: setup ~3 min; picks ~10 min; producers ~14-17 min in parallel; review + fixes + re-renders ~10 min; delivery ~5 min.
+  Improve: PR #89 (merged) promotes job-lure.js (fake-job / recruitment-scam / AI-misuse takedown, 7 modes, neutral defaults) to the
+  scene library; verified with default-param stills. chat-stroke.js and lectern-quote.js could not be promoted: their work/ folders are
+  gone (work/ is not committed). Lesson: promote scenes on the night they are made.
 
 - 2026-12-15 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI agent just earned him a college degree" (NYT Opinion essay by Riley Walz, Dec 14; Ticker News Dec 15; kottke.org;
