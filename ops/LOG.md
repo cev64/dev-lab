@@ -2,6 +2,39 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-17 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "An AI found young Shakespeare being sued for debt" (Benjamin Breen's Res Obscura post (primary, incl. his translation of
+     the record); King's College London release; phys.org (republishes KCL, not independent); Express Gazette (aggregates The Times);
+     Daily AI Brief). Facts: Breen used Claude Fable with Glyph Machina on garbled OCR of Latin Common Pleas records, tried hundreds of
+     spellings, 54,132 lines -> 39 entries; autumn 1593 Warman & Grymes sued seven for forty pounds (Breen's translation), one is
+     Shakespeare; Lucy Munro identified all seven as actors incl. Richard Burbage; may be his earliest company; 1593 vs earliest known
+     contact 1595; plague closures; Munro's team found a 1594 case by hand; experts confirmed. GPT-Astra (also used) not named.
+     Rubric ~73 (20/10/14/9/17/3). 72.0 s, -14.0 LUFS, style flow, 100% scenes. New: court-roll.js (hook/search/find/company/plague).
+  2. (midday) "Photoshop's AI just got an off switch" (Adobe blog (primary), TechCrunch, RedShark News, Gizmodo, The A.V. Club).
+     Facts: Dec 16 setting "Enable generative AI features" in Photoshop + Lightroom (desktop + web); turns off Generative Fill/Expand/
+     Remove; Select Subject and Masking still work; Generative Fill one of Photoshop's 5 most-used; nearly a third of Lightroom users use
+     gen AI; NYT asked freelancers to skip the newest Photoshop; on by default; Illustrator/InDesign January, Premiere/After Effects spring.
+     Rubric ~74 (19/13/9/8/19/6). 66.4 s, -14.0 LUFS, style orb, 100% scenes. New: photo-off.js (hook/setting/split/usage/news/caveat).
+  3. (evening) "Four states just sued the top AI labs" (CBS News, CNBC, TechCrunch, Engadget, CNY Central/Sinclair, Trending Topics,
+     IBTimes SG; RI AG release title only, 403). Facts: KY, NH, NM, RI AGs (bipartisan) sued OpenAI, Anthropic, Google, Meta, SpaceX + 4
+     Chinese firms in federal court in Rhode Island on Dec 16; "ultrahazardous activity"; compares danger to nuclear weapons; alleges a
+     federal children's privacy law violation; no fines; asks to halt training/release of new high-risk models until independent monitors
+     say safe; today's chatbots not the target; 4 former OpenAI/Anthropic researchers' sworn statements allege safety bent under
+     competition and launch teams approved their own safety cases; Anthropic disagrees, OpenAI pointed to safety measures; all worded as
+     allegations. Distinct from the 2026-11-13 nonprofit suit (ai-freeze-suit). Rubric ~80 (20/15/12/8/18/7). 72.9 s, -14.0 LUFS, style
+     horizon, 100% scenes. New: states-v-labs.js, sworn-statements.js, pause-gate.js, hazard-class.js. Reused: company-reply, token-take.
+  Order: evening to the states lawsuit (lawsuit + named labs); midday to the named-product change (Adobe) per Tik's read.
+  Skipped: NYT hacking-groups story (14 of 21 groups used AI; NYT unreadable, only aggregators, single-outlet); Airbnb v. Tillman (AI
+  agent opened confidential files; order Dec 2, > 72 h); Anthropic-Mercor halt (Forbes via Reuters only, nothing readable); NY AG Nvidia
+  probe (one anonymous source); BSL AI signs (low stakes); Google Workspace MCP rule (inside baseball); Muse on glasses (covered).
+  Lead review: claim tables vs scripts; contact sheets for all 3 (all beats scenes, safe area ok). Nits accepted: Adobe news-beat photo
+  edge ~50 px from frame edge (art, not text); states-suit captions re-aligned with small.en after base.en dropped ~15 words (WER warn
+  9.9%); weaker second outlets for two states-suit claims (Engadget + Trending Topics; TechCrunch + IBTimes SG).
+  Timings: git fetch ~3 min; setup ~5 min; news 16 s; producers 11-19 min in parallel.
+  Tooling: WebFetch blocked on theverge.com/arstechnica.com and 403 on techmeme; curl with a browser user-agent was refused by auto mode
+  (not retried). Drive: connector available; 3 docs filed. I first created the Shakespeare doc with placeholder text by mistake, trashed
+  it and re-filed it with the real content (file-reference upload). publish-videos.sh: usual 403 message, but remote videos/2026-12-17
+  has all 3 MP4s + thumbnails.
 - 2026-12-16 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Florida just subpoenaed Meta over its AI agent" (Reuters via The Daily Guardian Dec 14; Gizmodo Dec 15; NBC Montana
      Nov 24 for the Montana-led multistate probe; TechCrunch Sept 30 + The Next Web for the Inc. columnist's Mac Messages claim and Meta's

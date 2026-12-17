@@ -3514,6 +3514,60 @@
         "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
       ],
       "video": "out/2026-12-16/2026-12-16-explainer-war-jobs.mp4"
+    },
+    {
+      "id": "2026-12-17-explainer-shakespeare-debt",
+      "date": "2026-12-17",
+      "hook": "An AI found young Shakespeare being sued for debt",
+      "topic": "AI HISTORY",
+      "title": "AI found young Shakespeare being sued for debt",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+        "https://www.kcl.ac.uk/news/shakespeares-early-financial-troubles-revealed-in-newly-discovered-court-records",
+        "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
+        "https://www.express-gazette.com/culture-entertainment/ai-read-court-record-shows-shakespeare-was-sued-for-40-in-1593-287672",
+        "https://dailyaibrief.com/news/historian-ai-unknown-1593-lawsuit-shakespeare-HbnTAhu8"
+      ],
+      "video": "out/2026-12-17/2026-12-17-explainer-shakespeare-debt.mp4"
+    },
+    {
+      "id": "2026-12-17-explainer-adobe-ai-off",
+      "date": "2026-12-17",
+      "hook": "Photoshop's AI just got an off switch",
+      "topic": "PHOTOSHOP",
+      "title": "Photoshop's AI just got an off switch",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+        "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "https://www.redsharknews.com/adobe-photoshop-lightroom-generative-ai-off-switch",
+        "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
+        "https://www.avclub.com/new-york-times-requests-freelancers-not-update-adobe-photoshop"
+      ],
+      "video": "out/2026-12-17/2026-12-17-explainer-adobe-ai-off.mp4"
+    },
+    {
+      "id": "2026-12-17-explainer-states-suit",
+      "date": "2026-12-17",
+      "hook": "Four states just sued the top AI labs",
+      "topic": "LAWSUIT",
+      "title": "Four states sue the top AI labs",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+        "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+        "https://cnycentral.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity",
+        "https://www.trendingtopics.eu/us-states-sue-ai-companies-ultrahazardous/",
+        "https://www.ibtimes.sg/who-jasmine-wang-ex-openai-researcher-reveals-alleged-safety-shortcuts-4-states-sue-ai-giants-97617",
+        "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+      ],
+      "video": "out/2026-12-17/2026-12-17-explainer-states-suit.mp4"
     }
   ]
 }
