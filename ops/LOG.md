@@ -35,6 +35,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   (not retried). Drive: connector available; 3 docs filed. I first created the Shakespeare doc with placeholder text by mistake, trashed
   it and re-filed it with the real content (file-reference upload). publish-videos.sh: usual 403 message, but remote videos/2026-12-17
   has all 3 MP4s + thumbnails.
+  Improve: PR #90 merged: states-v-labs.js, sworn-statements.js, photo-off.js, court-roll.js promoted to the library with neutral
+  param defaults; verified with default-param stills (34 frames). Nit: photo-off setting mode, person head overlaps dialog sidebar.
 - 2026-12-16 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Florida just subpoenaed Meta over its AI agent" (Reuters via The Daily Guardian Dec 14; Gizmodo Dec 15; NBC Montana
      Nov 24 for the Montana-led multistate probe; TechCrunch Sept 30 + The Next Web for the Inc. columnist's Mac Messages claim and Meta's
