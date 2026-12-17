@@ -852,6 +852,43 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   robot, `head` pill, `rows` [{head, sub, cue, icon doc|coin|no}] or ownCue / paidCue / denyCue)). First used
   2026-12-16 (AI-written job offers luring recruits abroad; companies banned the accounts)
 
+- `states-v-labs.js` (span 1-2 beats, several plaintiffs sue several companies at once: multi-state / multi-plaintiff
+  lawsuits, coordinated regulator actions; dusk skyline of up to 5 generic towers, names only as text pills; cold
+  open: case folders `plaintiffs` (alias `states`, max 4, small `head` caption) fall and slam onto the street, a cross
+  `stamp` SUED lands on stampCue and the windows flicker; beat 2: a cartoon lawyer walks in and points, `group` /
+  `court` sky pills (groupCue / courtCue), tower pills `labs` [{name, cue}] (max 5), then a `more` pill (moreCue);
+  empty pills are skipped; defaults Group A-D / Company A-E). First used 2026-12-17 (four US states sue AI labs)
+- `sworn-statements.js` (1 beat, unnamed former insiders give sworn statements, then their allegations: whistleblower
+  declarations, affidavits, testimony, signed letters; `count` (2-4) generic people walk in behind a long table,
+  `who` header pill (whoCue; a role, never names), signatures draw + seals + a `seal` stamp + "<count> `counter`" pill
+  (sealCue), then up to 2 `claims` [{text, cue}] slide in as cards with a `tag` ALLEGED chip). First used 2026-12-17
+- `photo-off.js` (one beat per mode, an app adds an off switch / opt-out for its generative AI: generic photo editor,
+  cartoon landscape photo with a dog, sparkle tool buttons, photographer + helper robot; no logos or copied UI;
+  defaults neutral (App A..F, AI Fill/Expand/Remove); modes hook (cursor flips the `toggleLabel` toggle OFF, `gen`
+  buttons grey out, `stamp` GEN AI OFF ~1.3 s) | setting (`prefsTitle` dialog with `tabs`, `date` / `apps` /
+  `platforms` pills on dateCue / appsCue, `setting` checkbox unticked on untickCue, tools grey + `offText` + robot
+  powers down on offCue) | split (photo; `gen` cards grey on fillCue / expandCue / removeCue; `keepHead` column with
+  `keep[0]` marching ants (selectCue), `keep[1]` mask (maskCue), `keepPill` (worksCue)) | usage (`shelf` of 5
+  unranked trophies, middle lights with `topName` (topCue); three users, one lights with `share` / `shareSub` /
+  optional `shareSub2` (thirdCue)) | news (letter "From: `paper`" / `to` (letterCue) + red `skip` line (skipCue), then
+  a `realLabel` photo gets a `tag` AI-GENERATED label (tagCue)) | caveat (`setting` card ticked + `defaultTag`
+  (defaultCue), cursor unticks it + `offText2` (offCue), staged-rollout calendar cards `cal1Label` + `janApps`
+  (janCue) and `cal2Label` + `springApps` (springCue))). First used 2026-12-17 (photo apps add a gen-AI off switch)
+- `court-roll.js` (one beat per mode, `search` as a 2-beat span; AI searches old handwritten records and finds a
+  famous name: archive digitisation, AI-assisted history finds; period actors are kit people with ruff collars, the
+  famous person is a generic figure with a quill, never a portrait; defaults neutral ("A. Famous Name", "Year X"...);
+  modes hook (court roll, robot magnifier lights a line, `name` writes in, `year` pill, `stamp` FOUND ~1.5 s) |
+  search (A: historian at a laptop, manuscript + scrambling `stripLabel` / `garbleText` strip, pills `who` / `place`
+  / `latin` / `hand` / `garbled` on their cues; B: robot + `model` / `tool` pills, cycling `spellings` + `hundreds`
+  (spellCue), counter `from` + `fromLabel` drains through a funnel to `to` + `toLabel` (fromCue / toCue)) | find
+  (document rises from a laptop with heart pulse (heartCue), `when` pill, header `caseHead` / `caseSub`; 2 plaintiffs
+  + 7 actors + `seven` pill (suedCue), `sum` tag (sumCue), actor `star` lights + `name` (nameCue)) | company
+  (playhouse stage, 7 actors, `who` (whoCue), ACTOR tags + `stamp` (actorsCue), actor `lead` steps forward with
+  `leadName` / `leadSub` (leadCue / leadSubCue), `company` banner (companyCue), timeline chip `before` -> `after`
+  (yearsCue)) | plague / closed (stage shut with `closed` sign + `plague` pill (plagueCue / shutCue); from splitCue
+  the robot + `notAlone` (aloneCue), historians + `team` (teamCue), `year2` document + `byHand` (yearCue), experts
+  tick (expertsCue, `experts`), `confirmed` stamp (matchCue))). First used 2026-12-17 (AI-found old debt lawsuit)
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
