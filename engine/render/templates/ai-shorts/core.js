@@ -140,7 +140,10 @@
   }
   const cleanTok = (w) => w.toLowerCase().replace(/[‘’]/g, "'").replace(/[^a-z0-9'%$]+/g, '');
   function captionText(w, upper) {
-    let s = w.replace(/[‘’]/g, "'").replace(/[“”"]/g, '').replace(/[,.;:]+$/, '').replace(/^[(\[]+|[)\]]+$/g, '');
+    let s = w.replace(/[‘’]/g, "'").replace(/[“”"]/g, '').replace(/[,.;:]+$/, '').replace(/^[(\[]+/, '');
+    // strip trailing ) ] only while unmatched, so "401(k)" keeps its ")" but "(word)" -> "word"
+    const opens = () => (s.match(/[(\[]/g) || []).length, closes = () => (s.match(/[)\]]/g) || []).length;
+    while (/[)\]]$/.test(s) && closes() > opens()) s = s.slice(0, -1);
     if (s.endsWith('...')) s = s.slice(0, -3);
     return upper ? s.toUpperCase() : s;
   }

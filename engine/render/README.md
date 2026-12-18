@@ -889,6 +889,41 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   the robot + `notAlone` (aloneCue), historians + `team` (teamCue), `year2` document + `byHand` (yearCue), experts
   tick (expertsCue, `experts`), `confirmed` stamp (matchCue))). First used 2026-12-17 (AI-found old debt lawsuit)
 
+- `kids-default-on.js` (one beat per mode, a regulator fines / settles with a company over an AI product switched on
+  for kids by default; generic kid + parent, tablet with the robot as a chatbot hologram, generic agency building,
+  names only as text pills; defaults neutral ("Company", "Regulator", "$1,000,000"); modes hook (giant cheque `from`
+  / `amount` / `memo` up at frame 0, `stamp` RECORD) | story (kid on the sofa, `date`, bot rises + `bot`, `age` tag,
+  `allege` header, wall `switchLabel` flips ON + `deflt`, unsigned `slip` + `noConsent` stamp) | check (tower
+  `company` + agency `agency`, agreement flies (`agreed`), cheque rises and counts up to `count`, `record` ribbon +
+  `recordTag`, `law` pill) | scale (balance scale, `left` [{label, value, v, cue}] <= 2 vs `right`, `combined`) |
+  switch (parent-controls card `panel`: `rowA` + `chips` crossed out, `rowB` toggle OFF powers the hologram down,
+  `who`) | caveat (`banner1` / `banner2`, `doc` with empty signature line + hourglass `pending`, optional verbatim
+  `quote` + `by`)). First used 2026-12-18 (record kids'-privacy settlement over a chatbot)
+- `pin-watch.js` (one beat per mode, an AI model reads private info from ordinary video: generic hand + phone with a
+  covered screen, the robot watches; never shows how; modes hook (clip + guess chips `codes`, `stamp` MATCH) | story
+  (spotlit robot + `name` / `date` / `watch`, then `tester` pill, big clip + 5 tiles + `clips`, `hidden` stamp) |
+  score (tiles per `results` ticked / crossed, `big` (default "<ticks> of <n>") + `sub`, up to 3 `rows` [{name,
+  value, of} | {name, refused}])); defaults "AI model", "Model B/C". First used 2026-12-18 (video model guessing PINs)
+- `shred-rebuild.js` (1 beat, a person shreds pages, one photo of the pile, the robot rebuilds them while a clock
+  runs, mock ID card with MOCK tag: AI reconstructs shredded / redacted documents; params `name`, `shredder`,
+  `photo`, `time`, `page`, `page2`, `card`, `cardNo`, `mock` + cues). First used 2026-12-18
+- `pen-read.js` (1 beat, the robot watches a hand writing with the paper out of frame and types what it read
+  (`readHead` / `read`), then a `never` pill + 3 `tiles` (hand / pen / pieces, `tileCues`): AI infers hidden info from
+  indirect clues). First used 2026-12-18
+- `small-sample.js` (1 beat, caveat for viral demos: reviewer with a magnifier over `count` (<= 6) clip tiles + `only`
+  bracket pill, `method` sheet -> "?" + `notPub`, `company` statement card + hourglass + `notConf`, reviewer shrugs).
+  First used 2026-12-18
+- `guardrail-suit.js` (one beat per mode, a family sues an AI company alleging its chatbot harmed a user; sensitive by
+  design: no person in the guardrail beat, blank chat bubbles, no method text ever; defaults neutral ("The chatbot",
+  "The AI company", "An adult user"); modes hook (replies bounce off a `sign` guardrail, a segment swings open and one
+  slips through) | filed (house -> `doc` folder -> courthouse, FILED stamp, `date` / `kind` / `court`, `namesHead`
+  card of `defs` [{text, cue}] <= 4, robot rolls in) | habit (alias bets; stand-in on the sofa, `who` / `hist`,
+  slips pile up, calendar flips + `dailyText`, `allegeHead` / `allege` card) | debt (`jar1` / `jar2` drain, red
+  `debt` stack, `when` pill, optional verbatim `word` + `wordBy`) | guardrail (`refused` stamp on `chat1`, `chat2`
+  lane with no rail lets replies through, `allege` card, room dims, quiet `date`) | ask (`askHead` + `ask1` /
+  `ask2`, `company` tower + no-reply bubble `noReply`, `noneHead` / `none` banner, help card `helpHead` / `help` /
+  `helpSub` (US 988 default) stays)). First used 2026-12-18 (chatbot wrongful-death lawsuit)
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
