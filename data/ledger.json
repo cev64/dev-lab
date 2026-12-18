@@ -3568,6 +3568,58 @@
         "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
       ],
       "video": "out/2026-12-17/2026-12-17-explainer-states-suit.mp4"
+    },
+    {
+      "id": "2026-12-18-explainer-google-kids-fine",
+      "date": "2026-12-18",
+      "hook": "Google's paying a billion dollars over kids using Gemini",
+      "topic": "KIDS & AI",
+      "title": "Google agrees to pay $1 billion to settle FTC claims over Gemini and kids under 13",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+        "https://abc7news.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+        "https://www.thewrap.com/industry-news/public-policy-legal/google-to-pay-1-billion-ftc-settlement-schools-students-opt-out-ai-search/",
+        "https://www.govtech.com/education/k-12/google-to-pay-record-1b-settlement-over-ai-in-schools",
+        "https://ppc.land/googles-1bn-ftc-deal-gives-schools-search-without-ai-answers/",
+        "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      ],
+      "video": "out/2026-12-18/2026-12-18-explainer-google-kids-fine.mp4"
+    },
+    {
+      "id": "2026-12-18-explainer-astra-pins",
+      "date": "2026-12-18",
+      "hook": "OpenAI's new AI guessed hidden phone PINs from video",
+      "topic": "PRIVACY",
+      "title": "OpenAI's GPT-6.3 Astra guessed hidden phone PINs from video in a viral test",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+        "https://www.ibtimes.co.uk/gpt-6-3-astra-phone-pins-handwriting-privacy-1839211",
+        "https://www.ithinkdiff.com/gpt-6-3-astra-passcode-test-hidden-screen-video/",
+        "https://www.gadgetreview.com/x-user-claims-gpt-6-3-astra-reconstructed-four-cross-cut-shredded-documents-from-one-overhead-photo-in-20-minutes",
+        "https://www.techeblog.com/openai-gpt-6-3-astra-reconstruct-shredded-documents/"
+      ],
+      "video": "out/2026-12-18/2026-12-18-explainer-astra-pins.mp4"
+    },
+    {
+      "id": "2026-12-18-explainer-grok-betting-suit",
+      "date": "2026-12-18",
+      "hook": "A family says Grok's guardrails failed their son",
+      "topic": "LAWSUIT",
+      "title": "Family sues xAI, says Grok fed a betting habit and failed at guardrails",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+        "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+        "https://www.socialsamosa.com/news-2/xai-faces-wrongful-death-lawsuit-grok-gave-user-suicide-instructions-12920801"
+      ],
+      "video": "out/2026-12-18/2026-12-18-explainer-grok-betting-suit.mp4"
     }
   ]
 }

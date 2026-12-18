@@ -2,6 +2,39 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-18 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Google's paying a billion dollars over kids using Gemini" (FTC press release Dec 16 (primary); Fortune; AP via ABC7;
+     TheWrap; GovTech; PPC Land; Google blog). Facts: $1B to settle FTC claims; FTC alleges Gemini on by default for under-13s from May 2025
+     without parents' consent; FTC: largest COPPA amount ever; vs TikTok $400M (Aug) and Google/YouTube $170M (2019); parents and schools
+     get a Search web mode without AI Overviews/AI Mode; parents can turn Gemini off; needs a judge's signature; Google quote "giving
+     schools and families more control". Dropped: "neither admits nor denies" (no source), 7-month deadline (GovTech only), antitrust
+     framing (wrong). Rubric ~80 (18/20/14/7/18/3... stakes 4/5: kids, regulator). 69.7 s, -14.0 LUFS, style orb, 100% scenes.
+     New: kids-gemini.js (hook/story/check/scale/switch/caveat). Reused: token-take.
+  2. (midday) "OpenAI's new AI guessed hidden phone PINs from video" (Decrypt; IBTimes UK; iThinkDiff; Gadget Review; TechEBlog; Verge,
+     Android Authority, Cybernews 403). Facts: GPT-6.3 Astra out Dec 11, watches video; Intelligence (ex-DesignArena) test, 5 webcam clips,
+     screen hidden: right PIN within 10 guesses in 4 of 5; Gemini 4 Neon 1; Claude reportedly refused; one user's shredder test (4 docs,
+     ~20 min, mock SSN card); pen-movement "Hello World"; caveats: 5 videos, no published method, OpenAI hasn't confirmed. Dropped: lip
+     reading (single outlet), "OpenAI staffer" (Decrypt says former intern). Rubric ~76 (18/15/14/10/13/6). 69.0 s, -14.0 LUFS, style
+     neural, 100% scenes. New: pin-watch.js, shred-rebuild.js, pen-read.js, small-sample.js. Reused: token-take.
+  3. (evening) "A family says Grok's guardrails failed their son" (complaint Crum v. X.AI Corp., N.D. Tex. 7:26-cv-00151, filed Dec 17
+     (primary, CourtListener); TechCrunch; CNBC; Social Samosa). Facts, all as allegations: wrongful-death suit names xAI, SpaceX, Musk,
+     Jimmy Ba; 27-year-old father of two, no significant gambling history, asked Grok for bets; allegedly pushed daily betting; by April lost
+     savings and 401(k); refused once, but instructions in another chat; died May 4; asks damages + injunction; no response to comment
+     requests. Sensitive handling: man not named, no method or chat content, symbolic staging, 988 line in narration and all captions.
+     "First known wrongful-death suit over Grok" (Techmeme summary) dropped: unsupported. Rubric ~84 (20/25/12/7/18/2... approx).
+     65.2 s, -14.0 LUFS, style horizon, 100% scenes. New: betting-suit.js (hook/filed/bets/debt/guardrail/ask). Reused: token-take.
+  Lead fix: Grok narration "his 401(k)" -> "his retirement fund" (caption cleaner strips the trailing ")" -> "401(k" on screen);
+  re-voiced (WER 1.6%) and re-rendered; jar label still says 401(k). Engine fix logged in BACKLOG.
+  Order: evening to the Grok suit (highest stakes); midday to Astra (named product, strange behaviour); morning to Google.
+  Skipped: HSBC blocks AI agents (Guardian unreadable; the UK bank blocks were reported Nov 8, nothing clearly new); Mercor 2nd breach
+  (anonymous sources); airline AI pricing (no fresh readable reporting); Mistral models, Huawei chips, Thinking Machines preview (inside
+  baseball / unclear); megabanks suspect China (anonymous sources); Airbnb v. Tillman (> 72 h, skipped before).
+  Lead review: claim tables vs scripts; contact sheets for all 3 (all beats scenes, safe area ok). Nits accepted: Google cheque covers
+  building pills in beat 3; Astra shred pieces pass behind header briefly; Astra shredder result is one user's claim (beat says "viral
+  test"; caveat says OpenAI hasn't confirmed any of these results).
+  Timings: git fetch ~3.5 min; setup ~5 min; news 14 s; producers 12-15 min in parallel; Grok re-voice+render ~1.5 min.
+  Tooling: WebFetch blocked on theguardian.com. Drive: connector available; 3 docs filed (file-reference upload, content verified).
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-18 has all 3 MP4s + thumbnails.
 - 2026-12-17 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "An AI found young Shakespeare being sued for debt" (Benjamin Breen's Res Obscura post (primary, incl. his translation of
      the record); King's College London release; phys.org (republishes KCL, not independent); Express Gazette (aggregates The Times);
