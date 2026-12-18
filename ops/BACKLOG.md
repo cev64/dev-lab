@@ -4,7 +4,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
-- [ ] (2026-12-18) Caption cleaner (engine/render/templates/ai-shorts/core.js ~line 143) strips a trailing ")" from tokens like "401(k)" -> "401(k"; keep ")" when the token contains "(". Promote kids-gemini.js, pin-watch.js, shred-rebuild.js, betting-suit.js (neutral defaults) — work/ is not committed, do it soon.
+- [x] (done 2026-12-18, PR #91) (2026-12-18) Caption cleaner (engine/render/templates/ai-shorts/core.js ~line 143) strips a trailing ")" from tokens like "401(k)" -> "401(k"; keep ")" when the token contains "(". Promote kids-gemini.js, pin-watch.js, shred-rebuild.js, betting-suit.js (neutral defaults) — work/ is not committed, do it soon.
 - [x] (done 2026-12-17, PR #90) (2026-12-17) Promote states-v-labs.js, sworn-statements.js, photo-off.js, court-roll.js.
 - [ ] (2026-12-17) photo-off.js setting mode: the person's head overlaps the dialog sidebar; move the figure right or down.
 - [x] (done 2026-12-16, PR #89: job-lure.js promoted) (2026-12-16) Promote tonight's job-lure.js (fake-job / recruitment-scam /
