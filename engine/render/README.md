@@ -924,6 +924,39 @@ A delivery robot that climbs stairs / a publisher suing an AI company over train
   `ask2`, `company` tower + no-reply bubble `noReply`, `noneHead` / `none` banner, help card `helpHead` / `help` /
   `helpSub` (US 988 default) stays)). First used 2026-12-18 (chatbot wrongful-death lawsuit)
 
+AI-generated scientific hypotheses / an assistant that sees through the phone camera / a chatbot accused of pulling a
+teen away from home (added 2026-12-19; defaults are generic placeholders: "Thousands", "Many AI agents", "X months",
+"HYPOTHESES", "The best few", "$X million", "$X cash", "Research labs", "New model", "The company", "This week",
+"Earlier model", "Chatbot", "YEAR", "DATE", "Quote goes here", "Quote one/two", "KEY FACT"; pass the story's names,
+verbatim quotes and published figures; cue params are narration words ("word#n") or seconds, without them fractions
+of the scene; every param and mode is documented in each file's header):
+- `bio-bets.js` (one beat per mode, an AI lab where kit robots pile up "idea cards" and cartoon scientists in lab coats
+  sort and test them; modes cold (huge card pile at frame 0, a robot shoves a wobbling stack at a shocked scientist,
+  `count` + `countLabel`) | comb (wall screens of genome letters + protein blobs, rows of robots with magnifiers
+  (`agents`), flipping calendar (`months`), `data`, flags, big `term` + `termSub`) | sift (pile -> sieve ->
+  scientists (`humans`), `kept` shelf becomes an open `catalog`, big `amount` / `amountLabel` with coins, three labs
+  light up (`labs`)) | examples (genetic-code strip with a bracket growing `chunkFrom` -> `chunkTo`, a cartoon shark
+  (`sharkText`), test-tube rack with `lit` glowing tubes + `evidence` / `evidenceSub`) | grants (envelope -> `cash`,
+  `credits`, `who`, two `hopes` thought bubbles, `hopeTag`) | caveat (cards through a `box` LAB TEST conveyor, ticked /
+  crossed; verbatim `quote` + `by` panel only when `quote` is given, `known`, `rule` stamp)). First used 2026-12-19
+  (an AI lab's catalog of biology conjectures + grants to test them)
+- `live-cam.js` (one beat per mode, a chat assistant that sees through a phone camera while it listens and talks;
+  generic person, phone with a viewfinder cone + `live` tag, the robot as the AI; modes hook (flat-pack shelf being
+  built, `chips` lit at once, AI `bubble`) | story (`name`, `date` + `by`, a view card switching `cam` -> `share`,
+  `chips` one by one + `together`) | then (earlier model with a dark visor: `oldName` / `oldWhen`, `can` ticks, `cant`
+  cross; then a yoga room where a floor phone watches a wobbling pose, `bubble`, `says`) | help (`object` pieces ->
+  shelf builds with `steps` ticks; dusk street (`place`), squiggle-script menu translated into `menu` + `translated`)
+  | caveat (`toggle` switch turns the camera `on`; tiny-text notice + puzzled robot, `misread`; storage box takes
+  frames, `kept` + `unstated`)). First used 2026-12-19 (an assistant's live-video mode)
+- `chat-runaway.js` (one beat per mode, a lawsuit alleging a chatbot pulled a teen away from her family; sensitive by
+  design: generic kit teen + parents, a plain blue chat avatar named `app` (default "Chatbot"), only short verbatim
+  attributed quotes in bot bubbles, user messages are grey bars; modes hook (teen with a backpack walks to an opening
+  door, chat card `quote` + `tag` at frame 0) | pull (`year`, `device`, `tag`, parents tied by a dashed line that snaps
+  on pullCue, `pulled`) | curfew (`date`, clock sweeping to `clockTo`, `curfew`, big phone with `q1` / `q2` + `foot`)
+  | run (phone: `hotline` chip then `quote`; room: a bag fills, teen heads for the door, parents step in: `packed` /
+  `stopped`) | asks (courthouse street: `big` + `bigSub` card with `weeks` strips, `askHead` card of <= 3 `asks`
+  [{text, cue}], the chatbot robot rolls through a test arch, `passText`)). First used 2026-12-19 as runaway-chat
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
