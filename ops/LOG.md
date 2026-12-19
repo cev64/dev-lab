@@ -34,6 +34,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Timings: git fetch ~2 min; setup ~5 min (HF 429 retry); news 8 s; producers 9-13 min in parallel; delivery ~5 min.
   Drive: connector available; folder read (no repeats); 3 docs filed (file-reference upload, content verified; emoji show as names).
   publish-videos.sh: usual 403 message, but remote videos/2026-12-19 has all 3 MP4s + thumbnails + covers.
+  Improve: PR #92 merged: bio-bets.js, live-cam.js, chat-runaway.js promoted with neutral defaults (no product names or quotes;
+  narration-tied cues made optional params); verified with default-param stills for all 16 modes.
 - 2026-12-18 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Google's paying a billion dollars over kids using Gemini" (FTC press release Dec 16 (primary); Fortune; AP via ABC7;
      TheWrap; GovTech; PPC Land; Google blog). Facts: $1B to settle FTC claims; FTC alleges Gemini on by default for under-13s from May 2025
