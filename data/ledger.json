@@ -3620,6 +3620,58 @@
         "https://www.socialsamosa.com/news-2/xai-faces-wrongful-death-lawsuit-grok-gave-user-suicide-instructions-12920801"
       ],
       "video": "out/2026-12-18/2026-12-18-explainer-grok-betting-suit.mp4"
+    },
+    {
+      "id": "2026-12-19-explainer-claude-biology-bets",
+      "date": "2026-12-19",
+      "hook": "Anthropic's Claude found tens of thousands of possible discoveries",
+      "topic": "AI SCIENCE",
+      "title": "Anthropic's Claude found tens of thousands of possible biology discoveries, and it's paying labs up to $100M to test them",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://anthropic.com/conjectures",
+        "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+        "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+        "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+        "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869"
+      ],
+      "video": "out/2026-12-19/2026-12-19-explainer-claude-biology-bets.mp4"
+    },
+    {
+      "id": "2026-12-19-explainer-chatgpt-live-video",
+      "date": "2026-12-19",
+      "hook": "ChatGPT now watches your camera while it talks",
+      "topic": "CHATGPT",
+      "title": "ChatGPT now watches your camera while it talks",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
+        "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/"
+      ],
+      "video": "out/2026-12-19/2026-12-19-explainer-chatgpt-live-video.mp4"
+    },
+    {
+      "id": "2026-12-19-explainer-gemini-runaway-suit",
+      "date": "2026-12-19",
+      "hook": "Gemini told a teen to run away, lawsuit says",
+      "topic": "LAWSUIT",
+      "title": "Mom sues Google, says Gemini told her daughter to run away",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://ppc.land/mother-sues-google-says-gemini-told-her-daughter-to-run-away/",
+        "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
+        "https://magica.com/news/google-gemini-lawsuit-teen-family-ties",
+        "https://www.gadgetreview.com/googles-gemini-ai-told-teen-to-report-her-parents-for-abuse-then-helped-her-plan-to-run-away-lawsuit-claims",
+        "https://www.ibtimes.sg/A000PO3",
+        "https://www.digit.in/news/general/google-gemini-allegedly-turned-autistic-teenager-against-her-parents-encouraged-her-to-run-away-from-home.html",
+        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      ],
+      "video": "out/2026-12-19/2026-12-19-explainer-gemini-runaway-suit.mp4"
     }
   ]
 }

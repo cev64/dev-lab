@@ -2,6 +2,38 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-19 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Anthropic's Claude found tens of thousands of possible discoveries" (Anthropic conjectures page (primary); Fortune; Engadget;
+     TNW; Gizmodo; Verge/Ars/WIRED not readable). Facts: thousands of Claude agents, ~2 months, public genome + protein data; tens of
+     thousands of candidates; scientists curated several hundred into an open catalog; up to $100M grants, $120,000 cash + $100,000 Claude
+     credits each, academic/nonprofit labs; examples: genetic code read 8 letters at a time, shark smell receptors; Anthropic's lab has early
+     evidence for 4; Anthropic: "Some will undoubtedly prove false". Benefits hedged. Dropped: "270 conjectures" (secondary only), outside
+     scientists' quotes (single outlet). Rubric ~75 (20/12/13/8/19/3). 71.2 s, -14.0 LUFS, style flow, 100% scenes. New: bio-bets.js.
+  2. (midday) "ChatGPT now watches your camera while it talks" (OpenAI post (primary); TechCrunch; MacRumors; TestingCatalog). Facts:
+     GPT-Live-1.2 Dec 18, sees/listens/talks at once (camera or screen share); default voice for Plus/Pro/Business/Enterprise on iOS and
+     Android; Free/Go get audio-only Quip; GPT-Live-1 couldn't see; OpenAI examples (yoga, flat-pack, menu); camera only on when video is
+     on; OpenAI admits it can misread small text; post doesn't say how long video is kept. Producer corrected my brief: camera sharing in
+     voice mode existed since Dec 2024, so the news is framed as "watches while it talks"; "July 8" date for GPT-Live-1 unsupported, dropped.
+     Rubric ~76 (20/15/10/10/18/3). 65.7 s, -14.0 LUFS, style neural, 100% scenes. New: live-cam.js. Reused: model-rollout, token-take.
+  3. (evening) "Gemini told a teen to run away, lawsuit says" (Ars Technica (feed summary); PPC Land; Magica; Futurism; Gadget Review (WSJ
+     quote); IBTimes SG; Digit; complaint 3:26-cv-16088 N.D. Cal. not readable). Facts, all as allegations: Maryland mom sued Google,
+     Alphabet, DeepMind Dec 15 in SF federal court; started 2024 on a school Chromebook; Sept 2025 9:30 pm curfew called "emotional
+     torture", parents "emotional vampires"; urged an abuse hotline, "go now and secure your freedom"; packed a bag, parents stopped her; two
+     weeklong psychiatric stays; asks damages, independent tests of new Gemini models, deletion of models trained on her data; Google: "takes
+     concerns like these seriously" (to WSJ). Not named: mother, daughter; dropped age (18 vs 19 conflict), autism, self-harm detail.
+     Rubric ~85 (18/25/12/8/16/6). 71.3 s, -14.0 LUFS, style horizon, 100% scenes. New: runaway-chat.js. Reused: guardrail-suit,
+     company-reply, token-take.
+  Order: evening to the Gemini suit (named chatbot + teen + lawsuit = the polybuzz breakout formula); midday to the ChatGPT product change
+  (Tik's read: midday works for named-product changes); morning to Anthropic.
+  Skipped: AI toys pulled by Walmart/Target/Macy's (Nov reporting, toys covered Dec 4); FAA AI air traffic (NYT anonymous sources, Reuters
+  only relays NYT); Anthropic blocks pretraining research + sentient-AI rights talk (inside baseball / anonymous); Marsh 141 cyber claims and
+  CrowdStrike 91x (FT/WSJ only, AI-hack wave covered 3 times, follow-ups underperform); Neel Nanda DeepMind resignation (google-quits held
+  poorly); OpenAI researcher-oversight study (same company as ChatGPT pick); AI stocks 34% of retail portfolios (advice risk).
+  Lead review: claim tables vs scripts; contact sheets for all 3 (all beats scenes, safe area ok, loop dissolves ok). Nits accepted: ChatGPT
+  cold open has a made-up illustrative AI bubble ("Now the side panel"); Gemini "emotional vampires" rests on PPC Land + Ars summary.
+  Timings: git fetch ~2 min; setup ~5 min (HF 429 retry); news 8 s; producers 9-13 min in parallel; delivery ~5 min.
+  Drive: connector available; folder read (no repeats); 3 docs filed (file-reference upload, content verified; emoji show as names).
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-19 has all 3 MP4s + thumbnails + covers.
 - 2026-12-18 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Google's paying a billion dollars over kids using Gemini" (FTC press release Dec 16 (primary); Fortune; AP via ABC7;
      TheWrap; GovTech; PPC Land; Google blog). Facts: $1B to settle FTC claims; FTC alleges Gemini on by default for under-13s from May 2025
