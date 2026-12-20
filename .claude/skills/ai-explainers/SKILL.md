@@ -46,6 +46,7 @@ tellable as stock/medical/legal advice; already covered (`news` prints ALREADY C
 compare with the doc titles in Charlie's Drive folder DailyToken, config/drive.json), unless there is a genuinely new
 development, told as a follow-up (`"followUp": true` in the script; the hook says what is new);
 needs a real person's voice or likeness. Ship score >= 70, else skip tonight and log why.
+Guidance (2026-12-20 review, not a weight): when a story turns on a named app or product (a companion/chatbot app above all), put the name people would search for in the first line of the caption and in the YouTube title. The spoken hook stays a concrete act and doesn't need the name. All 3 app breakouts did this (polybuzz-suit, talkie-pulled, chat-auction); brand-first spoken hooks showed no lift (n=43 vs 65).
 
 Prefer stories a non-technical person would retell at dinner: money, jobs, kids, privacy, safety, a strange new
 behaviour, a big number. Avoid inside-baseball benchmark news unless the number is spectacular.
