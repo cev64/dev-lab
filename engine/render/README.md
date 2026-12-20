@@ -957,6 +957,43 @@ of the scene; every param and mode is documented in each file's header):
   `stopped`) | asks (courthouse street: `big` + `bigSub` card with `weeks` strips, `askHead` card of <= 3 `asks`
   [{text, cue}], the chatbot robot rolls through a test arch, `passText`)). First used 2026-12-19 as runaway-chat
 
+AI in an air-traffic control room / a whistleblower letter to lawmakers / an AI-off switch for search / company pay
+averages from filed accounts (added 2026-12-20; defaults are generic placeholders: "AI SUGGESTIONS", "Built by a
+contractor", "From an insider", "Letter to lawmakers", "Search A/B", "Company", "Regulator", "$X MILLION", "$X",
+"$X million", "Company A/B"; pass the story's names, verbatim quotes and published figures; cue params are narration
+words ("word#n") or seconds, without them fractions of the scene; every param and mode is in each file's header).
+All seven take `fit` (default 0.86): a uniform scale of everything after the background around (487, 1030) so action
+and text stay inside x 60-915 under the template zoom; `fit: 1` reproduces the first-night layout (which ran past the
+stage edges):
+- `atc-room.js` (one beat per mode, a night control room: wall display of abstract airspace with a storm cell and
+  plane glyphs, a cartoon controller in a headset, an "AI suggestions" monitor with ACCEPT / REJECT; modes hook
+  (dashed suggested routes draw at frame 0, "?" bubbles) | push (REJECT on noCue, a manager walks in and points on
+  pushCue, the route through the storm flashes on weatherCue) | risk (separation rings, corrected cards pile up,
+  two planes converge with a warning)). Labels: `tool`, `hookLabel`, `noLabel`, `pushLabel`, `weatherLabel`,
+  `apartLabel`, `extraLabel`, `riskLabel` (prefix "He says:" for one person's claims)
+- `route-map.js` (one beat, a made-up landmass map: an AI robot beams curved routes around storms (suggestCue),
+  `maker` pill, a contract card counting up `prefix` `amount` `suffix` + `contract`, `nation` arcs spread (nationCue))
+- `letter-capitol.js` (one beat, a worker at a lamp-lit desk sends a sealed envelope into a generic domed legislature
+  whose windows light; one top pill at a time: `date` -> `sent` -> `author` -> `rollout` -> `tool`, a `who` tag over
+  the worker, then a verbatim `quote` card with `quoteBy` (only when `quote` is given))
+- `ai-off-search.js` (one beat per mode, a generic browser + results page with a purple "AI summary" box and a
+  puzzle-piece extension; modes hook (the box is swept off at frame 0, `tag`) | story (`group`, `ext` flies into the
+  toolbar, `price`, `engines` tabs check, links light) | deal (`company` tower pays `amount` to `agency`, `charge`,
+  then a `place` building with a settings card `card` / `row` toggling OFF) | tangle (SEARCH chained to AI, `quote`,
+  a `place` gets a switch, `only`, `others` bubble) | demand (placard `placard`, people walk in, `asks` chips,
+  `nowText` stamp) | browsers (6 mini `browsers` with checks, 2 `phones`, `data` shield) | caveat (plaster
+  `work` + `workSub`, small AI chips + `other`)). `agencyCue` (alias `ftcCue`)
+- `pay-slip.js` (one beat per mode, company pay averages; modes hook (a PAYROLL printer spits a payslip, the TOTAL
+  `amount` slams in, coworkers recoil, `chip`) | filing (a folder flies into a `cabinet`, `date`, a panel counts up
+  `cost`, a grid of `people` icons fills, `each` result) | caveat (six staff with "?" bubbles under a dashed `avg`
+  line, a `book`, `pill1` / `pill2`))
+- `shares-cash.js` (one beat, "mostly shares, not cash": a tower of share certificates grows past a dashed `was`
+  line with `shares` + `sharesLabel` + `third`; a worker by a small cash pile, panel `cashLabel` `cashFrom` -> `cashTo`;
+  a `stamp` ("NOT A SALARY") slams in first; the two sides are deliberately not on one scale)
+- `pay-towers.js` (one beat per mode; modes compare (two towers `a` / `b` with roof pay meters on one shared scale
+  parsed from the text: A climbs `aFrom` -> `aTo` with a `double` pill, B shoots to `bTo`; `note`) | office (alias
+  london: a new tower behind a hoarding `office` / `room`, a crane, researchers walk in, `banner`, `research` pill))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
