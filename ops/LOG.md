@@ -35,6 +35,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh: usual 403 message, but remote videos/2026-12-20 has all 3 MP4s + thumbnails + covers.
   Problems: producer found `*right now*` (stress over two words) leaks "*" into captions; voice.py only strips single-word stress (backlogged).
   Timings: git fetch ~2 min; setup ~3 min; news 3 s; picks ~8 min; producers 11-16 min in parallel; review + delivery ~10 min.
+  Improve: PR #94 merged: 7 scenes promoted (atc-room, route-map, letter-capitol, ai-off-search, pay-slip, shares-cash, pay-towers) with
+  neutral defaults and a `fit` param (default 0.86); 17 modes verified with 54 default-param stills; story clips with fit 1 match byte for byte.
+  The engineer found tonight's layouts reach past x 60-915 under the template zoom (art edges, captions and cards inside); not re-rendered.
 - 2026-12-19 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Anthropic's Claude found tens of thousands of possible discoveries" (Anthropic conjectures page (primary); Fortune; Engadget;
      TNW; Gizmodo; Verge/Ars/WIRED not readable). Facts: thousands of Claude agents, ~2 months, public genome + protein data; tens of
