@@ -3672,6 +3672,59 @@
         "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
       ],
       "video": "out/2026-12-19/2026-12-19-explainer-gemini-runaway-suit.mp4"
+    },
+    {
+      "id": "2026-12-20-explainer-ai-pay-london",
+      "date": "2026-12-20",
+      "hook": "Anthropic's London staff averaged 1.2 million each",
+      "topic": "AI PAY",
+      "title": "Anthropic's London staff averaged £1.2m each in 2025 (mostly shares)",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+        "https://stockanalysis.com/news/anthropic-uk-staff-pay-2025-accounts/",
+        "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025",
+        "https://find-and-update.company-information.service.gov.uk/company/14604577/filing-history",
+        "https://www.cityam.com/?p=2368703",
+        "https://thenextweb.com/news/openai-london-staff-pay-2-3m-accounts",
+        "https://www.costar.com/article/134317342/british-land-and-rlam-sign-ai-pioneer-anthropic-for-158-000-square-foot-london-hq",
+        "https://www.drweb.de/anthropic-uk-personalkosten-pro-kopf/"
+      ],
+      "video": "out/2026-12-20/2026-12-20-explainer-ai-pay-london.mp4"
+    },
+    {
+      "id": "2026-12-20-explainer-ai-off-search",
+      "date": "2026-12-20",
+      "hook": "A free add-on hides Google's AI answers",
+      "topic": "SEARCH",
+      "title": "A free add-on hides Google's AI answers",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+        "https://www.eff.org/pages/just-links",
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://cyberinsider.com/eff-just-the-links-disable-google-bing-ai-summaries/",
+        "https://www.fosslinux.com/165534/eff-just-the-links-blocks-ai-overviews.htm",
+        "https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/"
+      ],
+      "video": "out/2026-12-20/2026-12-20-explainer-ai-off-search.mp4"
+    },
+    {
+      "id": "2026-12-20-explainer-faa-ai-tower",
+      "date": "2026-12-20",
+      "hook": "An AI is suggesting the routes your plane flies",
+      "topic": "AIR TRAFFIC",
+      "title": "FAA whistleblower: AI air-traffic tool SMART rolled out too fast",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.kuow.org/npr-news/2026-12-18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk",
+        "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
+        "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      ],
+      "video": "out/2026-12-20/2026-12-20-explainer-faa-ai-tower.mp4"
     }
   ]
 }

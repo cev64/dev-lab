@@ -2,6 +2,39 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-20 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Anthropic's London staff averaged 1.2 million each" (Guardian (not readable, cited via TNW); The Next Web; StockAnalysis;
+     Companies House filing history (accounts filed 17 Dec 2026); City AM (2024 accounts); Dr. Web; CoStar). Facts: £120.8m staff costs,
+     average 103 staff, ~£1.2m a head (counting shares); share awards £82.5m vs < £10m, about two-thirds; cash pay per head ~£288k -> ~£303k;
+     2024 average ~£560k; OpenAI's ~110 London staff ~£2.3m; most new staff in research; London office with room for up to 800. Dropped:
+     IPO/valuation/"4,000 millionaires", revenue multiple, job-ad salaries, OpenAI cash average (sources disagree). Lead added second sources
+     for the 800-seat office (CoStar) and research growth (Dr. Web). Rubric ~76 (18/15/14/7/17/5). 69.1 s, -14.0 LUFS, style flow, 100% scenes.
+     New: pay-slip.js, shares-cash.js, pay-towers.js.
+  2. (midday) "A free add-on hides Google's AI answers" (EFF post + Just the Links page (primary); TechCrunch; CyberInsider; FOSS Linux; The 74).
+     Facts: EFF's free extension hides AI summaries on Google and Bing; browsers listed; EFF says no data collected; context: Google's $1B FTC
+     settlement lets schools pick Search without AI answers; Google had said AI and Search were "deeply integrated"; EFF wants the choice for
+     everyone; caveats: workaround not built for opting out, other AI can still appear. Dropped: "stopgap" (TechCrunch only), release date
+     (sources conflict), "open source". FTC release left out of sources (already cited by the 12-18 story; not a follow-up). Rubric ~75
+     (19/15/9/8/18/6). 69.1 s, -14.0 LUFS, style neural, 100% scenes. New: ai-off-search.js (7 modes).
+  3. (evening) "An AI is suggesting the routes your plane flies" (NPR via KUOW; FedScoop; TechCrunch). Facts: whistleblower letter to Congress
+     public Dec 18; FAA traffic specialist says hasty SMART rollout leaves controllers "confused and frustrated"; Air Space Intelligence, $875M
+     12-year contract; nationwide in November; controllers can reject routes but he says they were pushed to accept; he warns of significantly
+     higher midair risk; maker: SMART doesn't separate aircraft; Transportation Secretary: not too fast; a second controller told NPR it may be
+     overstated (NPR only, attributed). All his points worded as his allegations; whistleblower and Secretary not named or drawn. Rubric ~84
+     (19/20/10/10/17/8). 72.2 s, -14.0 LUFS, style horizon, 100% scenes. New: atc-room.js, route-map.js, letter-capitol.js. Reused:
+     company-reply, token-take.
+  Order: evening to the FAA story (everyone who flies, a dramatic safety stake); midday to the Google search change (named product); morning to pay.
+  Skipped: Anthropic blocks pretraining research (inside baseball, covered by the skip yesterday); Amazon AI delivery glasses (WSJ paywalled,
+  rest re-reports a September announcement; ~69); SF hunger strike ends (protest, stakes <= 3); family safe word vs AI voice scams (service
+  piece, no news event); Korean teen-chatbot bill (bill in committee); funding rounds (Terray, Enmacc, Sterling), Noetra models, Mistral models.
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3 (all beats scenes, safe area ok); ffprobe 1080x1920 30 fps.
+  Nits accepted: pay hook ~3.9 s; pay thumbnail shows "1.2 million" without £; EFF beat 6->7 crossfade briefly busy.
+  Sunday review: Skeptic (opus) on Dec 7-14 rows: weights unchanged; the 12-13 pre-registered test couldn't run (9 mature rows, needs 15);
+  added one guidance line (searchable app/product name in caption line 1 and title). PR #93, merged.
+  Drive: connector available; folder read (no repeats); 3 docs filed (file-reference upload, content verified).
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-20 has all 3 MP4s + thumbnails + covers.
+  Problems: producer found `*right now*` (stress over two words) leaks "*" into captions; voice.py only strips single-word stress (backlogged).
+  Timings: git fetch ~2 min; setup ~3 min; news 3 s; picks ~8 min; producers 11-16 min in parallel; review + delivery ~10 min.
 - 2026-12-19 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Anthropic's Claude found tens of thousands of possible discoveries" (Anthropic conjectures page (primary); Fortune; Engadget;
      TNW; Gizmodo; Verge/Ars/WIRED not readable). Facts: thousands of Claude agents, ~2 months, public genome + protein data; tens of
