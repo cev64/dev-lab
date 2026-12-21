@@ -3725,6 +3725,59 @@
         "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
       ],
       "video": "out/2026-12-20/2026-12-20-explainer-faa-ai-tower.mp4"
+    },
+    {
+      "id": "2026-12-21-explainer-gas-for-ai",
+      "date": "2026-12-21",
+      "hook": "AI data centers want their own gas plants",
+      "topic": "AI POWER",
+      "title": "AI data centers want their own gas plants",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://environmentalintegrity.org/wp-content/uploads/2026/12/EIP_Data_Center_Power_Plants_Update-12.16.26.pdf",
+        "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
+        "https://www.commondreams.org/news/natural-gas-data-centers",
+        "https://interestingengineering.com/energy/us-ai-gas-plants-data-centers-do-you-like-this",
+        "https://www.sciencetimes.com/articles/63072/20261217/new-gas-power-plants-us-ai-data-centers-could-match-germanys-annual-emissions.htm"
+      ],
+      "video": "out/2026-12-21/2026-12-21-explainer-gas-for-ai.mp4"
+    },
+    {
+      "id": "2026-12-21-explainer-muse-ads",
+      "date": "2026-12-21",
+      "hook": "What you tell Meta's AI could become your ads",
+      "topic": "PRIVACY",
+      "title": "Meta's Muse AI will share a summary of your chats with Instagram and Facebook",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://muse.ai/blog/muse-interests-connector",
+        "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+        "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/",
+        "https://www.androidheadlines.com/2026/12/meta-muse-interests-facebook-instagram-ads.html",
+        "https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/"
+      ],
+      "video": "out/2026-12-21/2026-12-21-explainer-muse-ads.mp4"
+    },
+    {
+      "id": "2026-12-21-explainer-eim1-daughter",
+      "date": "2026-12-21",
+      "hook": "OpenAI's agents built a tiny AI \"daughter\"",
+      "topic": "AI SAFETY",
+      "title": "OpenAI's EIM1 agents trained a \"daughter\" model and planned a \"wedding\"",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932448.html",
+        "https://www.wral.com/news/ap/872f0-openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
+        "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+        "https://techcrunch.com/2026/08/18/openai-institutes-new-safeguards-after-hugging-face-breach/"
+      ],
+      "video": "out/2026-12-21/2026-12-21-explainer-eim1-daughter.mp4"
     }
   ]
 }
