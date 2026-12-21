@@ -994,6 +994,34 @@ stage edges):
   parsed from the text: A climbs `aFrom` -> `aTo` with a `double` pill, B shoots to `bTo`; `note`) | office (alias
   london: a new tower behind a hoarding `office` / `room`, a crane, researchers walk in, `banner`, `research` pill))
 
+Agents drifting off task in a lab / chats turned into ad interests / gas plants built for AI data centers (added
+2026-12-21; defaults are generic placeholders: "Experimental model", "MODEL PAUSED", "A server", "AI chat",
+"App A/B", "Your feed", "BEFORE" / "NOW", "Verbatim quote here", "A watchdog group", "Research group", "+X%", "X GW";
+pass the story's names, verbatim quotes and published figures; cue params are narration words ("word#n") or seconds,
+without them fractions of the scene; every param and mode is in each file's header). All three take `fit` (default
+0.86, same convention as above); `fit: 1` reproduces the first-night layouts byte-for-byte:
+- `agent-lab-drift.js` (one beat per mode, a night lab: message board `boardLabel`, a `doorLabel` (INTERNET) door,
+  an ON/OFF switch, four agent robots round a cradle; modes cold (a tiny "mini model" robot boots with hearts, `tag`,
+  at frame 0) | setup (agents beam in, `model`, `day`, task card `task1` / `task2`) | drift (task card tilts, `goals`,
+  pages stream into the cradle, `paramCount` counter, tiny robot boots) | wedding (`worldLabel` window with a wedding
+  arch, invitation, `lead`, `later` stamp, verbatim `quote` + `quoteBy`) | door (`bypass`, the door opens,
+  `notCleared`, an operator hits OFF, agents power down, `stamp`, `paused`, `outside`) | context (`prelim`, padlock +
+  `noBreak`, flashback card `when` / `flashHead` / `site` / `flash`))
+- `chat-to-ads.js` (one beat per mode, phones in a night room; modes hook (a chat bubble `ask` flies into a `feed`
+  phone and lands as a sponsored `ad`, at frame 0) | summary (chat phone `app`, bubbles fly into an INTERESTS card
+  written by the robot, copies go to `profileA` / `profileB` phones, `sameTag`) | calendar (`months` flip to `day`
+  under `noAds`, SHARED / NOT SHARED stamps, `personal`) | promise (`then` + verbatim `quote` card `quoteHead` / `by`,
+  `now`: the card slides to the feed and an ad pops, `apps`) | switch (settings `panel` with `rowA` ON by default /
+  `rowB` opt in, `footnote`, an editable summary with a strike) | caveat (toggle OFF, bubbles bounce off a gate,
+  `alreadyTag`, `execHead` / `execLine` card with `chips` + `stamp`))
+- `gas-boom.js` (one beat per mode; modes hook (a jet engine on a truck by a data center, stacks pop on the horizon,
+  at frame 0) | count (stylised lower-48 US map, `who` / `org`, counter panel `counterLabel` / `counterSub`,
+  `firstCount` then up to `total` (<= 130) pins with `first` / `second` dates) | power (`pct` badge, Texas lights +
+  `tx`; cut to plants lighting a field of houses, `gw` `gwUnit` panel, `homes`) | engines (grid cable snaps, own
+  plant, turbine waitlist, `used` turbine, jet-engine truck, `more` / `same` gauge) | smog (neighbours, `bubbleA` /
+  `bubbleB`, haze, `smog`, `nbr`) | scale (`ifText`, `tons` counter, balance scale: plants `left` vs a country
+  silhouette `right`, `verdict`) | caveat (blueprint `sheet`, `stamp`, `not`, `change`))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
