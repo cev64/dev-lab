@@ -36,6 +36,10 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh: usual 403 message, but remote videos/2026-12-21 has all 3 MP4s + thumbnails + covers.
   Timings: git fetch ~3 min; setup ~3 min; news 12 s; picks ~15 min (thin news night, extra web searches); producers 12-14 min in parallel;
   gas re-render 1 min; review + delivery ~12 min.
+  Improve: PR #95 merged: 3 scenes promoted (agent-lab-drift from eim1-lab, chat-to-ads from interests-feed, gas-boom) with neutral
+  defaults and `fit` (0.86); default-param stills for all 19 modes checked; tonight's text + fit 1 byte-identical (38 frames). Fixed under fit:
+  gas-boom counter label crowding the date chip; param clashes renamed (chat-to-ads `stopTag`, gas-boom `verdict`). Left: chat-to-ads caveat
+  stamp lands after the beat on default cues; gas-boom "+X%" badge overlaps the counter corner.
 - 2026-12-20 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Anthropic's London staff averaged 1.2 million each" (Guardian (not readable, cited via TNW); The Next Web; StockAnalysis;
      Companies House filing history (accounts filed 17 Dec 2026); City AM (2024 accounts); Dr. Web; CoStar). Facts: £120.8m staff costs,
