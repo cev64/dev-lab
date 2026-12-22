@@ -1022,6 +1022,37 @@ without them fractions of the scene; every param and mode is in each file's head
   `bubbleB`, haze, `smog`, `nbr`) | scale (`ifText`, `tons` counter, balance scale: plants `left` vs a country
   silhouette `right`, `verdict`) | caveat (blueprint `sheet`, `stamp`, `not`, `change`))
 
+Chip export controls passed by a legislature / an outside AI agent let into a store that keeps the register /
+entry-level hiring gaps in AI-exposed jobs (added 2026-12-22; defaults are generic placeholders: "FIRST VOTE: PASSED",
+"DAY ONE" / "DAY TWO", "BILL A/B/C", "RESTRICTED", "THE AGENCY", "NO WORD YET", "Store", "AI agent", "Store
+assistant", "Limited rollout", "Study 1/2", "Research team A/B", "AI arrives", gap 20 / was 10, "Another cause?"; pass
+the story's names, dates and published figures; cue params are narration words ("word#n") or seconds, without them
+fractions of the scene; every param and mode is in each file's header). All three take `fit` (default 0.86, same
+convention as above); `fit: 1` + the first night's texts reproduces the story modules byte-for-byte:
+- `chip-lockdown.js` (one beat per mode; generic domed legislature, vote board, a logo-free AI chip; modes hook (board
+  counts `yesFrom` -> `yes` / `no`, a location pin drops on the chip, `tracked`, at frame 0) | vote (`senateDay` /
+  `senate` + `unanimous` stamp, `houseDay` / `house`, board counts to `yes` as lawmakers cheer, `noVotes`) | tracker
+  (three `bills` merge into a `bundle`; ship + chip crate `abroad`, pin clamps on `prove`, `mapLabel` map card whose
+  dot veers off: `reroute`) | license (`top` chip + `noStamp` cross + `noWhere`; `older` chip, form signed, envelope
+  to a small dome, `say`) | tools (chipmaking machine `machine`, `name`, rulebooks `rulesA` / `rulesB` lock +
+  `aligned`, road to `dest` gets a barrier, `stay`) | hearing (four lawmakers at a dais, empty witness chair `seat`,
+  screen: chips slip from `from` past `banned` to `dest`, `weeks`, `despite`, angry "?!" + `grill`) | desk (empty desk,
+  unsigned `bill` with a hovering pen, `sign`, `said`, `notLaw`))
+- `till-keeper.js` (store interior with shelves, an open entrance and a checkout counter with a cash register; the kit
+  robot is the outside agent; modes hook (robot walks in, barrier arm slams, padlock, `lock`, at frame 0) | deal (dusk
+  street, a person texts `ask`, `date` / `deal` / `kind`, boxes come out of the `store` to the robot, `reply`) | shut
+  (doors chained; robot `first` bounces off + `firstDate` + `stamp`, disguised robot `second` gets a `doc` folder +
+  `secondDate`, `alleged`) | inside (2-beat span: `first` ribbon + `firstSub`, `official`, box from a shelf, barrier
+  + `cant`, phone card with a `link` button tapped, register lights `screen` / `keeper` on keeperCue) | caveat (`finds`,
+  `rings`, card rows `browse` / `browseNote` (open lock), `pay` / `payNote` (closed lock), `us`, `terms` + "?"))
+- `entry-gap.js` (cartoon graduates in caps and stoles; modes studies (two study boards `left` / `right` {tag, who,
+  cue} with mini charts: `othersLabel` flat, `youngLabel` dips after a dashed `marker`; `same` -> `same2` ribbon) |
+  race (dusk street scoreboard: `other` vs `exposed` bars, hatched `gap` counts up, `was` tick with `wasPre` /
+  `wasLabel`, two grads walk in step, `head`) | doors (two `hiring` doors with `doors` [{label, value, cue}] counters
+  (first prefixed `about`), grads stream in, `head`, `since`) | door (a `layTitle` sheet stamped `layStamp` + `notLay`,
+  the hiring door narrows + `fewer`, experienced staff + `exp`, a grad knocks, "?") | caveat (cork board `ai` ->
+  `cause` string, `stamp` NOT PROVEN, `desc`, `alt` card, researcher shrugs))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
