@@ -38,6 +38,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; folder read (no repeats); 3 docs filed via file-reference upload, content verified.
   publish-videos.sh: usual 403 message, but remote videos/2026-12-22 exists.
   Timings: git fetch ~3 min; setup ~3 min; news 5 s; picks ~12 min; producers 11-13 min in parallel; chip fix ~4 min; review + delivery ~10 min.
+  Improve: PR #96 merged: 3 scenes promoted (chip-lockdown, till-keeper, entry-gap) with neutral defaults and `fit` (0.86); default-param
+  stills for all 17 modes checked; tonight's text + fit 1 byte-identical (54 frames). Left: entry-gap door-mode HIRING label wider than the
+  narrowed door; till-keeper keeper pill brushes the CHECKOUT sign.
 - 2026-12-21 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "AI data centers want their own gas plants" (EIP report PDF 12-16 (primary); Grist; Common Dreams; Interesting Engineering;
      Science Times). Facts: 130 gas plants proposed for US data centers as of Nov 16, up from 74 on Apr 30 (+76%, seven months); 4 in 10 in
