@@ -2,6 +2,42 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-22 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Congress just voted to put trackers in AI chips" (CNBC; NBC News; CBS News; ABC News; all Dec 21). Facts: Senate passed
+     the chip export package unanimously early Sunday; House 331-0 Monday afternoon; three bills in one; advanced chips shipped abroad need
+     location verification to catch diversion; no export licenses for the most powerful chips to companies inside China; Congress gets a say
+     on other licenses; MATCH Act lines up chipmaking-equipment rules with allies; weeks of hearings on how chips reached China; Commerce
+     Secretary grilled on enforcement; on Trump's desk, White House hasn't said if he'll sign. Lead fix: cut "15 days' notice" (ABC only)
+     and "could block specific deals" (CNBC only; CBS/NBC checked, neither has them) -> "Congress now gets a say"; re-rendered. Nvidia,
+     its CEO and the spy allegations left out (not established). Rubric ~78 (20/15/12/8/19/4). 69.5 s, -14.0 LUFS, style neural, 100% scenes.
+     New: chip-lockdown.js (7 modes).
+  2. (midday) "Amazon let one AI in, but kept the register" (TechCrunch; Fortune; Digital Trends (founder's post); Read the Aisle; Reuters
+     and Retail Dive for the 2025 Perplexity suit). Facts: Monday deal lets Instinct (text-based assistant) suggest Amazon products; Amazon
+     blocked Meta's Muse in September and sued Perplexity alleging Comet shopped in disguise; founder calls it the first outside assistant
+     with an official Amazon shopping integration; Instinct can't finish the purchase, a link hands you to Alexa for Shopping; no Amazon
+     login to browse; pay in Amazon's app; U.S. only; terms not disclosed. Dropped: sponsored ads inside Instinct (corrected by Read the
+     Aisle), "hundreds of millions of products" (Fortune only), single-outlet quotes. Verge unreadable. Rubric ~74 (19/15/9/9/17/5).
+     66.3 s, -14.0 LUFS, style flow, 100% scenes. New: till-keeper.js (5 modes).
+  3. (evening) "Jobs AI can do are hiring fewer new grads" (Stanford Digital Economy Lab Aug 12 (primary); GCN; Banque de France note 463
+     Oct 8 (primary); 21News; NPR via OPB). Peg: NYT round-up Dec 21-22 (unreadable; not cited, its "economists convinced" framing not
+     claimed). Facts: 22-25 year olds in highly AI-exposed jobs ~19% below trend (15% a year earlier), ADP payroll data; France: permanent
+     hiring of 21-29s in the most exposed jobs ~28% below Nov 2022 vs 8% least exposed; fewer hires, not layoffs; experienced workers no
+     such gap; "descriptive, not causal"; some economists point to remote work. Dropped: Census study (not found), MIT "Adversarial Hiring"
+     (secondary only), Danish/LinkedIn. Lead spot-checked Stanford quotes. Assumption: studies are months old but newly re-surfaced by the
+     round-up; script never says "this week"; freshness scored low. Rubric ~74 (10/20/12/8/18/6). 70.2 s, -14.0 LUFS, style orb,
+     100% scenes. New: entry-gap.js (5 modes); reused grad-ladder, token-take.
+  Order: evening to entry jobs (real people, career stakes); midday to Instinct/Amazon (named product); morning to chips.
+  Skipped: OpenAI Voyager/GPT-Ada partner access (OpenAI was last night's evening; inside-ish); Anthropic Claude 5.6 research limits and
+  "self-improving AI by mid-2027" (FT sources, Anthropic covered 12-19/12-20); Kimi K3.2 Flash (benchmarks); UK £110bn AI tax-hole study
+  (forecast); UK finance cyber incidents (AI link unclear); Nadella essay ("X says"); another Google departure (google-quits held badly);
+  Intel China chips (single-outlet exclusive); Grok gambling suit (covered 12-18).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3 (all scenes, safe area ok); ffprobe 1080x1920 30 fps.
+  Nits accepted: entry-jobs cold open peaks ~1.6 s not frame 0; chip thumbnail shows a faint MONDAY pill behind the title; chip beat 7
+  "WILL IT BE SIGNED?" pill lingers ~0.5 s; voice warns of clipped samples after normalisation on all 3 (peaks <= -2.9 dBTP).
+  Problems: many lead links 403 (qz, business-standard, Verge, Techmeme); a producer's curl workaround was blocked by auto mode, not retried.
+  Drive: connector available; folder read (no repeats); 3 docs filed via file-reference upload, content verified.
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-22 exists.
+  Timings: git fetch ~3 min; setup ~3 min; news 5 s; picks ~12 min; producers 11-13 min in parallel; chip fix ~4 min; review + delivery ~10 min.
 - 2026-12-21 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "AI data centers want their own gas plants" (EIP report PDF 12-16 (primary); Grist; Common Dreams; Interesting Engineering;
      Science Times). Facts: 130 gas plants proposed for US data centers as of Nov 16, up from 74 on Apr 30 (+76%, seven months); 4 in 10 in

@@ -3778,6 +3778,57 @@
         "https://techcrunch.com/2026/08/18/openai-institutes-new-safeguards-after-hugging-face-breach/"
       ],
       "video": "out/2026-12-21/2026-12-21-explainer-eim1-daughter.mp4"
+    },
+    {
+      "id": "2026-12-22-explainer-chip-lockdown",
+      "date": "2026-12-22",
+      "hook": "Congress just voted to put trackers in AI chips",
+      "topic": "CHIPS",
+      "title": "Congress votes 331-0 to put trackers in AI chips",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+        "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+        "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      ],
+      "video": "out/2026-12-22/2026-12-22-explainer-chip-lockdown.mp4"
+    },
+    {
+      "id": "2026-12-22-explainer-instinct-amazon",
+      "date": "2026-12-22",
+      "hook": "Amazon let one AI in, but kept the register",
+      "topic": "AI SHOPPING",
+      "title": "Instinct gets into Amazon, but Alexa keeps the register",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/",
+        "https://www.digitaltrends.com/home/amazon-partnered-with-instinct-ai/",
+        "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads",
+        "https://amp.insurancejournal.com/news/national/2025/11/05/846503.htm",
+        "https://www.retaildive.com/news/amazon-sues-perplexity-ai-shopping-agents/804871/"
+      ],
+      "video": "out/2026-12-22/2026-12-22-explainer-instinct-amazon.mp4"
+    },
+    {
+      "id": "2026-12-22-explainer-entry-jobs",
+      "date": "2026-12-22",
+      "hook": "Jobs AI can do are hiring fewer new grads",
+      "topic": "JOBS",
+      "title": "New grads are getting hired less in jobs AI can do",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "https://gcn.com/ai-hiring-gap-workers-ages-widens/20887/",
+        "https://www.banque-france.fr/system/files/2026-10/Billet_463-VF.pdf",
+        "https://www.21news.be/intelligence-artificielle-les-embauches-de-jeunes-chutent-de-28-dans-les-metiers-les-plus-exposes/",
+        "https://www.opb.org/article/2026/08/18/recent-college-grads-say-ai-is-making-it-harder-to-get-a-job-is-it/"
+      ],
+      "video": "out/2026-12-22/2026-12-22-explainer-entry-jobs.mp4"
     }
   ]
 }
