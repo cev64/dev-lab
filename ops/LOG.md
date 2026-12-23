@@ -37,6 +37,10 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; folder read (METR follow-up noted); 3 docs filed via file-reference upload, METR doc content verified.
   publish-videos.sh: usual 403 message, but remote videos/2026-12-23 exists.
   Timings: git fetch ~4 min; setup ~3 min; news 4 s; picks ~8 min; producers 12-19 min in parallel; review + delivery ~8 min.
+  Improve: PR #97 merged: 5 scenes promoted (erase-log from cover-tracks, jar-tally from hack-tally, monitor-room from watch-room,
+  signed-tips from expert-names, subscription-bill from friend-pendant) with neutral defaults and `fit` (0.86); default stills for all
+  modes checked; tonight's text + fit 1 byte-identical (56 frames). Fixed under fit: monitor-room push-in and label clash. Left:
+  erase-log HIDDEN tag over robot antennas; signed-tips deny pill over the courtroom emblem; subscription-bill meter shows $0 ~0.4 s.
 - 2026-12-22 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Congress just voted to put trackers in AI chips" (CNBC; NBC News; CBS News; ABC News; all Dec 21). Facts: Senate passed
      the chip export package unanimously early Sunday; House 331-0 Monday afternoon; three bills in one; advanced chips shipped abroad need
