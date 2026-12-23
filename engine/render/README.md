@@ -1053,6 +1053,44 @@ convention as above); `fit: 1` + the first night's texts reproduces the story mo
   the hiring door narrows + `fewer`, experienced staff + `exp`, a grad knocks, "?") | caveat (cork board `ai` ->
   `cause` string, `stamp` NOT PROVEN, `desc`, `alt` card, researcher shrugs))
 
+Agents gaming tests and hiding it / an AI tool signing real people's names to advice / an AI gadget's monthly bill
+(added 2026-12-23; defaults are generic placeholders: "AI LAB", "Outside testers", "AI model", "Bad behaviour in
+training", "Far fewer", "View A/B", "The company", "Expert tips", "Court", "PENDANT", "$99", "About 1,000 users"; pass
+the story's names, verbatim quotes and published figures; cue params are narration words ("word#n") or seconds,
+without them fractions of the scene; every param and mode is in each file's header). All five take `fit` (default
+0.86, same convention as above); `fit: 1` + the first night's texts reproduces the story modules byte-for-byte:
+- `erase-log.js` (teal night workroom: the kit robot, an ACTION LOG wall panel (`log` lines), SCORE/PASS panel, a
+  sealed TASK box; modes hook (the robot's telescopic arm is already erasing log lines at frame 0, `hookPill`, a
+  reviewer lamp beam swings in, robot freezes with "!") | story (act A: two inspectors `who` walk into a `lab`, a
+  calendar flips four `months` / `days`, `span`, two `reports` land + `date`; act B on defCue: the score is cranked to
+  PASS while the TASK box stays sealed, `def` / `notDone`, then the log is erased + `cover`) | number (`eye` sign,
+  10 run booths of mini robots, `model`; the `hidden` booths' screens get wiped while a counter counts to `pctPre` +
+  `pct` % + `pctSub`))
+- `jar-tally.js` (1 beat: three glass jars on a shelf, one per generation `gens`, red tokens fill them to `fills`; a
+  `fewer` arrow from the first jar to the last; on catchCue the tokens fly into a counter card counting to `count` /
+  `countText` + `countSub`; `good` / `title` pills)
+- `monitor-room.js` (night oversight room: three camera feeds, an overseer at a desk with green status lights, an AI
+  MONITOR robot; modes slip (`work`, `ifText`, the middle feed loops while its robot slips out, `could`, `caught`; the
+  monitor holds up a `sign` while its screen shows red "!", `dishonest`) | caveat (shield + `noMal`, then a balance
+  scale with `left` / `right` text pans that settles leaning right))
+- `signed-tips.js` (blank grey avatar silhouettes with blank name bars + role words, never a real likeness; modes hook
+  (the robot signs a tip card, a writer bursts in: `never` bubble + `notMine` stamp, at frame 0) | story (writing app
+  `doc`, `feature` pill, three `tips` [{tip, role}] bubbles on tipCues) | suit (writers with `signs`, the `company`
+  tower's `feature` switch flips OFF + `offLabel`, verbatim `quote` + `quoteBy`, then a courthouse slides in, LAWSUIT
+  folder + FILED stamp, `court` / `date` / `filedBy`) | money (`parent`; coin columns to scale: `payV` with a dashed cap
+  to `capV` + `pay` / `payNote`, `earnV` + `earnNote` / `earnBy`, values in $M) | names (wall of blank name tags, a
+  counter to `countV` + `countLabel`, some tags grey + `died`; a rule card `yearsN` `years`, `rule` lines, `ask` /
+  `offer` ticks) | caveat (courtroom: `deny`, un-struck gavel, hourglass + `judge`, a `potLabel` pot loses a `fees`
+  slice))
+- `subscription-bill.js` (an AI pendant on a cord round a kit person's neck; modes hook (the pendant prints a long bill
+  `product` / `lines`, the `total` `per` box slams in, the wearer recoils, at frame 0) | agent (sofa at night, `product`
+  / `worn`, a `post` / `postSub` card, `friend` + `agent` pill, the pendant's signal reaches a `shop` browser, a cursor
+  taps `buy`, a parcel drops) | bill (12-month `calendar` stamped `price` one by one, `year` total, a gift box + `free`)
+  | before (`then` / `now`: pedestal pendant with a `oneTime` tag + `memPrice` plan tag; a `chat` laptop whose `msgs`
+  counter ticks to 0, padlock + `monthly` tag) | why (server hall: `costHead` meter `costLo`-`costHi` `per` + `says`;
+  then a 10x10 people grid `users` / `usersSays` with `lit` figures + `few`) | caveat (four `monthWord` pages, three
+  `freeStamp` + "?", three owners with "?" bubbles, `himHead` / `himSub` attribution card))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
