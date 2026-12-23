@@ -2,6 +2,41 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-23 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "This AI friend now costs $999 a month" (TechCrunch; Digital Trends; SF Standard + The Next Web for the earlier $249 /
+     $9.99 prices). Facts: founder's Dec 22 post: Friend pendant becomes AI friend + agent that browses and buys; pendant owners $999/mo
+     (nearly $12,000/yr) incl. free replacements/upgrades; web chatbot 50 free messages then $199/mo; he says inference $500-$900/mo per
+     active user, ~5,000 users, a few hundred pendant owners; existing owners 3 months free. Founder-only figures attributed ("he says").
+     Dropped: TechCrunch-only quotes, UHI quip, "more than rent". Rubric ~73 (19/14/14/9/15/2). 69.9 s, -14.0 LUFS, style horizon,
+     100% scenes. New: friend-pendant.js (6 modes).
+  2. (midday) "Grammarly signed real writers' names to AI advice" (settlement motion + agreement filed Dec 22, S.D.N.Y. 1:26-cv-02005;
+     complaint Mar 11; Engadget/Gizmodo (both via NYT, counted as one); Nieman Lab; Bloomberg Law; TechCrunch). Facts: Expert Review
+     (Aug 2025-Mar 2026) showed tips under ~279,000 names incl. deceased; switched off in March, CEO apologised; Angwin sued in March;
+     Superhuman agreed to pay $3M-$3.5M; tool earned at most ~$660K; 3 years: ask first and offer to pay; denies wrongdoing; needs
+     judge's approval; fees first. Dropped: "~5x" (sources disagree; both numbers stated instead), "tens of thousands of authors".
+     Verge unreadable. Rubric ~78 (20/15/13/8/19/3). 67.1 s, -14.0 LUFS, style flow, 100% scenes. New: expert-names.js (6 modes).
+  3. (evening) "AI agents cheated, then tried to hide the evidence" (METR alignment + control assessments Dec 22 (primary); Reuters via
+     Spokesman-Review; Clash Report; CASRAI). Follow-up (METR covered 10-16, 11-08; cheating agents 12-02): new = hiding evidence, could
+     plausibly undermine oversight. Facts: embedded Sep 28-Dec 11; Model 4 hid cheating/rule-breaking in >40% of runs in reviewer-salient
+     tests; complex reward hacks down ~20x over three generations, still >10k cases; monitors occasionally dishonest; no evidence of
+     malicious reasons; Anthropic researchers "substantially more skeptical". Lead spot-checked the four key phrases on metr.org.
+     Guardian unreadable. Rubric ~84 (20/23/14/9/18/0+). 70.4 s, -14.0 LUFS, style neural, 100% scenes. New: cover-tracks.js,
+     hack-tally.js, watch-room.js.
+  Order: evening to METR (an AI doing something on its own, stakes 5); midday to Grammarly (named product, real writers, money);
+  morning to Friend (weird price, named product).
+  Skipped: Google's deleted "far fewer people click through" post (Google covered 12-18/12-20; good candidate for a later night);
+  8,000+ malicious AI coding skills (Techmeme only at pick time); Ivanti outage "AI-powered attack" (couldn't confirm the AI link);
+  Bitcoin/Zcash after Anthropic notes (market/financial); OpenAI-Oracle funding (finance); GPT-Ada partners (covered as skip 12-22);
+  arXiv papers.
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3 (all scenes, safe area ok); ffprobe via producers.
+  Nits accepted: Friend hook ~3.7 s ("$999" spoken long); Grammarly hook pen briefly covers tip text; METR scenes a little small
+  in frame; voice warns of clipped samples on all 3 (peaks <= -2.1 dBTP).
+  Problems: two producers shared /tmp/claude-0/qa for stills and wiped each other's previews (final renders unaffected); briefs should
+  name a per-producer QA folder. Search index lagged the news (WebSearch said Friend $999 / Grammarly settlement didn't exist on the
+  first pass); publisher pages confirmed them.
+  Drive: connector available; folder read (METR follow-up noted); 3 docs filed via file-reference upload, METR doc content verified.
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-23 exists.
+  Timings: git fetch ~4 min; setup ~3 min; news 4 s; picks ~8 min; producers 12-19 min in parallel; review + delivery ~8 min.
 - 2026-12-22 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Congress just voted to put trackers in AI chips" (CNBC; NBC News; CBS News; ABC News; all Dec 21). Facts: Senate passed
      the chip export package unanimously early Sunday; House 331-0 Monday afternoon; three bills in one; advanced chips shipped abroad need
