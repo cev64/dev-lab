@@ -1091,6 +1091,28 @@ without them fractions of the scene; every param and mode is in each file's head
   then a 10x10 people grid `users` / `usersSays` with `lit` figures + `few`) | caveat (four `monthWord` pages, three
   `freeStamp` + "?", three owners with "?" bubbles, `himHead` / `himSub` attribution card))
 
+A filter reroutes requests to an older model / blocked topics / rules written for a chatbot / an office flooded with
+AI filings / a boss agent running worker agents (added 2026-12-24; defaults are generic placeholders: "NEW MODEL",
+"OLDER MODEL", "Your request", "Topic one", "BLOCKED", "INSTRUCTIONS", "10 rules", "OFFICE", "A few a year",
+"Dozens a week", "BOSS AGENT", "12 WORKER AGENTS"; pass the story's names, verbatim quotes and published figures; cue
+params are narration words ("word#n") or seconds, without them fractions of the scene; every param and mode is in
+each file's header). All five take `fit` (default 0.86, same convention as above; `fit: 1` = the first night's layout):
+- `model-reroute.js` (night study: a user at a desk sends a request card `tag` along a glowing track through a FILTER
+  arch; normal cards go up to the big `newLabel` robot on a pedestal, a `flagged` card turns red, the rail switch flips
+  and it slides down to the smaller `oldLabel` robot; laptop toast `notice`; modes hook (redirect done by ~1.7 s) |
+  story (unveil + `date` / `paid` pills, the gate drops in, flag, switch, notice) | caveat (a technician tunes the gate,
+  `cons` / `consSub`, a 1,000-dot sessions grid with `red` red dots + `rate` / `rateSub`, `fix` / `fixSub`))
+- `blocked-topics.js` (1 beat: night classroom chalkboard `title`; up to 5 `topics` chalk in and get a red `tag` on
+  their cues (`some` row gets `someTag`), a `to` note; on okCue two green check chips `ok` + `okNote`, a student cheers)
+- `prompt-rules.js` (1 beat: a big chat window `title` + `count` pill and a 1..`total` number rail; up to 4 `lines`
+  [{n, text, cue}] land as highlighted rows and light their numbers; a small robot's `flatter` bubble gets struck out)
+- `filing-flood.js` (1 beat: post room with an `office` plate, envelopes pour from a chute onto a clerk's desk; `what`
+  + `gloss`; flashback tint + trickle under a `beforeHead` `before` counter (+ `where`), the torrent returns and the
+  counter flips to `nowHead` `after`; a `fail` stamp lands on the pile)
+- `boss-agent.js` (1 beat: dark ops room, a `boss` robot on a podium hands task cards to `n` worker bots (`workers`);
+  worker `stuck` hits a padlock (`tries`, "?"), a stopwatch `secs` runs until the boss raises a hand and that task is
+  crossed out; optional verbatim `quote` / `by` card)
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
