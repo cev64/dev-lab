@@ -3882,6 +3882,56 @@
         "https://casrai.org/news/metr-report-anthropic-agents-hid-cheating-monitors-dishonest-2026"
       ],
       "video": "out/2026-12-23/2026-12-23-explainer-metr-cheating.mp4"
+    },
+    {
+      "id": "2026-12-24-explainer-claude-math",
+      "date": "2026-12-24",
+      "hook": "Ask new Claude research math, get the old one",
+      "topic": "CLAUDE",
+      "title": "Claude Opus 5.6 hands research math to the older Opus 5.5",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.anthropic.com/news/claude-opus-5-6",
+        "https://www.androidheadlines.com/2026/12/claude-opus-5-6-refuses-math-encryption-rules.html",
+        "https://www.quantumrun.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-stricter-research-safeguards/",
+        "https://freepressjournal.in/tech/anthropic-launches-claude-opus-56-sonnet-56-with-stricter-safeguards-heres-whats-new",
+        "https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"
+      ],
+      "video": "out/2026-12-24/2026-12-24-explainer-claude-math.mp4"
+    },
+    {
+      "id": "2026-12-24-explainer-tribunal-prompts",
+      "date": "2026-12-24",
+      "hook": "A judge just wrote the prompts for your chatbot",
+      "topic": "AI & THE LAW",
+      "title": "UK tribunal judge publishes AI chatbot prompts for people without lawyers",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+        "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+        "https://www.legalfutures.co.uk/latest-news/employment-tribunal-president-details-ai-prompts-for-non-lawyers",
+        "https://www.personneltoday.com/hr/employment-tribunals-attempt-to-curtail-ai-claim-misuse/",
+        "https://www.localgovernmentlawyer.co.uk/employment/395-employment-news/102645-senior-judge-issues-guidance-on-use-of-ai-in-employment-tribunals",
+        "https://rozenberg.substack.com/p/treacle-in-the-machine"
+      ],
+      "video": "out/2026-12-24/2026-12-24-explainer-tribunal-prompts.mp4"
+    },
+    {
+      "id": "2026-12-24-explainer-agent-crews",
+      "date": "2026-12-24",
+      "hook": "Hackers ran AI attack bots for about $30",
+      "topic": "SECURITY",
+      "title": "Microsoft read hackers' chats with their AI agent crews",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "https://forethreat.com/news/microsoft-behind-the-prompts-agentic-attackers-conversations-dec-2026/",
+        "https://pivotnews.ai/security/microsoft-finds-attackers-exposed-ai-agent-servers-with"
+      ],
+      "video": "out/2026-12-24/2026-12-24-explainer-agent-crews.mp4"
     }
   ]
 }
