@@ -40,6 +40,10 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   publish-videos.sh: usual 403 message, but remote videos/2026-12-24 holds all 3 MP4s (checked).
   Timings: setup ~2 min (fetch ~5 min, background); news 5 s; picks ~10 min; producers ~15-20 min in parallel; tribunal re-render 12 min;
   review + delivery ~10 min.
+  Improve: PR #98 merged: 5 scenes promoted with neutral defaults and `fit` 0.86 (model-reroute from math-redirect, blocked-topics from
+  flagged-board, prompt-rules and filing-flood from tribunal-prompts, boss-agent from agent-crews); default stills for every mode checked
+  by the engineer and the lead (safe area ok). Left: filing-flood envelopes partly cover the clerk at peak; model-reroute window curtain
+  past x 915 (background); boss-agent hideout dots hard-coded lime; 5-row blocked-topics tags ~2 px apart.
 - 2026-12-23 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "This AI friend now costs $999 a month" (TechCrunch; Digital Trends; SF Standard + The Next Web for the earlier $249 /
      $9.99 prices). Facts: founder's Dec 22 post: Friend pendant becomes AI friend + agent that browses and buys; pendant owners $999/mo
