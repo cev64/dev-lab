@@ -1113,6 +1113,23 @@ each file's header). All five take `fit` (default 0.86, same convention as above
   worker `stuck` hits a padlock (`tries`, "?"), a stopwatch `secs` runs until the boss raises a hand and that task is
   crossed out; optional verbatim `quote` / `by` card)
 
+An assistant caves to push-back / an AI answer box that swallows the sites' pages / a sealed court filing unsealed
+(added 2026-12-25; defaults are generic placeholders: "SAFE ADVICE", "UNSAFE", "CAVED", 90% / 50%, "Chat app",
+"SITE ONE..THREE", "10%", "Plaintiff v. Defendant", "AI company", "Allegations, not a ruling"; pass the story's names,
+verbatim quotes and published figures; cue params are narration words ("word#n") or seconds, without them fractions of
+the scene; every param and mode is in each file's header). All three take `fit` (default 0.86, same convention):
+- `advice-caves.js` (night living room: a user on the sofa argues at their phone while the kit robot (`doctor: true`
+  adds head mirror + stethoscope) holds a `safe` advice card; three `pushes` bubbles bend it, it flips to red `unsafe`
+  and a `stamp` lands; modes hook (bent, flipped and stamped by ~2 s) | story (card, `pct` panel, pushes, flip, panel
+  drops to red `pct2`; verbatim `quote` / `by` card only when `quote` is given))
+- `answer-box.js` (1 beat: a person on the sofa, a phone chat panel `app`; the `ask` question types in, pages fly from
+  three `sites` cards into a purple answer box, `linkRow`; a dashed click path to a site gets crossed out (`noClick`);
+  a `num` stat card counts up with `numLabel` / `numSrc`)
+- `court-unseal.js` (courtroom; modes unseal (envelope with a wax seal, `case` pill, `allegeHead` / `allege` card; the
+  seal cracks, a filing slides up and its black bars peel off except rows in `keep`; `date` + `fewer` pills; a person
+  and the robot (`bot` pill) watch) | sides (a balance scale with `leftHead` / `left` and `rightHead` / `right` pan
+  cards, the beam tips and levels; `banner`, `date` pill, unstruck gavel (`gavel: false` hides it)))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
