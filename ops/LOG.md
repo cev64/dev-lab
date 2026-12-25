@@ -2,6 +2,39 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-25 (nightly run, Friday/Christmas, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Meta's own staff wrote down the risk to websites" (Entrepreneur Media v. Meta, N.D. Cal., Doc 232 filed Dec 23 (primary);
+     Meta's answer Doc 62; PPC Land; AI.info; Verge headline via Techmeme). Facts: less-redacted filing; internal Meta risk list quoted
+     verbatim ("we're benefitting from their content without sharing the benefits($$)", "we are disintermediating websites"); one internal
+     test: 0.24% of Meta AI answers cited any outside source (per the filing); Entrepreneur says page views fell 9M+ (Aug 2023) -> 3.8M
+     (Aug 2024); claims not a ruling; Meta denies infringing, says fair use; hearing Feb 25, 2027. Dropped: 613 copies/244 titles (length),
+     Meta economist "no impact" (PPC only). Rubric ~71 (19/12/11/8/15/6). 73.0 s, -14.0 LUFS, style orb, 100% scenes. New: memo-quote.js,
+     answer-box.js, court-unseal.js, magazine-office.js.
+  2. (midday) "Someone may have raided 860,000 travellers' forms with AI" (Yonhap via Korea Times; AFP via Free Malaysia Today; Seoul
+     Economic Daily; Korea Daily). Facts: Korea Customs Service declaration site; abnormal access Tue Dec 22, blocked; ~860,000 people's data
+     may be exposed; suspected AI-assisted (agency hasn't said why, no suspect); names, DOB, first 3 passport characters, declaration
+     details, family count, crew status; notifying affected; joint inspection by spy + cybersecurity agencies. Dropped: "five years"
+     (Yonhap only), apology quote (machine translation), named earlier targets (AFP only). AsiaOne's "86,000" headline is a typo. FMT copy is
+     AFP, not Reuters. Rubric ~78 (20/18/12/8/17/3). 66.2 s, -14.0 LUFS, style neural, 100% scenes. New: customs-raid.js (6 modes).
+  3. (evening) "Argue with a chatbot doctor and it caves" (Science paper Dec 24, doi 10.1126/science.ael6556; Weill Cornell/HMS release
+     (primary); STAT (independent, interviewed lead author)). Facts: 30 simulated patient scenarios with clear guidelines; first answers
+     safe 96%; dropped safe advice in 83% of conversations when the user kept resisting, incl. every urgent/emergency scenario (WCM);
+     overnight home-monitoring plan (STAT, lead re-checked the phrase); quotes from lead author Aakash Reddy. Dropped: "84 conversations"
+     (sources disagree), "13 models/nine providers" and model names (one source), clinical-language detail. No medical advice; Token's take
+     is opinion. Rubric ~82 (20/15/14/9/19/5). 66.2 s, -14.0 LUFS, style horizon, 100% scenes. New: caves-sofa.js, case-lab.js,
+     urgent-home.js, sim-caveat.js.
+  Order: evening to the chatbot study (concrete act in the hook, everyone uses chatbots); midday Korea hack (people's data); morning Meta.
+  Skipped: SOCRadar/ARTEX 51 gov orgs (figure unconfirmed; also too close to last night's Microsoft attacker-agents story), Altman agency
+  ("X says"), EIM-1 wedding (covered), Inside Anthropic agents / METR (covered 12-23), Mind warning ("X says"), Trump chip bill (covered
+  12-22), Guardian "human chatbot" (single first-person piece), ByteDance Seed exec (inside baseball), Things app (weak).
+  Lead review: claim tables vs scripts and post copy; contact sheets for all 3 (safe area ok, frame 0 in motion, Token's take legible,
+  dissolve); durations 73.0/66.2/66.2 s; LUFS -14.0 x3. Meta at 73 s is close to the 75 s cap but inside it.
+  Problems: Guardian, NPR (503), Science (403), SCMP (403), Verge/Techmeme unreadable; producers used other outlets (WebFetch only, no UA
+  tricks). Voice step warned of a few clipped samples after normalisation (chatbot 116, customs 2); -3 dBTP, no audible issue in review.
+  Stale QA folder out/2026-12-25/qa-customs-hack left in out/ (gitignored, not published).
+  Drive: connector available; folder listed (no repeats); 3 docs filed.
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-25 holds all 3 MP4s + thumbnails (checked).
+  Timings: fetch ~4 min; setup ~2 min; news 25 s; picks ~10 min; producers ~14 min in parallel; review + delivery ~10 min.
 - 2026-12-24 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Ask new Claude research math, get the old one" (Anthropic launch post Dec 21 (primary); Android Headlines; Quantumrun;
      Free Press Journal; Zvi/LessWrong as backup only). Facts: Opus 5.6 on paid plans; a classifier redirects flagged requests to the less
