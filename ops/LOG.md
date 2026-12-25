@@ -35,6 +35,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; folder listed (no repeats); 3 docs filed.
   publish-videos.sh: usual 403 message, but remote videos/2026-12-25 holds all 3 MP4s + thumbnails (checked).
   Timings: fetch ~4 min; setup ~2 min; news 25 s; picks ~10 min; producers ~14 min in parallel; review + delivery ~10 min.
+  Improve: PR #99 merged: 3 scenes promoted with neutral defaults and `fit` 0.86 (advice-caves from caves-sofa, answer-box, court-unseal);
+  default stills for every mode checked by the engineer and the lead (safe area ok). Left: court-unseal pan cards sit below the pans; case
+  pill overlaps the balance emblem; advice-caves CAVED stamp small (~0.53 after fit); default cues are scene fractions.
 - 2026-12-24 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Ask new Claude research math, get the old one" (Anthropic launch post Dec 21 (primary); Android Headlines; Quantumrun;
      Free Press Journal; Zvi/LessWrong as backup only). Facts: Opus 5.6 on paid plans; a classifier redirects flagged requests to the less
