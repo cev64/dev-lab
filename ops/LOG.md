@@ -41,6 +41,9 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Problems: several sites 403 (rechtspraak.nl, SCMP, BleepingComputer, Techmeme, Chatham House); producers used other outlets via WebFetch
   only. Voice step warned of clipped samples after normalisation (2/14/15); true peak ~-3 dBTP.
   Timings: fetch ~4 min (background); setup ~2 min; news 4 s; picks ~10 min; producers ~14-16 min in parallel; review + delivery ~10 min.
+  Improve: PR #100 merged: 2 scenes promoted with neutral defaults and `fit` 0.86 (camera-glasses from glasses-ban, fake-call-scam from
+  facestealer); default stills for every mode checked by the engineer and the lead (safe area ok). Left: camera-glasses street inset
+  partly covers the passer-by; appeal banner over the judge's head; court stamp slightly overlaps the company tag; small text at default cues.
 - 2026-12-25 (nightly run, Friday/Christmas, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Meta's own staff wrote down the risk to websites" (Entrepreneur Media v. Meta, N.D. Cal., Doc 232 filed Dec 23 (primary);
      Meta's answer Doc 62; PPC Land; AI.info; Verge headline via Techmeme). Facts: less-redacted filing; internal Meta risk list quoted
