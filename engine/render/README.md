@@ -1130,6 +1130,29 @@ the scene; every param and mode is in each file's header). All three take `fit` 
   and the robot (`bot` pill) watch) | sides (a balance scale with `leftHead` / `left` and `rightHead` / `right` pan
   cards, the beam tips and levels; `banner`, `date` pill, unstruck gavel (`gavel: false` hides it)))
 
+Camera glasses pulled from sale / a fake video call that installs malware (added 2026-12-26; defaults are generic
+placeholders: "COUNTRY", "Court", "Company", "Group one..three", "$100,000 per day", "Chatbot A..D", "Friend" / "You",
+"$100M+", "over 900 videos", "Case name"; pass the story's names, verbatim quotes and published figures; cue params are
+narration words ("word#n") or seconds, without them fractions of the scene; every param and mode is in each file's
+header). Both take `fit` (default 0.86, same convention):
+- `camera-glasses.js` (generic cartoon camera glasses with a tiny camera dot and recording LED, reusable helpers
+  glassesFront / faceGlasses; modes hook (shop display, gavel already swinging, `stamp` slams, glasses fly into a box
+  by ~2.3 s) | court (judge strikes, `stamp` on the glasses + `company` tag, `court` / `date` -> `now` pills, three
+  `groups` walk in) | fine (`who` tower, `ticket` with `prefix` + `amount` counting up `per`, day calendar from
+  `startDay`, coin meter up to a `cap` line) | street (wearer in camera glasses, close-up inset `design` / `light`,
+  passer-by `you` filmed in a recording cone + `rec`, `unaware` pill) | blame (`claim` card crossed, `ruling` card
+  checked, blame arrow swings from the wearer to the `company`; recorded clips stopped by a barrier before the robot
+  (`ai` / `aiNo`)) | appeal (`banner` / `sub` card, verbatim `quote` / `by` only when `quote` is given, `appeal` +
+  hourglass, `stands` + lock, a wearer walks in with `owners`))
+- `fake-call-scam.js` (night office, faceless hooded operator, generic chat windows named in plain text, video call
+  with a recorded-loop `friend` tile; modes hook (call + 4 typing chat windows wired to the operator, coins into a
+  sack, amount pill by ~1.3 s) | journal (`paper` card, `logs` panel, `case` pill, operator + `who`, chat windows pop
+  on `botCues`) | trick (hijacked phone, `inviteText` card flies to the victim's laptop, call opens, friend tile turns
+  `recLabel`, `glitch` popup, cursor clicks `fix`, a bug crawls in + `stamp`) | evidence (webcam-tile wall flies into a
+  `crate`, `count` pill; coin pile, amount + `months` pills) | bots (2x2 chat windows with `tasks` chips, `report` card
+  with `reportLines`, window `disabledOn` stamped `disabled`) | caveat (`banned` windows stamped `banLabel`, victim
+  tiles keep lighting up `still`, `month` pill))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
