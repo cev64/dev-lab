@@ -3981,6 +3981,64 @@
         "https://www.science.org/doi/10.1126/science.ael6556"
       ],
       "video": "out/2026-12-25/2026-12-25-explainer-chatbot-caves.mp4"
+    },
+    {
+      "id": "2026-12-26-explainer-robot-bubble",
+      "date": "2026-12-26",
+      "hook": "China's backflipping robots just hit a wall",
+      "topic": "ROBOTS",
+      "title": "China's humanoid robot boom shows bubble worries",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.tovima.com/financial-times/chinas-robot-takeover/",
+        "https://eu.36kr.com/en/p/4092917927395846",
+        "https://www.insurancejournal.com/news/international/2026/08/31/883381.htm",
+        "https://www.freemalaysiatoday.com/category/business/2026/09/21/china-slows-humanoid-robot-ipo-rush-as-hype-outruns-reality",
+        "https://thenextweb.com/news/china-humanoid-robot-forecast-morgan-stanley-50000",
+        "https://www.euronews.com/2026/02/17/chinas-advanced-humanoid-robots-perform-during-spring-festival-gala",
+        "https://aa.com.tr/en/asia-pacific/chinese-new-year-gala-shows-off-advanced-humanoid-robots/3832441",
+        "https://www.pandaily.com/china-humanoid-robot-2026-production-boom-vs-deployment-reality-jul2026"
+      ],
+      "video": "out/2026-12-26/2026-12-26-explainer-robot-bubble.mp4"
+    },
+    {
+      "id": "2026-12-26-explainer-meta-glasses-ban",
+      "date": "2026-12-26",
+      "hook": "A court just pulled Meta's camera glasses off shelves",
+      "topic": "PRIVACY",
+      "title": "Dutch court pulls Meta's camera glasses off shelves",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+        "https://keyt.com/news/national-world/cnn-world/2026/12/24/dutch-court-orders-meta-to-stop-selling-smart-glasses-over-privacy-infringement",
+        "https://nos.nl/l/2645225",
+        "https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod",
+        "https://www.vrt.be/vrtnws/nl/2026/12/24/nederland-rechter-verkoop-brillen-meta/",
+        "https://itdaily.be/nieuws/werkplek/verbod-verkoop-meta-bril-nederland",
+        "https://www.gadgetreview.com/dutch-court-orders-meta-to-pull-smart-glasses-from-sale-in-the-netherlands"
+      ],
+      "video": "out/2026-12-26/2026-12-26-explainer-meta-glasses-ban.mp4"
+    },
+    {
+      "id": "2026-12-26-explainer-facestealer-chatbots",
+      "date": "2026-12-26",
+      "hook": "Four chatbots helped a $400 million stolen-face scheme",
+      "topic": "AI SECURITY",
+      "title": "WSJ: North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.ic3.gov/CSA/2026/261112.pdf",
+        "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
+        "https://www.ajupress.com/view/20261226132859930",
+        "https://letsdatascience.com/news/wsj-north-korean-facestealer-hackers-used-gemini-claude-chat-d51d8416",
+        "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
+        "https://cloud.google.com/blog/topics/threat-intelligence/unc1069-targets-cryptocurrency-ai-social-engineering"
+      ],
+      "video": "out/2026-12-26/2026-12-26-explainer-facestealer-chatbots.mp4"
     }
   ]
 }

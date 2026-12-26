@@ -2,6 +2,45 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-26 (nightly run, Saturday/Boxing Day, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "China's backflipping robots just hit a wall" (FT via To Vima, Dec 24; 36Kr Dec 1 ("at least 29" closures since 2025, from
+     IT Juzi/Qichacha data); Reuters via Insurance Journal + FMT; The Next Web/Morgan Stanley; Euronews; Anadolu; Pandaily). Facts: nearly 30
+     humanoid makers bankrupt/stopped in two years; 50,000+ shipments expected in 2026 (forecast), mostly shows/training/labs; Feb 2026 TV
+     gala; regulators slowed listings; investors hope to exit via mergers; FT VC quote (verbatim, attributed). Dropped: "<20% deployed"
+     (sources disagree), state spending and a stock debut % (one source / stock talk). No company named. Rubric ~72 (17/13/12/10/15/5).
+     69.0 s, -14.0 LUFS, style orb, 100% scenes. New: robot-gala.js, robot-street-dark.js, robot-shipping.js, humanoid-fumble.js, exit-merger.js.
+  2. (midday) "A court just pulled Meta's camera glasses off shelves" (Amsterdam District Court interim ruling Dec 24; Reuters via Cyprus
+     Mail; AP via NY1; CNN via KEYT; NOS; VRT; ITdaily; GadgetReview). Facts: immediate sales stop in NL; Consumentenbond, Offlimits, The
+     Firewall; EUR 100,000/day from Jan 18, capped at EUR 10M; discreet design + weak recording light; court rejected "users are to blame";
+     no AI training on recordings of people living in NL; interim, Meta "fundamentally disagrees", will appeal; ban stays meanwhile; owners
+     can keep wearing them. The court's own text (rechtspraak.nl) and SCMP returned 403. Dropped: EssilorLuxottica dismissal, sticker demo,
+     single-outlet quotes. Rubric ~84 (19/21/12/10/16/6). 65.9 s, -14.0 LUFS, style flow, 100% scenes. New: glasses-ban.js (6 modes, generic
+     camera-glasses helpers).
+  3. (evening) "Four chatbots helped a $400 million stolen-face scheme" (WSJ investigation ~Dec 25 via Aju Press + Let's Data Science
+     (counted as ONE source); FBI IC3 FLASH Nov 12; The Hacker News; Google GTIG Nov 2025 + Mandiant Feb 2026 on UNC1069 using Gemini;
+     IC3 lists UNC1069 among FaceStealer names). The chatbot claim is attributed to the Journal on screen and in the copy. The independent
+     support is Google's own reports of the same group on Gemini and THN on gen-AI use in the campaign. Scheme facts from FBI + THN: hijacked accounts, recorded
+     webcam played in fake calls, fake glitch "fix" = malware, 900+ videos seized, $400M+ in 18 months. WSJ-only, hedged: Anthropic/OpenAI
+     "reportedly" banned linked accounts; victims into December. Dropped: day counts, 1,400 victims (WSJ only), wallet screening/profiling.
+     Rubric ~83 (20/20/14/9/14/6). 69.1 s, -14.0 LUFS, style neural, 100% scenes. New: facestealer.js (6 modes).
+  Order: evening to FaceStealer (number shock + stolen-face trick anyone can picture); midday Meta glasses (you can be filmed unnoticed);
+  morning robots (business, weakest stakes).
+  Skipped: Amazon/OpenAI/Meta agent talks (FT "sources", single outlet), China data-for-AI rules (policy), Meta $100M news spend (Meta
+  already tonight + yesterday), King Charles / Pope / Altman agency ("X says"), Anthropic oversight-evasion study (covered 12-23 via METR),
+  EIM-1 resumes (covered 12-21), SpaceX orbital data centres (FCC approval was Nov 25, stale), AI pace-quitting (trend piece), Things app.
+  Variety note: the evening story is the third AI-hacking story in three nights (Microsoft 12-24, Korea customs 12-25). It was kept because
+  it's the strongest hook; watch PERFORMANCE for fatigue.
+  Lead review: claim tables vs scripts + post copy for all 3; contact sheets for all 3 (frame 0 in motion, safe area ok, Token's take
+  legible, dissolve to opening); ffprobe 1080x1920 30 fps; LUFS -14.0 x3. Nits accepted: Meta side pills ~920-940 px under zoom; some robot
+  decorative labels ~20 px; FaceStealer thumbnail background shows the "per the FBI" pill.
+  Packaging: `explainer --no-package` now exists and producers used it; lead ran `--no-render` per explainer in posting order, which wrote
+  the delivery blocks and ledger entries (no hand edits this time).
+  Drive: connector available; folder checked (no repeats); 3 docs filed by file reference from the scratchpad (FaceStealer doc content
+  verified). drive.json now spells emoji as [names], so nothing garbled.
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-26 holds all 3 MP4s + thumbnails + covers (checked).
+  Problems: several sites 403 (rechtspraak.nl, SCMP, BleepingComputer, Techmeme, Chatham House); producers used other outlets via WebFetch
+  only. Voice step warned of clipped samples after normalisation (2/14/15); true peak ~-3 dBTP.
+  Timings: fetch ~4 min (background); setup ~2 min; news 4 s; picks ~10 min; producers ~14-16 min in parallel; review + delivery ~10 min.
 - 2026-12-25 (nightly run, Friday/Christmas, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Meta's own staff wrote down the risk to websites" (Entrepreneur Media v. Meta, N.D. Cal., Doc 232 filed Dec 23 (primary);
      Meta's answer Doc 62; PPC Land; AI.info; Verge headline via Techmeme). Facts: less-redacted filing; internal Meta risk list quoted
