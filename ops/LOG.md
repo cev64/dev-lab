@@ -42,6 +42,11 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Timings: fetch ~3 min (background); setup ~1 min; news 2 s; picks ~15 min (thin news, several candidates failed on freshness);
   producers ~12-15 min in parallel, plus ~6 min for the Mind hook fix; review + delivery ~10 min.
   Improve: PR #101 merged (top BACKLOG item): voice.clean_say/tts_markup now handle multi-word *stress spans*; unit test; 74 tests OK.
+  Improve 2: PR #102 merged: promoted unknowns.js, bank-desk.js (payment-hack) and warning-poster.js (Mind) with neutral defaults and
+  `fit` 0.86. The engineer checked default and long-text stills for every mode and the lead looked at them (safe area ok). The payment-hack
+  clip re-rendered from the library modules with cues intact. Nits left: 12 px sheet title doesn't shrink; NOT REPORTED tags overlap the next
+  card slightly; default quote hold ~3 s. Not promoted: silent-cut.js, safety-desk.js, night-sofa.js, payment-raid.js (they stay in work/
+  tonight only).
 - 2026-12-26 (nightly run, Saturday/Boxing Day, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "China's backflipping robots just hit a wall" (FT via To Vima, Dec 24; 36Kr Dec 1 ("at least 29" closures since 2025, from
      IT Juzi/Qichacha data); Reuters via Insurance Journal + FMT; The Next Web/Morgan Stanley; Euronews; Anadolu; Pandaily). Facts: nearly 30
