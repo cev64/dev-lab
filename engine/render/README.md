@@ -1153,6 +1153,22 @@ header). Both take `fit` (default 0.86, same convention):
   with `reportLines`, window `disabledOn` stamped `disabled`) | caveat (`banned` windows stamped `banLabel`, victim
   tiles keep lighting up `still`, `month` pill))
 
+Caveat cards / forged orders drain an account / a public warning poster called for (added 2026-12-27; defaults are
+generic placeholders: "Who did it?" etc., "NOT REPORTED", "One company", "$ MILLIONS", "≈ AMOUNT in US dollars",
+"Organisation", "75%", "Survey, DATE", "Spokesperson"; pass the story's questions, names, verbatim quotes and
+published figures; cue params are narration words ("word#n") or seconds, without them fractions of the scene; "" hides
+a pill; every param and mode is in each file's header). All three take `fit` (default 0.86, same convention):
+- `unknowns.js` (the caveat beat: foggy night street, faceless hooded figure under a glowing `mark` "?" (`figure`
+  false hides it); 1-4 `items` question cards pop on `cues` (long text wraps to two lines); on endCue each gets a red
+  `tag` ("NOT REPORTED") and an accent `end` pill lands)
+- `bank-desk.js` (night bank hall: `sheet` order forms (red when `forged`) drop into the counter tray, a clerk stamps
+  them, the `tank` account drains as `symbol` coins pour down a chute; big red `amount` + `lossLabel` pill (lossCue),
+  then an accent `usd` pill + `usdSource` line (usdCue); `lights` adds festive bulbs)
+- `warning-poster.js` (night street billboard poster: `head`, phone, `warn` / `guide` icon rows, `tag` sticker
+  "PROPOSED"; modes call (a worker on a ladder pastes it up, `who` pill, rows tick in on warnCue / guideCue) | quote
+  (a passer-by reads it; `pct`% stat panel with `pctLabel` / `pctSource`, verbatim `quote` / `by` card only when
+  `quote` is given, `stamp` "CALLED FOR" on the poster (callCue), `month` calendar beside the board + `next` pill))
+
 Scenes with 3+ beats (`span`) use the beat boundaries as their phases; otherwise fractions of the duration.
 
 Sign-off (every explainer's last beat since 2026-10-27):
