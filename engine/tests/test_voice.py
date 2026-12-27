@@ -351,3 +351,11 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StressSpanTest(unittest.TestCase):
+    def test_multiword_stress_span_is_stripped_and_stressed(self):
+        self.assertEqual(V.clean_say("It was *not that* safe."), "It was not that safe.")
+        self.assertNotIn("*", V.clean_say("It's *still not* fixed, *really.*"))
+        self.assertEqual(V.tts_markup("It was *not that* safe."), "It was [not](+2) [that](+2) safe.")
+        self.assertEqual(V.clean_say("5 * 3 * 2"), "5 * 3 * 2")

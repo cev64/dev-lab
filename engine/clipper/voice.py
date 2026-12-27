@@ -185,16 +185,19 @@ def caption_tokens(say: str) -> list[str]:
 
 _ABBREV = re.compile(r"(?:\b(?:[A-Za-z]\.){1,3}|\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|Inc|Co|Corp|Ltd|vs|etc|No)\.)$")
 _EMPH = re.compile(r"\*([^*\s]+)\*")
+_EMPH_SPAN = re.compile(r"\*([^*\s][^*\n]*?[^*\s])\*")   # *two words*: stress each word (2026-12-27)
 _CLOSERS = "\"')”’»)]*"
 
 
 def clean_say(say: str) -> str:
     """Narration text without cadence markup: what captions, the delivery note and WER see."""
-    return " ".join(_EMPH.sub(r"\1", say).replace("|", " ").split())
+    return " ".join(_EMPH_SPAN.sub(r"\1", _EMPH.sub(r"\1", say)).replace("|", " ").split())
 
 
 def tts_markup(text: str) -> str:
-    """Cadence markup -> misaki input: *word* -> [word](+2) (stress it). `|` is handled by the caller."""
+    """Cadence markup -> misaki input: *word* -> [word](+2) (stress it); *two words* stresses each word.
+    `|` is handled by the caller."""
+    text = _EMPH_SPAN.sub(lambda m: " ".join(f"*{w}*" for w in m.group(1).split()), text)
     return _EMPH.sub(lambda m: f"[{m.group(1).rstrip('.,!?;:')}](+2){m.group(1)[len(m.group(1).rstrip('.,!?;:')):]}", text)
 
 
