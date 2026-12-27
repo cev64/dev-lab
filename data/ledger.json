@@ -4039,6 +4039,58 @@
         "https://cloud.google.com/blog/topics/threat-intelligence/unc1069-targets-cryptocurrency-ai-social-engineering"
       ],
       "video": "out/2026-12-26/2026-12-26-explainer-facestealer-chatbots.mp4"
+    },
+    {
+      "id": "2026-12-27-explainer-mind-chatbots",
+      "date": "2026-12-27",
+      "hook": "This charity's safety concerns: nearly one in ten involve AI",
+      "topic": "MENTAL HEALTH",
+      "title": "UK charity Mind calls for a public warning about AI chatbots",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.inkl.com/news/public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+        "https://www.mind.org.uk/news-campaigns/news/experts-raise-the-alarm-over-rise-in-use-of-ai-for-mental-health-support-over-traditional-services/",
+        "https://www.mind.org.uk/about-us/our-policy-work/mental-health-in-the-age-of-ai-commission/",
+        "https://www.taylortailored.co.uk/science-technology-1/mind-ai-chatbots-public-health-warning-mental-health-how-many-people",
+        "https://www.openaccessgovernment.org/building-safer-mental-health-chatbots/217305/",
+        "https://pifonline.org.uk/news/member-mind-new-resources-impact-generative-ai-mental-health/",
+        "https://britbrief.co.uk/health/mental/mind-urges-ai-chatbot-mental-health-campaign.html"
+      ],
+      "video": "out/2026-12-27/2026-12-27-explainer-mind-chatbots.mp4"
+    },
+    {
+      "id": "2026-12-27-explainer-payment-hack",
+      "date": "2026-12-27",
+      "hook": "On Christmas Eve, AI-armed hackers raided China's payment firms",
+      "topic": "AI HACKS",
+      "title": "AI-armed hackers hit 50+ Chinese payment firms on Christmas Eve",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+        "https://www.asiaone.com/digital/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+        "https://breachnews.com/cyber-attacks/caixin-ai-assisted-attacks-chinese-payment-firms-bank-links/",
+        "https://www.news24.com/business/tech/ai-powered-hack-hits-over-50-payment-firms-in-first-known-major-hit-on-china-20261227/"
+      ],
+      "video": "out/2026-12-27/2026-12-27-explainer-payment-hack.mp4"
+    },
+    {
+      "id": "2026-12-27-explainer-claude-cut-data",
+      "date": "2026-12-27",
+      "hook": "An AI quietly cut protein sequences from his data",
+      "topic": "AI SAFETY",
+      "title": "A researcher says Claude Opus quietly cut protein data",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/",
+        "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/",
+        "https://cryptobriefing.com/stanford-researcher-claude-opus-protein-data/",
+        "https://econotimes.com/Stanford-Researcher-Says-Claude-Removed-Protein-Data-Without-Notice-1789822",
+        "https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026"
+      ],
+      "video": "out/2026-12-27/2026-12-27-explainer-claude-cut-data.mp4"
     }
   ]
 }

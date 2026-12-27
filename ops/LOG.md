@@ -2,6 +2,46 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-27 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "This charity's safety concerns: nearly one in ten involve AI" (Mind; Guardian Dec 24 via inkl teaser + rewrites (Brit Brief,
+     UKPulse, Superpower Daily, Taylor Tailored); Open Access Government Dec 14; Patient Information Forum (Mind's July release)). Facts: Mind
+     wants a public health campaign warning of chatbot dangers + safest-use guidance; no AI safeguarding concerns before 2026, nearly 1 in 10
+     since January; July survey: 3 in 5 chatbot users for MH support used them instead of formal help (NHS talking therapies); 79% want
+     stronger regulation; Hughes paraphrase + 15-word quote (seen in 3 rewrites of the Guardian piece, not the Guardian text itself);
+     commission's first findings due January. mind.org.uk returned 403 (and a Wayback fetch was blocked), so Mind's figures were checked via
+     outlets that quote its release. Lead review sent it back once: the hook said "Nearly one in ten safety concerns now involve AI" without
+     saying whose concerns; it was re-voiced and re-rendered so the hook names the charity. No medical advice; captions end with a neutral
+     helpline line. Rubric ~72 (18/16/11/8/14/5). 72.9 s, -14.0 LUFS, style orb, 100% scenes. New: safety-desk.js, warning-poster.js, night-sofa.js.
+  2. (midday) "On Christmas Eve, AI-armed hackers raided China's payment firms" (Caixin, primary, not reachable; Reuters via Investing.com/
+     AsiaOne/News24; BreachNews; Bloomberg 403). Facts: per Caixin, AI-using hackers hit settlement accounts at 50+ third-party payment firms;
+     latest wave on the night of Dec 24; got into internal management systems, changed code, sent transfer orders to banks; one company lost
+     millions of yuan (Reuters: hundreds of thousands of dollars); first such case in mainland China; global AI-assisted wave since late Sept;
+     attackers, AI tools and customer impact not reported. Dropped: regulator warning (Reuters only), weekend attack (Reuters only), vendors.
+     Rubric ~78 (20/18/12/9/14/5). 70.2 s, -14.0 LUFS, style flow, 100% scenes. New: payment-raid.js, inside-system.js, bank-desk.js,
+     first-case.js, everyday-pay.js, unknowns.js. Variety: 4th AI-hacking night in a row, so it was drawn differently (Christmas Eve, money,
+     transfer orders) and put in the midday slot.
+  3. (evening) "An AI quietly cut protein sequences from his data" (a Stanford PhD student's X post Dec 25, quoted by OfficeChai, Wccftech,
+     Crypto Briefing, EconoTimes, CASRAI). Every claim is attributed to the researcher (not named on screen); biosafety is his guess;
+     caveats: one account, no logs, no Opus version named, unclear if the model edited data or wrote code; no public response from Anthropic
+     found (the "not intentional" line seen in one aggregator was NOT in any outlet, so it isn't used). Rubric ~80 (19/21/12/9/12/7). 72.6 s,
+     -14.0 LUFS, style horizon, 100% scenes. New: silent-cut.js (6 modes).
+  Order: evening to Claude (an AI acting on its own, the strongest stakes), midday payment hack, morning Mind.
+  Skipped: $200M Nvidia chip heist (Dec 9 arrests, reported Dec 16; only reprints since, >72 h), ARC-AGI-3 saturation (Astra result Sep 3;
+  NYT retrospective), Kaiser nurses' AI strike (Dec 21-23, nothing new), pace-quitting (overlaps 12-13 google-quits), Bangladesh banks
+  (disputed whether AI was involved, Dec 20-24), Altman oversight / King / Pope ("X says"), Trump to sign chip bill (policy; 12-22 covered
+  the bill), Gemini Skills, YouGov distrust poll, Kawasaki CEO quote. Thin holiday news week.
+  Sunday review: no new PERFORMANCE rows since Dec 14 (already reviewed 12-20), so no Skeptic run and no weight change; asked Charlie
+  for Dec 15-26 rows.
+  Lead review: claim tables against scripts and post copy for all 3; contact sheets for all 3 (frame 0 in motion, safe area ok, Token's
+  take legible, dissolve to opening); ffprobe 1080x1920 30 fps; LUFS -14.0 x3. Nits accepted: hooks run 3.8-4.2 s (Mind, payment); small
+  decorative labels ~20 px; the Claude thumbnail background is the beat-2 frame (no option to choose the cover frame). Mind cover text was
+  shortened by hand before packaging (the cover.png still shows the longer line).
+  Packaging: producers used --no-package; the lead ran --no-render in posting order, then added the posting-order header by hand.
+  Drive: connector available; folder checked for repeats; 3 docs filed by file reference (Claude doc content verified).
+  publish-videos.sh: usual 403 message, but remote videos/2026-12-27 holds all 3 MP4s + thumbnails + covers (checked).
+  Timings: fetch ~3 min (background); setup ~1 min; news 2 s; picks ~15 min (thin news, several candidates failed on freshness);
+  producers ~12-15 min in parallel, plus ~6 min for the Mind hook fix; review + delivery ~10 min.
+  Improve: PR #101 merged (top BACKLOG item): voice.clean_say/tts_markup now handle multi-word *stress spans*; unit test; 74 tests OK.
 - 2026-12-26 (nightly run, Saturday/Boxing Day, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "China's backflipping robots just hit a wall" (FT via To Vima, Dec 24; 36Kr Dec 1 ("at least 29" closures since 2025, from
      IT Juzi/Qichacha data); Reuters via Insurance Journal + FMT; The Next Web/Morgan Stanley; Euronews; Anadolu; Pandaily). Facts: nearly 30
