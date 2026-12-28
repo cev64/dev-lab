@@ -4091,6 +4091,64 @@
         "https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026"
       ],
       "video": "out/2026-12-27/2026-12-27-explainer-claude-cut-data.mp4"
+    },
+    {
+      "id": "2026-12-28-explainer-megaspeed-servers",
+      "date": "2026-12-28",
+      "hook": "Singapore just charged a company over 576 AI servers",
+      "topic": "CHIPS",
+      "title": "Singapore charges Megaspeed over 576 Nvidia H800 servers",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "https://www.kpbs.org/news/international/2026/12/27/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+        "https://www.sbs.com.au/news/article/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-ai-chips/vxfpemsoy",
+        "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+      ],
+      "video": "out/2026-12-28/2026-12-28-explainer-megaspeed-servers.mp4"
+    },
+    {
+      "id": "2026-12-28-explainer-deepspace-love",
+      "date": "2026-12-28",
+      "hook": "Players spent over a billion dollars on cartoon boyfriends",
+      "topic": "AI ROMANCE",
+      "title": "Love and Deepspace: $1B+ on cartoon boyfriends, now AI chatbots",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.businesstoday.in/technology/story/ai-boyfriends-are-getting-real-attention-and-people-are-paying-for-them-heres-why-575334-2026-12-24",
+        "https://mobilegamer.biz/data-digest-love-and-deepspace-hits-1bn-pokemon-tcg-tops-200m-installs-plus-fresh-funding-and-financial-news/",
+        "https://www.yahoo.com/news/articles/more-game-virtual-boyfriends-win-010400875.html",
+        "https://kr-asia.com/the-women-falling-in-love-with-ai-and-how-otome-game-makers-profit-from-it",
+        "https://www.techmeme.com/261228/p3#a261228p3"
+      ],
+      "video": "out/2026-12-28/2026-12-28-explainer-deepspace-love.mp4"
+    },
+    {
+      "id": "2026-12-28-explainer-hospital-paper",
+      "date": "2026-12-28",
+      "hook": "Florida hospital staff went back to pen and paper",
+      "topic": "CYBERATTACK",
+      "title": "Orlando Health cyberattack sends hospital staff back to pen and paper",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+        "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+        "https://chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
+        "https://wdbo.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A",
+        "https://www.wdbo.com/news/local/group-chat-reveals-cyberattack-widespread-disruptions-orlando-health/VGPJE33PGJDE5KYIBWGXCQ4WNY/",
+        "https://www.wdbo.com/news/local/orlando-health-patients-turned-away-appointments-cyber-event-enters-third-day/APNVFDWGJZC4NAA2ZNBOSUON4Y/",
+        "https://mynews13.com/fl/orlando/news/2026/12/23/orlando-health-offers-few-answers-as-cyber-event-stretches-into-third-day",
+        "https://healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/",
+        "https://www.medicaldaily.com/orlando-health-cyber-event-delays-surgeries-appointments-482729",
+        "https://hipaajournal.com/orlando-health-cyber-incident",
+        "https://hipaajournal.com/weaponized-artex-pen-testing-framework-attacks-healthcare/",
+        "https://www.secureworld.io/industry-news/fbi-artex-flash-ai-attacks"
+      ],
+      "video": "out/2026-12-28/2026-12-28-explainer-hospital-paper.mp4"
     }
   ]
 }
