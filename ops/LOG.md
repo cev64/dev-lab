@@ -2,6 +2,37 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-28 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Singapore just charged a company over 576 AI servers" (Singapore Police Force release Dec 28; CNBC; AP via KPBS;
+     SBS/Reuters; Al Jazeera). Charges, not convictions: Megaspeed allegedly conspired with Aperia in 2024 to transfer 576 Nvidia H800
+     servers (512 Dell + 64 Asus) worth $161.84M to Superphi; benefits-of-crime law, not US export rules; 7th company charged; named in
+     a US probe but not charged there; lawyer declined to comment; back in court Feb 22. Lead checked the US-probe lines against AP.
+     Rubric ~76 (20/12/13/9/19/3). 69.7 s, -14.0 LUFS, style flow, 100% scenes. New: server-charges.js (hook/chain/count/trail/probe/caveat).
+  2. (midday) "Players spent over a billion dollars on cartoon boyfriends" (Love and Deepspace; Bloomberg via Business Today Dec 24,
+     MobileGamer.biz (AppMagic), Reuters/Yahoo, KrASIA). AppMagic: >= $1B player spend; 80M downloads since the Jan 2024 launch; women
+     building custom chatbots (ChatGPT, DeepSeek) from characters; one anonymous woman 3-4 h/day, $20/month. Bloomberg original not read
+     (Techmeme 403). No game art or characters shown. "Otome" cut from narration (Kokoro says "autumn"). Rubric ~79 (18/18/13/9/15/6).
+     64.3 s (176 words), -14.0 LUFS, style orb, 100% scenes. New: otome-sofa.js (hook/game/numbers/chatbot/hours/caveat).
+  3. (evening) "Florida hospital staff went back to pen and paper" (Orlando Health; Spectrum News 13, FOX 35, WFTV/WDBO, Chief Healthcare
+     Executive, Healthcare Dive, Medical Daily, HIPAA Journal, SecureWorld). Attack Monday Dec 21; systems taken offline; no Epic access,
+     paper charting; Orlando Health statement: defending against "Artex, an AI-enabled hacking tool" (lead verified on Spectrum); FBI flash
+     Nov 13, 1,600+ exposed consoles; phones/MyChart down, some surgeries delayed; data-theft claim unconfirmed (group not named).
+     BleepingComputer 403, not cited; the Bitdefender "patients diverted" lead was a 2023 Tallahassee story, dropped. Rubric ~87
+     (19/22/12/10/18/6). 69.0 s, -14.0 LUFS, style horizon, 100% scenes. New: hospital-outage.js, artex-kit.js.
+  Order: evening Orlando Health (already happened to patients and staff), midday Love and Deepspace, morning Megaspeed.
+  Skipped: China cuts 12,000 degrees (figures from June 2026; CNN retrospective), Mistral Vibe sandbox breach (would be a 2nd security
+  story tonight), AI-safety talent war (inside baseball), Gemini crypto guardrails, China draft AI bill and Trump chip bill (policy),
+  YouGov poll (skipped 12-27), HK IPO slump, Venice AI profile, CDS on AI bonds. Holiday news week, thin.
+  Lead review: claim tables vs scripts and post copy for all 3; contact sheets for all 3 (frame 0 in motion, safe area ok, Token's take
+  legible, dissolve to opening); 1080x1920 30 fps; -14.0 LUFS x3. Nits accepted: Megaspeed hook ~3.8 s ("576" spoken long); hospital
+  quote panel covers the H sign; hospital caveat pill lands ~2 s early; clipped-sample warnings (true peak ~-3 dBTP).
+  Packaging: producers used --no-package; lead ran --no-render in posting order (ledger: 3 entries) and added the order header.
+  Drive: connector available; no matching titles; 3 docs filed by file reference from a path inside the repo (refs from /tmp/claude-0
+  were refused); one doc read back OK; emoji are names in drive.json, so nothing garbled.
+  Problems: setup hit a Hugging Face 429 on the whisper model check; re-ran setup after ~1 min, OK. The videos/2026-12-28 backup push
+  was refused by the network policy (HTTP 403) while the main push worked; not retried. The MP4s reached Charlie only in chat tonight.
+  Timings: setup ~4 min (incl. 429 retry), news 2 s, producers 13-14 min in parallel, lead review + packaging ~10 min.
+  Improve: skipped (branch pushes other than main look blocked tonight); scene promotions backlogged.
 - 2026-12-27 (nightly run, Sunday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "This charity's safety concerns: nearly one in ten involve AI" (Mind; Guardian Dec 24 via inkl teaser + rewrites (Brit Brief,
      UKPulse, Superpower Daily, Taylor Tailored); Open Access Government Dec 14; Patient Information Forum (Mind's July release)). Facts: Mind

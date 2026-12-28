@@ -4,6 +4,7 @@ The nightly run first delivers the 3 explainers. With leftover time it ships ONE
 (on a branch + PR), verified with a render. Re-rank on Sundays. (Podcast-clip items are parked with that track.)
 
 ## Next
+- [ ] (2026-12-28) Promote hospital-outage.js (nurses station OFFLINE monitors, paper charts, waiting room, surgery board), artex-kit.js (misused pen-test tool + FBI notice + exposed-console grid), server-charges.js (A->B->C transfer, server counts, evidence board, case shelf, charges-not-convictions) and otome-sofa.js (companion/romance app). work/ is not committed; re-derive from the videos if lost. Also: Kokoro says "otome" as "autumn" (pronunciation entry in voice.py).
 - [ ] (2026-12-27) Promote silent-cut.js ("an AI quietly changed the data": belt + scissors, inspect/MISSING, refusal-vs-silent split) and safety-desk.js / night-sofa.js. work/ is not committed, so re-derive them from the videos/2026-12-27 MP4 if the work/ copies are gone. Library nits: unknowns tags overlap the next card; bank-desk sheet title fixed at 12 px.
 - [ ] (2026-12-27) Thumbnail: let script.json pick the background frame (e.g. `thumbnail.at` seconds); the auto pick used a beat-2 frame for claude-cut-data.
 - [x] (done 2026-12-27, PR #101) (2026-12-20) voice.py/caption cleaner: `*two words*` stress markup leaks "*" into captions (only single-word `*x*` is stripped); strip multi-word spans or reject them in `voice`.
