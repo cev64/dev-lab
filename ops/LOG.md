@@ -2,6 +2,41 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-29 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Claude's desktop app quietly scanned some people's computers" (Anthropic Claude Help Center notice, read by the lead;
+     TokenPost; RuntimeWire; Sulat; Crypto Briefing; XenoSpectrum). Facts from the notice: test ran in Claude Desktop Dec 15-27; < 10% of
+     Free/Pro/Max/Ultra accounts; machine IDs, serial numbers, CPU/memory/disk, VPN/proxy, employer/school-managed; aim: mass-made fake
+     accounts that get resold; code "broader than the test required"; update removes it; data being deleted (legal exceptions); did not read
+     chats; iOS/Android similar test switched off, code removed in coming updates. Dropped: keypress/open-port claims (Tom's Hardware, body
+     unread), telemetry-opt-out claim (one developer), "spyware". Rubric ~78 (19/18/12/9/16/4). 68.8 s, -14.0 LUFS, style neural, 100% scenes.
+     New: device-check.js (hook/story/parts/farm/removed/phones).
+  2. (midday) "Type an app idea into ChatGPT, watch it appear" (OpenAI Help Center "Using Codex Cloud" (primary); 9to5Mac Dec 28;
+     SiliconANGLE Dec 28, which cites OpenAI directly). Live iPhone/iPad previews in Codex Cloud beside the chat; no Xcode setup; runs in a
+     browser; link doesn't install; Mac + Xcode needed to build/sign/install; Plus/Pro/Business with Codex Cloud access; no Android/Watch
+     previews; "part of SwiftUI" hedged as "reports say" (not on the help page). Picked per Tik's read: named ChatGPT launches people can try do
+     best at midday. Rubric ~71 (19/12/10/10/16/4). 67.3 s, -14.0 LUFS, style flow, 100% scenes. New: app-preview.js.
+  3. (evening) "Over $700 for a test she never had" (KFF Health News / Washington Post Dec 26 via dnyuz reprint; AI Weekly summary; UCSF study
+     in JAMA Network Open via Healthcare Dive + Healthcare Brew; STAT Apr 8; Doximity 2026 report). Lead judgment on rule 2b: the patient's
+     $700+ / prenatal-test / zeroed-out details come from ONE investigation (KFF and WaPo are one source), so they are attributed on screen
+     ("Per KFF Health News") and in the copy, with cause hedged ("Unclear"), as with FaceStealer (12-26). The broader facts (~1/3 of doctors use
+     scribes, $3,044 per doctor per year revenue, no rise in denials, insurers pushing back) have >= 2 independent sources. No patient or
+     health-system names; no advice. Rubric ~83 (19/22/13/9/14/6). 68.9 s, -14.0 LUFS, style horizon, 100% scenes. New: scribe-bill.js.
+  Order: evening scribes (money that already hit a patient), midday Codex (launch to try), morning Claude device check.
+  Skipped: Trump lets AI chip export bill become law (policy; 12-22 covered the bill), Robbyant $840M Series A (robots covered 12-26; money
+  only), China military robot procurement (WSJ; robots again), Rein Security vs Amazon Health AI (FT only; couldn't confirm), Ohio State
+  "AI first" curriculum (WSJ feature), Opus 5.6 invents rules (covered 12-27), chatbots abandon medical advice study (covered 12-25
+  chatbot-caves), AI cake designs (no fresh dated coverage), NK crypto hacks (overlaps 12-26 FaceStealer).
+  PERFORMANCE: Tik's 12-28 read applied: a try-it-yourself ChatGPT launch at midday; concrete stakes (money) in the evening instead of a
+  lawsuit; comment questions answerable in one word ("Yes or no", "One word").
+  Lead review: read the Anthropic notice myself against the device-check script; claim tables for all 3; contact sheets for all 3 (frame 0
+  in motion, safe area ok, Token's take legible, dissolve to opening); 1080x1920 30 fps; -14.0 LUFS x3. Nits accepted: Codex chat bubbles
+  ~27 px; device-check thumbnail has a pill peeking behind the hook card; scribe voice warned of clipped samples (peak -2.9 dBFS).
+  Packaging: producers used --no-package; lead ran --no-render in posting order (3 ledger entries) and added the posting-order header.
+  Drive: connector available; no matching titles; 3 docs filed by file reference from work/drive/ (scribe doc read back OK; create_file
+  reports fileSize 1 but the content is there).
+  Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2026-12-29 holds all 3 MP4s + thumbnails + covers (checked), and
+  videos/2026-12-28 exists too, so last night's NEEDS-CHARLIE item was removed (the 403 message is misleading; check ls-remote).
+  Timings: fetch ~4 min (background); setup ~1 min; news 14 s; picks ~10 min; producers ~10-12 min in parallel; review + delivery ~10 min.
 - 2026-12-28 (nightly run, Monday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Singapore just charged a company over 576 AI servers" (Singapore Police Force release Dec 28; CNBC; AP via KPBS;
      SBS/Reuters; Al Jazeera). Charges, not convictions: Megaspeed allegedly conspired with Aperia in 2024 to transfer 576 Nvidia H800

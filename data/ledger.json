@@ -4149,6 +4149,57 @@
         "https://www.secureworld.io/industry-news/fbi-artex-flash-ai-attacks"
       ],
       "video": "out/2026-12-28/2026-12-28-explainer-hospital-paper.mp4"
+    },
+    {
+      "id": "2026-12-29-explainer-claude-device-check",
+      "date": "2026-12-29",
+      "hook": "Claude's desktop app quietly scanned some people's computers",
+      "topic": "PRIVACY",
+      "title": "Claude Desktop ran a hidden device-check test on some accounts",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.tokenpost.com/news/technology/83316",
+        "https://runtimewire.com/article/anthropic-removes-claude-desktop-fraud-prevention-test-that-collected-device",
+        "https://news.sulat.com/2026/12/29/anthropic-device-check-explained/",
+        "https://cryptobriefing.com/anthropic-removes-claude-desktop-anti-fraud-code/",
+        "https://xenospectrum.com/en/claude-desktop-device-check-test/"
+      ],
+      "video": "out/2026-12-29/2026-12-29-explainer-claude-device-check.mp4"
+    },
+    {
+      "id": "2026-12-29-explainer-codex-iphone-preview",
+      "date": "2026-12-29",
+      "hook": "Type an app idea into ChatGPT, watch it appear",
+      "topic": "CODEX",
+      "title": "Codex Cloud now previews iPhone apps you describe in ChatGPT",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+        "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+      ],
+      "video": "out/2026-12-29/2026-12-29-explainer-codex-iphone-preview.mp4"
+    },
+    {
+      "id": "2026-12-29-explainer-ai-scribe-bills",
+      "date": "2026-12-29",
+      "hook": "Over $700 for a test she never had",
+      "topic": "AI SCRIBES",
+      "title": "AI scribes and surprise medical bills",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://dnyuz.com/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-for-patients/",
+        "https://www.healthcaredive.com/news/Study-AI-scribes-boost-physician-productivity-increase-revenue/879731/",
+        "https://www.healthcare-brew.com/stories/the-benefits-and-hidden-costs-of-ai-scribes",
+        "https://www.statnews.com/2026/04/08/insurers-providers-agree-ai-scribes-raise-health-care-costs/",
+        "https://www.doximity.com/reports/state-of-ai-medicine-report/2026",
+        "https://aiweekly.co/alerts/mass-general-optum-ai-scribes-trigger-surprise-patient-bills"
+      ],
+      "video": "out/2026-12-29/2026-12-29-explainer-ai-scribe-bills.mp4"
     }
   ]
 }
