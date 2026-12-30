@@ -2,6 +2,35 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-30 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "A fake US cop on video, demanding your money" (Philippine NBI raid on an Angeles City scam hub, Tue Dec 22; Philstar Dec 25,
+     Taipei Times Dec 30 (read by the lead), Manila Standard (403; verified from search text only)). Allegations only: 6 Taiwanese arrested,
+     22 rescued (14 Filipinos + 8 from Nigeria/Uganda/Ghana/Cameroon), deepfaked US officials and Washington police on video calls, workers
+     lured with call-center jobs, IDs taken, possible anti-trafficking charges. Lead fix: Taipei Times says FCC officials and Philstar says FBI,
+     so "FBI agents" became "US officials" (script, pill, post copy) and passports became "ID papers"; re-voiced and re-rendered. "7th operation"
+     and Taiwan's response were cut (single source). Rubric ~76 (14/20/13/10/13/6). 68.5 s, -14.0 LUFS, style orb, 100% scenes. New: fake-cop-call.js.
+  2. (midday) "Your PlayStation gameplay can now train Sony's AI" (Sony PlayStation privacy policy v10 (primary); Push Square; IBTimes UK; PPC
+     Land). The policy allows "developing and training artificial intelligence..."; it auto-collects gameplay recordings, trophies and menu
+     navigation; reports say v10 took effect Sept 29 but the email came around Christmas and said "no action is needed"; none of the 7
+     privacy choices is about AI training. The Verge was the lead but couldn't be fetched, so it is dropped from the credits. Rubric ~74
+     (18/16/12/9/15/4). 66.3 s, -14.0 LUFS, style flow, 100% scenes. New: console-feed.js, late-notice.js.
+  3. (evening) "Someone copied Google's Gemini code over Christmas" (Google blog post Dec 29 (primary, read verbatim); Engadget; The National;
+     Guardian feed summary). Intrusion Dec 24-25 into a standalone cloud testing environment via an employee-credential weakness; copies of
+     code from Gemini 4 Hydrogen and Carbon; access blocked; no sign of tampering or of access to customer, user or training data; working with
+     law enforcement. Rubric ~84 (20/18/15/9/17/5). 66.4 s, -14.0 LUFS, style horizon, 100% scenes. New: testlab-heist.js.
+  Order: evening Gemini hack (concrete, already happened), midday PlayStation (a named product people search), morning scam hub.
+  Skipped: Gate of the Era smuggled B200s (FT only; chips covered 12-28), smugglers' data-center arson pitch (The Information only), Meta AI
+  chief recording (a "person says" story with a slur), Congress AI hearing (policy), Oracle $15.7B Broadcom loan and Google vs Nvidia chip
+  volumes (inside baseball), OpenAI Foundation $1B (FT only), Opus 5.6 30-day retention (inside baseball; Anthropic covered 12-29), FCA/HSBC
+  AI-agent banking warnings (Nov 26 / Dec 16, stale).
+  Lead review: claim tables checked against the scripts; Taipei Times read myself; contact sheets for all 3 (cold open moving at frame 0,
+  safe area ok, loop dissolve); 1080x1920 30 fps; -14.0 LUFS x3. The voice step warned about clipped samples on all 3 (true peak about -3 dBTP).
+  Packaging: producers used --no-package with renders serialized by flock; the lead ran --no-render in posting order and added the header.
+  Drive: connector available; no 12-30 titles; 3 docs filed by file reference from work/drive/.
+  Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2026-12-30 holds all 3 MP4s, thumbnails and covers (checked).
+  Note: last night's data commit (a33ee34) reached main after all (the start-of-run fetch was slow, about 10 min).
+  Timings: fetch ~10 min (background); setup ~1 min; news 3 s; picks ~8 min; producers ~10-13 min in parallel, plus a 5 min scam re-render;
+  review and delivery ~10 min.
 - 2026-12-29 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Claude's desktop app quietly scanned some people's computers" (Anthropic Claude Help Center notice, read by the lead;
      TokenPost; RuntimeWire; Sulat; Crypto Briefing; XenoSpectrum). Facts from the notice: test ran in Claude Desktop Dec 15-27; < 10% of

@@ -4200,6 +4200,54 @@
         "https://aiweekly.co/alerts/mass-general-optum-ai-scribes-trigger-surprise-patient-bills"
       ],
       "video": "out/2026-12-29/2026-12-29-explainer-ai-scribe-bills.mp4"
+    },
+    {
+      "id": "2026-12-30-explainer-deepfake-fbi-scam",
+      "date": "2026-12-30",
+      "hook": "A fake US cop on video, demanding your money",
+      "topic": "DEEPFAKES",
+      "title": "Deepfake 'US cops' scam hub raided in the Philippines",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.philstar.com/headlines/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga",
+        "https://taipeitimes.com/News/taiwan/archives/2026/12/30/2003870332",
+        "https://manilastandard.net/news/314834602/nbi-rescues-22-from-scam-hub-based-in-pampanga.html"
+      ],
+      "video": "out/2026-12-30/2026-12-30-explainer-deepfake-fbi-scam.mp4"
+    },
+    {
+      "id": "2026-12-30-explainer-playstation-ai-data",
+      "date": "2026-12-30",
+      "hook": "Your PlayStation gameplay can now train Sony's AI",
+      "topic": "PRIVACY",
+      "title": "Sony's PlayStation privacy policy now allows AI training",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+        "https://www.ibtimes.co.uk/sony-playstation-player-data-ai-training-privacy-policy-1841438",
+        "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/",
+        "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ],
+      "video": "out/2026-12-30/2026-12-30-explainer-playstation-ai-data.mp4"
+    },
+    {
+      "id": "2026-12-30-explainer-gemini-code-theft",
+      "date": "2026-12-30",
+      "hook": "Someone copied Google's Gemini code over Christmas",
+      "topic": "GOOGLE GEMINI",
+      "title": "Google says an attacker copied code from two Gemini 4 models over Christmas",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+        "https://www.thenationalnews.com/future/technology/2026/12/29/google-hack-gemini-4-hydrogen-carbon-exfiltration/",
+        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+      ],
+      "video": "out/2026-12-30/2026-12-30-explainer-gemini-code-theft.mp4"
     }
   ]
 }
