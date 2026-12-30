@@ -29,6 +29,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 12-30 titles; 3 docs filed by file reference from work/drive/.
   Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2026-12-30 holds all 3 MP4s, thumbnails and covers (checked).
   Note: last night's data commit (a33ee34) reached main after all (the start-of-run fetch was slow, about 10 min).
+  Improve: PR #104 merged: 4 scenes added to the library (378 -> 382: testlab-heist, console-feed, late-notice, fake-cop-call), with
+  generic defaults (fake-cop-call had story place/nationality/agency defaults, replaced) and README entries; verified with default-param stills.
   Timings: fetch ~10 min (background); setup ~1 min; news 3 s; picks ~8 min; producers ~10-13 min in parallel, plus a 5 min scam re-render;
   review and delivery ~10 min.
 - 2026-12-29 (nightly run, Tuesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
