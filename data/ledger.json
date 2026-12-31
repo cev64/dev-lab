@@ -4248,6 +4248,63 @@
         "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
       ],
       "video": "out/2026-12-30/2026-12-30-explainer-gemini-code-theft.mp4"
+    },
+    {
+      "id": "2026-12-31-explainer-nsa-lock-list",
+      "date": "2026-12-31",
+      "hook": "The NSA just named the locks at risk.",
+      "topic": "ENCRYPTION",
+      "title": "The NSA just named the encryption most at risk after AI labs' math discoveries",
+      "followUp": true,
+      "format": "v2",
+      "sources": [
+        "https://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+        "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+        "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
+        "https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/"
+      ],
+      "video": "out/2026-12-31/2026-12-31-explainer-nsa-lock-list.mp4"
+    },
+    {
+      "id": "2026-12-31-explainer-grok-claude-homework",
+      "date": "2026-12-31",
+      "hook": "One AI was reportedly copying another AI's homework.",
+      "topic": "AI DRAMA",
+      "title": "Grok reportedly trained on Claude's answers",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm",
+        "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+        "https://finance.yahoo.com/technology/ai/articles/musk-cut-off-claude-ai-184608368.html",
+        "https://finance.yahoo.com/technology/ai/articles/elon-musk-clarifies-cut-off-203857388.html",
+        "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
+        "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
+        ""
+      ],
+      "video": "out/2026-12-31/2026-12-31-explainer-grok-claude-homework.mp4"
+    },
+    {
+      "id": "2026-12-31-explainer-california-feed-law",
+      "date": "2026-12-31",
+      "hook": "California kids under sixteen lose their algorithm January first",
+      "topic": "CALIFORNIA FEED LAW",
+      "title": "Judge lets California's under-16 feed law start: TikTok, Instagram, YouTube lose the algorithm for kids",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+        "https://www.usnews.com/news/top-news/articles/2026-12-30/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law",
+        "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
+        "https://www.thebrief.news/en/standard/article/53756/judge-clears-way-for-california-teen-social-media-law",
+        "https://www.kqed.org/news/12108703/google-meta-and-tiktok-sue-to-block-california-law-curbing-addictive-social-media-for-kids",
+        "https://techcrunch.com/?p=3185648",
+        "https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/"
+      ],
+      "video": "out/2026-12-31/2026-12-31-explainer-california-feed-law.mp4"
     }
   ]
 }

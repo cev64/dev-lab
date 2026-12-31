@@ -2,6 +2,41 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2026-12-31 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "The NSA just named the locks at risk." FOLLOW-UP to the Dec 4/6/9 encryption stories. Sources: the Dec 30 USG follow-up joint
+     statement on PQC (ODNI, ONCD, NSA, CISA, NIST; read by the lead on nist.gov), NIST CSRC, CISA Dec 2, Nextgov/FCW, The Hacker News,
+     Interesting Engineering, ITdaily. Facts: DSA, deprecated Diffie-Hellman groups and pairing-based crypto "most vulnerable", mitigate
+     immediately; prime-field curves other than P-384/P-521 (P-256, Ed25519) move quickly; NIST ends new uses of the smaller curves after
+     2027 (was 2035); "Our assessment has not changed" + Dec 2 "no immediate and widespread threat". Hook changed from "locks AI can pick"
+     (unsupported) to "named the locks at risk". Reuters unreadable, so not credited. Rubric ~76 (20/15/11/8/18/4). 71.2 s, -14.0 LUFS,
+     style neural, 100% scenes, 170 words (algorithm names read slowly). New: lock-wall.js; reused lab-cracks, cipher-vault.
+  2. (midday) "One AI was reportedly copying another AI's homework." (NYT Dec 30 via Reuters/Claims Journal reprint, The Telegraph, The Next
+     Web, StockAnalysis, Stocktwits, Interesting Engineering; NYT itself unfetchable). NYT's sources: SpaceX engineers used Claude for more than
+     a year to help train Grok; one project aimed for 1M Claude coding examples and stopped at 100K; access switched off after Anthropic
+     complained; Grok trainers cut for good; reported audit right. Musk's side verbatim ("They did not cut us off, I cut them off", "tainted
+     data", restored within days, ~130 trillion tokens, "microscopic"). Allegation attributed throughout; no Musk likeness; no logos. Dropped:
+     "hundreds of workers" (one source), Tesla details, January dates. Lead fix: cover text hedged ("One AI reportedly copied another's
+     homework"). Rubric ~77 (20/14/13/9/15/6). 70.2 s, -14.0 LUFS, style horizon, 100% scenes. New: homework.js.
+  3. (evening) "California kids under sixteen lose their algorithm January first." Judge Davila (N.D. Cal., San Jose) denied Google, Meta and
+     TikTok a pause of AB 1709 on Dec 30 (61-page order); law starts Jan 1: no personalized feed or autoplay for under-16s, or delete the
+     account and data; fines up to $50,000 per child if intentional; Meta quote; Google will appeal. Law facts: KQED, TechCrunch, CalMatters,
+     The Next Web. Lead judgment on rule 2b: the ruling itself had Reuters (CNBC/US News syndication) plus The Guardian read only through The
+     Brief's summary (wording looks like wire copy), and Law360/Courthouse News 403'd, so the ruling is attributed on screen and in the copy
+     ("Reuters reports"), as with KFF on 12-29; re-voiced and re-rendered. Dropped: "expressive activity" line, Meta appeal, parental consent
+     (not in sources). Rubric ~80 (20/20/11/9/14/6). 65.9 s, -14.0 LUFS, style flow, 100% scenes. New: feed-law.js.
+  Order: evening California (what changes for kids, Jan 1), midday Grok/Claude (searchable names), morning NSA follow-up.
+  Skipped: Seoul child texted police after a chatbot reply over kimchi (strong, but reported Dec 15: > 72 h, nothing new), Spotify AI artists
+  -66% (Soulless only, and its own correction gives 42% with all acts), Coinbase $87.5M Solana bug (no AI angle), Langlands AI proof claim
+  (claim stories hold worst; audit ongoing), Anthropic hacking attempts (single "person says"; Anthropic already in the Grok story), hedge funds
+  / Oracle $16B / NRG gas plant (inside baseball), OpenAI/Apple 2027 gadgets (forecast), Alexandr Wang audio (skipped 12-30).
+  Lead review: claim tables for all 3 against the scripts; contact sheets for all 3 (frame 0 moving, safe area, Token's take, dissolve);
+  1080x1920 30 fps; -14.0 LUFS x3. Voice warned of a few clipped samples on all 3 (true peak about -3.1 dBTP), as on previous nights.
+  Packaging: producers used --no-package with renders under flock; the lead ran --no-render in posting order and added the header.
+  Drive: connector available; no 12-31 titles; 3 docs filed by file reference from work/drive/.
+  Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2026-12-31 holds all 3 MP4s, thumbnails and covers (checked via API).
+  Improve: skipped tonight (run time; three new scenes homework.js, lock-wall.js, feed-law.js are library candidates for the next run).
+  Timings: fetch ~3 min (background); setup ~2 min; news 4 s; picks ~15 min; producers ~10-15 min in parallel; California re-render 1 min;
+  review and delivery ~15 min.
 - 2026-12-30 (nightly run, Wednesday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "A fake US cop on video, demanding your money" (Philippine NBI raid on an Angeles City scam hub, Tue Dec 22; Philstar Dec 25,
      Taipei Times Dec 30 (read by the lead), Manila Standard (403; verified from search text only)). Allegations only: 6 Taiwanese arrested,
