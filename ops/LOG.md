@@ -2,6 +2,44 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2027-01-01 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "Grok 5 claimed first place, then got ranked fourth." SpaceXSI launched Grok 5 in beta Dec 31 (invite-only or the $200/mo Ultra
+     plan); it says Grok 5 "exceeds all publicly available models" on its own SpaceX/Tesla engineering tests (TeslaBench 85.3%, shown as the company's
+     own figure). Artificial Analysis Intelligence Index: 60, 4th behind Claude Opus 5.6 (65), Claude Fable 5.2 (62), GPT-6.3 Astra (61); Gemini 4
+     Neon 59; "+25 points from Grok 4.7" attributed to AA (Digital Trends/iPhone in Canada imply 26, probably an older index version); API $2/$6 per
+     1M tokens, 50% off in beta; AA ranks it #1 on AA-Briefcase (1,822 Elo). Sources: SpaceXSI, Artificial Analysis, SiliconANGLE, Digital Trends,
+     iPhone in Canada. Lead fix: "runs the same tests on every model" implied AA ran SpaceXSI's tests, so it became "runs its own tests, the same for
+     every model"; re-voiced and re-rendered. Rubric ~72 (19/12/11/9/18/3; benchmark news, kept for the searchable name). 73.3 s, -14.0 LUFS, style
+     neural, ~88% scenes. New: grok-podium.js (generic contender bot()).
+  2. (midday) "Tesla says nobody was steering these robots." Tesla's Dec 31 X video of Optimus Gen 3 (sofa, one-on-one soccer, groceries, gold
+     Cybercab); Tesla quote "Everything you see is autonomous & no teleop"; Tesla didn't say how many attempts; no price, not for sale; 2024 robotaxi
+     event teleoperation reported by TechCrunch and Fortune. Sources: Humanoids Daily, Not a Tesla Killer, Drive Tesla Canada, RobotsBeat, TechCrunch,
+     Fortune (Forbes/Axios 403'd; lead removed Forbes from credits because nobody read it). Tesla's claim is attributed throughout; no Musk. Lead fix:
+     removed an in-scene video play bar along the bottom of the stage (rule: no progress bar); re-rendered. Rubric ~73 (19/17/11/9/14/8; Dec 31 outlets
+     are small). 70.6 s, -14.0 LUFS, style horizon, 100% scenes. New: humanoid-demo.js (generic IK humanoid + sofa, remote, clapperboard props).
+  3. (evening) "Starting today, China-linked cars are banned in America." Connected Vehicle Security Act signed Dec 30, in effect Jan 1: bans import,
+     manufacture and sale of vehicles tied to China, Russia, Iran, North Korea for 15 years (until at least 2042); fine >= $1.5M or 5x per violation;
+     covers connectivity and automated-driving software (bill text: "any machine-learning model or other artificial intelligence component"), software
+     from MY2027, hardware 2030; owners can keep and resell; China's foreign ministry (Dec 10, verbatim on screen) and China summoning GM (Dec 12).
+     Sources: House China Select Committee, TipRanks/Yahoo, Holland & Knight, TNW, CBS, Motor1, GovInfo bill text, CnEVPost, China Daily HK, Reuters via
+     CTV (CNN/Axios/WaPo/The Hill 403'd). Lead fix: "earlier this month" -> "last month" (it is now January) and "says" -> "has accused the US of
+     politicizing trade" (quote is from Dec 10); re-voiced and re-rendered. Dropped BYD (no source it sells here), 25% threshold (length; Motor1 conflicts).
+     Rubric ~81 (20/15/11/9/19/7). 67.3 s, -14.0 LUFS, style flow, 100% scenes. New: car-ban.js (first kit car drawing + boom barrier).
+  Order: evening car ban (in effect today, what changes for buyers), midday Optimus (named product), morning Grok 5. Two Musk companies tonight
+  (SpaceXSI, Tesla): different stories and kinds (benchmark vs robot demo), accepted as the best available; noted.
+  Skipped: Starcloud 88K orbital data centers (approval not confirmed in search; orbit data centers covered 11-26), Anthropic "two privacy incidents"
+  apology (no second source found; follow-up to 12-29), AI accord assurance teams (policy statement), US 10% warrant in ASI (inside baseball; FAA AI
+  covered 12-20), Google $1B FTC (covered 12-18), Meta AI chief slur (skipped before), Korea exports record (low stakes), tensor-geometry math
+  (covered).
+  Lead review: claim tables vs scripts for all 3; contact sheets for all 3 plus spot stills after fixes; 1080x1920 30 fps; -14.0 LUFS x3. Voice warned
+  of a few clipped samples on all 3 (true peak -2.6 to -3.2 dBTP), as on previous nights.
+  Slots: PERFORMANCE (Dec 14-27) shows morning best, evening worst for holds; the routine's "strongest in the evening" rule was followed; flagged in
+  NEEDS-CHARLIE.
+  Drive: connector available; no 2027-01-01 titles; 3 docs filed by file reference (content checked on the car-ban doc).
+  Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2027-01-01 holds all 3 MP4s, thumbnails and covers (checked via API).
+  Improve: skipped (time). Library candidates in work/ are lost with this container unless the next run recreates them: car-ban.js, humanoid-demo.js,
+  grok-podium.js.
+  Timings: setup ~2 min; news 3 s; picks ~10 min; producers ~10-15 min in parallel; lead fixes + re-renders ~5 min; review and delivery ~15 min.
 - 2026-12-31 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "The NSA just named the locks at risk." FOLLOW-UP to the Dec 4/6/9 encryption stories. Sources: the Dec 30 USG follow-up joint
      statement on PQC (ODNI, ONCD, NSA, CISA, NIST; read by the lead on nist.gov), NIST CSRC, CISA Dec 2, Nextgov/FCW, The Hacker News,

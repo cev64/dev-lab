@@ -4305,6 +4305,64 @@
         "https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/"
       ],
       "video": "out/2026-12-31/2026-12-31-explainer-california-feed-law.mp4"
+    },
+    {
+      "id": "2027-01-01-explainer-grok5-rank",
+      "date": "2027-01-01",
+      "hook": "Grok 5 claimed first place, then got ranked fourth",
+      "topic": "GROK 5",
+      "title": "Grok 5 says it's #1 on its own tests; an independent scoreboard ranks it 4th",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://spacexsi.com/news/grok-5",
+        "https://artificialanalysis.ai/articles/grok-5",
+        "https://artificialanalysis.ai/leaderboards/models",
+        "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+        "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/",
+        "https://www.iphoneincanada.ca/2026/12/31/grok-5-artificial-analysis-scores/"
+      ],
+      "video": "out/2027-01-01/2027-01-01-explainer-grok5-rank.mp4"
+    },
+    {
+      "id": "2027-01-01-explainer-optimus-gen3",
+      "date": "2027-01-01",
+      "hook": "Tesla says nobody was steering these robots",
+      "topic": "ROBOTS",
+      "title": "Tesla Optimus Gen 3: no teleop, Tesla says",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+        "https://notateslakiller.com/en/tesla-optimus-gen-3-first-appearance-autonomous-robot-soccer/",
+        "https://driveteslacanada.ca/news/tesla-optimus-gen-3/",
+        "https://robotsbeat.com/tesla-optimus-gen-3-reveal-soccer-couch/",
+        "https://techcrunch.com/2024/10/14/tesla-optimus-bots-were-controlled-by-humans-during-the-we-robot-event/",
+        "https://fortune.com/2024/10/13/elon-musk-tesla-optimus-robot-tele-operated-robotaxi/"
+      ],
+      "video": "out/2027-01-01/2027-01-01-explainer-optimus-gen3.mp4"
+    },
+    {
+      "id": "2027-01-01-explainer-china-car-ban",
+      "date": "2027-01-01",
+      "hook": "Starting today, China-linked cars are banned in America",
+      "topic": "AI CARS",
+      "title": "The US ban on China-linked cars starts today",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://chinaselectcommittee.house.gov/media/press-releases/president-trump-drives-american-national-security-forward-signs-ban-on-chinese-vehicles",
+        "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
+        "https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know",
+        "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress",
+        "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act",
+        "https://motor1.com/news/819289/connected-vehicle-security-act-scope/",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s4429is/xml/BILLS-119s4429is.xml",
+        "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
+        "https://www.chinadailyhk.com/article/644065",
+        "https://www.ctvnews.ca/business/autos/article/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/"
+      ],
+      "video": "out/2027-01-01/2027-01-01-explainer-china-car-ban.mp4"
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 Short list of things only Charlie can do. Newest first; the nightly run keeps it current.
 
+- [ ] (2027-01-01) Slot order: your Dec 14-27 numbers show morning posts held best (15.5 s / 6.3%) and evening worst (10.9 s / 3.75%), but the routine says put the strongest hook in the evening. Want the strongest hook moved to the morning? Say so and the routine will switch.
 - [ ] Compare v1 vs v2 (storybook realism) for 2026-10-15 (comparison MP4s on branch videos/2026-10-15-v2). If you
       like v2: merge PR #18 (makes v2 the nightly default) or tell the routine to. If not, say what to change.
 - [ ] Each morning: 3 explainers arrive as files in the night's session (tap the push notification) and on GitHub
