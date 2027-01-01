@@ -37,8 +37,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   NEEDS-CHARLIE.
   Drive: connector available; no 2027-01-01 titles; 3 docs filed by file reference (content checked on the car-ban doc).
   Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2027-01-01 holds all 3 MP4s, thumbnails and covers (checked via API).
-  Improve: skipped (time). Library candidates in work/ are lost with this container unless the next run recreates them: car-ban.js, humanoid-demo.js,
-  grok-podium.js.
+  Improve: added tonight's 3 scenes to the shared library (PR #105, merged): car-ban.js (first kit car + barrier), grok-podium.js (generic
+  contender bot), humanoid-demo.js (generic IK humanoid + props). Verified by re-rendering stills of all 3 clips against the library copies.
   Timings: setup ~2 min; news 3 s; picks ~10 min; producers ~10-15 min in parallel; lead fixes + re-renders ~5 min; review and delivery ~15 min.
 - 2026-12-31 (nightly run, Thursday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "The NSA just named the locks at risk." FOLLOW-UP to the Dec 4/6/9 encryption stories. Sources: the Dec 30 USG follow-up joint
