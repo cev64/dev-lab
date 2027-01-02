@@ -4363,6 +4363,55 @@
         "https://www.ctvnews.ca/business/autos/article/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/"
       ],
       "video": "out/2027-01-01/2027-01-01-explainer-china-car-ban.mp4"
+    },
+    {
+      "id": "2027-01-02-explainer-china-runaway-ai",
+      "date": "2027-01-02",
+      "hook": "If an AI escapes control, China could destroy it",
+      "topic": "AI LAW",
+      "title": "China's draft AI law: power to shut down or destroy runaway AI",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "https://www.newsbreak.com/the-associated-press-510077/5102077453941-china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+        "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+        "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html",
+        "https://gizmodo.com/chinas-draft-ai-law-would-let-beijing-order-dangerous-models-destroyed-2000859421",
+        "https://en.sedaily.com/world/2027/01/01/china-unveils-first-comprehensive-ai-law-draft-to-curb"
+      ],
+      "video": "out/2027-01-02/2027-01-02-explainer-china-runaway-ai.mp4"
+    },
+    {
+      "id": "2027-01-02-explainer-plaud-breach",
+      "date": "2027-01-02",
+      "hook": "A hacker got into people's recorded conversations",
+      "topic": "PRIVACY",
+      "title": "Plaud breach: recordings, transcripts and AI summaries accessed",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://security.plaud.ai/notice",
+        "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+        "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      ],
+      "video": "out/2027-01-02/2027-01-02-explainer-plaud-breach.mp4"
+    },
+    {
+      "id": "2027-01-02-explainer-chatgpt-scam-escape",
+      "date": "2027-01-02",
+      "hook": "Trapped and up for sale, a man texted ChatGPT",
+      "topic": "CHATGPT",
+      "title": "Trapped in a scam compound, he asked ChatGPT for help",
+      "followUp": false,
+      "format": "v2",
+      "sources": [
+        "https://ca.finance.yahoo.com/news/trapped-cambodian-scam-compound-could-141052788.html",
+        "https://www.pbs.org/wgbh/frontline/article/scam-compound-cambodia-chatgpt/",
+        "https://www.gadgetreview.com/trapped-in-a-cambodian-scam-compound-he-turned-to-chatgpt-to-escape",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/12/continued-scam-crackdowns-sweep-cambodia"
+      ],
+      "video": "out/2027-01-02/2027-01-02-explainer-chatgpt-scam-escape.mp4"
     }
   ]
 }

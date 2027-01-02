@@ -2,6 +2,42 @@
 
 Newest first. One entry per nightly run: date, stories, videos delivered (hooks + scores), problems, next.
 
+- 2027-01-02 (nightly run, Saturday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
+  1. (morning) "If an AI escapes control, China could destroy it." China's draft AI law (81 articles, published New Year's Eve): extreme
+     risks incl. models escaping human control, manipulating people, help spreading bio/nuclear weapons, largely autonomous cyber-attacks;
+     officials could interrupt systems and cut users off, and in the most serious cases order a model shut down or destroyed; covers all AI
+     offered or used in China; state inspects and tests but no mandatory independent pre-deployment testing; still a draft, open for comment.
+     Sources: The Guardian, AP (read on AP's NewsBreak partner page; apnews.com bot-checks this IP), The Next Web (checked against NPC Observer),
+     China Daily, Gizmodo, Seoul Economic Daily. Dropped: Jeffries "pause" context (no FT/Reuters text found), 10M yuan fine (TNW only),
+     "cause casualties" (Guardian only). US-China pact only asked as the question. Rubric ~74 (18/15/11/9/16/5; policy story, stakes capped).
+     65.4 s, -14.0 LUFS, style neural, 100% scenes. New: runaway-law.js (6 modes).
+  2. (midday) "A hacker got into people's recorded conversations." Plaud (AI voice recorders): on Dec 15 it found unauthorized activity in
+     part of its cloud storage; certain recordings, transcriptions and AI summaries of "a subset of our customers" accessed; won't say how many;
+     access shut down, law enforcement notified, devices secure, affected customers emailed, 90 days free membership; no evidence of misuse so
+     far; The Verge's point that people recorded by a Plaud owner get no notice. Sources: Plaud security notice, Engadget, The Verge. Dropped
+     single-source items (3M users, Dec 31 identification date, Plaud's security tips: no advice). Rubric ~80 (18/20/9/9/18/6). 66.4 s,
+     -14.0 LUFS, style orb, 100% scenes. New: recorder-breach.js (generic recorder, 5 modes); reused unknowns.js.
+  3. (evening) "Trapped and up for sale, a man texted ChatGPT." AP/FRONTLINE investigation (Dec 31): a Chinese worker in a Cambodian scam
+     compound, warned he'd be sold for $15,000, asked ChatGPT; it listed aid groups, explained secure messaging, showed him how to reach the AP;
+     AP connected him with an advocate; in mid-January 2026, as Cambodia swept compounds, his company dissolved and he walked out 26 minutes
+     after asking at the gate; ChatGPT wrongly said the groups wouldn't share his details with China or the police, and a later model called
+     the advice "materially misleading and potentially dangerous". Sources: AP (Yahoo Finance copy), FRONTLINE (PBS), Gadget Review, The Star.
+     Lead judgment on rule 2b: AP and FRONTLINE are co-publishers of one investigation (not fully independent; Gadget Review rewrites AP, The
+     Star confirms only the Jan 2026 sweeps), so, as with the 12-29 KFF and 12-31 Reuters cases, the story is attributed on screen ("Here's what
+     an AP investigation found") and in the TikTok/IG copy ("According to an AP and FRONTLINE investigation"); lead also removed a receipt line
+     ("FAKE ACCOUNTS") backed only by a search snippet; re-voiced and re-rendered. Rubric ~79 (17/22/12/9/12/7). 73.1 s, -14.0 LUFS, style
+     flow, 100% scenes. New: scam-compound-escape.js (6 modes).
+  Order: evening ChatGPT (person's life, searchable name), midday Plaud (named app people search), morning China law (policy).
+  Skipped: Anthropic/Sift chat-title sharing (real follow-up to 12-29 and now 2 sources, but a second privacy-leak story next to Plaud; good
+  candidate for tomorrow if still fresh), Jeffries AI pause (statement; couldn't source the FT quote), state January tech laws (covered 11-02 /
+  12-31), 2027 predictions piece (speculation), CISO pay (low stakes), Virginia cyber emergency (NBC only; possible future pick), PitchBook
+  $618.5B (inside baseball), RedNote/Arcee models (inside baseball).
+  Lead review: claim tables vs scripts for all 3; contact sheets for all 3 plus spot stills of the re-rendered ChatGPT video; 1080x1920 30 fps;
+  -14.0 LUFS x3; voice warned of a few clipped samples (true peak about -3.2 dBTP), as on previous nights.
+  Drive: connector available; no 2027-01-02 titles before filing; 3 docs created by file reference (content checked on the ChatGPT doc).
+  Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2027-01-02 holds all 3 MP4s, thumbnails and covers (checked via API).
+  Git: the start-of-run fetch took ~10 min in the background; main was unchanged (22398a2).
+  Timings: setup ~2 min; news 4 s; picks ~8 min; producers 11-17 min in parallel; lead fix + re-render ~2 min; review and delivery ~15 min.
 - 2027-01-01 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Grok 5 claimed first place, then got ranked fourth." SpaceXSI launched Grok 5 in beta Dec 31 (invite-only or the $200/mo Ultra
      plan); it says Grok 5 "exceeds all publicly available models" on its own SpaceX/Tesla engineering tests (TeslaBench 85.3%, shown as the company's
