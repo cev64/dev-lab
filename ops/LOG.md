@@ -37,6 +37,8 @@ Newest first. One entry per nightly run: date, stories, videos delivered (hooks 
   Drive: connector available; no 2027-01-02 titles before filing; 3 docs created by file reference (content checked on the ChatGPT doc).
   Backup: publish-videos.sh printed HTTP 403 again, but remote videos/2027-01-02 holds all 3 MP4s, thumbnails and covers (checked via API).
   Git: the start-of-run fetch took ~10 min in the background; main was unchanged (22398a2).
+  Improve: added tonight's 3 scenes to the shared library (PR #106, merged): recorder-breach.js, runaway-law.js, scam-compound-escape.js.
+     Verified by re-rendering stills of all 3 clips against the library copies (byte-identical at 1 s, 20 s, 40 s).
   Timings: setup ~2 min; news 4 s; picks ~8 min; producers 11-17 min in parallel; lead fix + re-render ~2 min; review and delivery ~15 min.
 - 2027-01-01 (nightly run, Friday, fired ~07:55 UTC): delivered 3 explainers (order: morning/midday/evening).
   1. (morning) "Grok 5 claimed first place, then got ranked fourth." SpaceXSI launched Grok 5 in beta Dec 31 (invite-only or the $200/mo Ultra
